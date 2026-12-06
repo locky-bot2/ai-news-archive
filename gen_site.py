@@ -9,9 +9,49 @@ days = json.load(open(os.path.join(HERE, "days.json"), encoding="utf-8"))
 
 day_notes = {d["date"]: d.get("notes") or None for d in days}  # may be absent
 
-# Normalise: attach day_notes from days.json if item lacks it
-if isinstance(day_notes, dict):
-    pass
+# --- arXiv weekly papers (memory/arxiv-weekly/*.md) -------------------------
+def load_papers():
+    import glob, re
+    base = os.path.join(os.path.dirname(HERE), "memory", "arxiv-weekly")
+    out = []
+    for path in sorted(glob.glob(os.path.join(base, "*.md"))):
+        try:
+            txt = open(path, encoding="utf-8").read()
+        except OSError:
+            continue
+        mdate = re.search(r"—\s*(\d{4}-\d{2}-\d{2})", txt.splitlines()[0]) if txt else None
+        run_date = mdate.group(1) if mdate else os.path.basename(path)[:10]
+        week = re.search(r"ISO week\s*(\d{4}-W\d{2})", txt)
+        week = week.group(1) if week else os.path.basename(path)[:-3]
+        # split into numbered paper entries
+        block = txt.split("## Papers", 1)[-1]
+        block = re.split(r"\n## ", block)[0]
+        for num, entry in enumerate(re.split(r"\n(?=\d+\.\s)", "\n" + block), 1):
+            entry = entry.strip()
+            if not entry or not re.match(r"^\d+\.\s", entry):
+                continue
+            entry = re.sub(r"^\d+\.\s+", "", entry)
+            lines = entry.splitlines()
+            first = lines[0].strip()
+            rest = "\n".join(lines[1:]).strip()
+            urls = re.findall(r"https?://[^\s)\]>]+", entry)
+            aid = re.search(r"arXiv:\s*(\d{4}\.\d{4,5})", entry) or re.search(r"abs/(\d{4}\.\d{4,5})", entry)
+            pub = re.search(r"published\s*(\d{4}-\d{2}-\d{2})", entry)
+            title = re.sub(r"\*\*", "", first.split(" — ")[0]).strip()
+            summary = first[len(first.split(" — ")[0]):].lstrip(" —").strip()
+            summary = re.sub(r"arXiv:\s*\d{4}\.\d{4,5}\s*—\s*", "", summary)
+            summary = re.sub(r"published\s*\d{4}-\d{2}-\d{2}\s*—\s*", "", summary).strip(" —")
+            out.append({
+                "date": run_date, "week": week, "index": num,
+                "headline": title or first[:120],
+                "arxiv": aid.group(1) if aid else None,
+                "published": pub.group(1) if pub else None,
+                "summary": summary or first[:200],
+                "body": rest, "urls": urls or ([f"https://arxiv.org/abs/{aid.group(1)}"] if aid else []),
+            })
+    return out
+
+PAPERS = load_papers()
 
 DATA = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 NOTES = json.dumps({k: v for k, v in day_notes.items() if v}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -159,7 +199,11 @@ main{max-width:860px;margin:0 auto;padding:18px 20px 80px}
 <body>
 <header class="top">
   <div class="top-inner">
-    <h1>AI News <span class="accent">Archive</span></h1>
+    <h1>AI <span class="accent">Archive</span></h1>
+    <nav class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-news" data-tab="news" aria-selected="true">AI News</button>
+      <button class="tab" role="tab" id="tab-papers" data-tab="papers" aria-selected="false">arXiv Papers</button>
+    </nav>
     <span class="count" id="count"></span>
     <div class="search">
       <input id="q" type="search" placeholder="Search headlines, body, company…" aria-label="Search news" autocomplete="off">
@@ -171,13 +215,18 @@ main{max-width:860px;margin:0 auto;padding:18px 20px 80px}
   <div class="filters-inner" id="filters"></div>
 </nav>
 
+<nav class="filters" id="paper-filters" aria-label="Paper filters" hidden>
+  <div class="filters-inner" id="pfilters"></div>
+</nav>
+
 <main id="main"><div class="empty">Loading…</div></main>
 
 <script>
 const ITEMS = __ITEMS__;
 const NOTES = __NOTES__;
+const PAPERS = __PAPERS__;
 
-const state = { q:"", month:"all", company:"" };
+const state = { q:"", month:"all", company:"", tab:"news", pweek:"all" };
 
 function esc(s){
   return String(s==null?"":s)
@@ -190,6 +239,34 @@ function hostOf(u){
 
 // precompute search haystack
 ITEMS.forEach(it=>{ it._s = ((it.headline||"")+" "+(it.body||"")+" "+(it.company||"")).toLowerCase(); });
+PAPERS.forEach(p=>{ p._s = ((p.headline||"")+" "+(p.summary||"")+" "+(p.body||"")+" "+(p.arxiv||"")).toLowerCase(); });
+
+// tabs
+(function buildTabs(){
+  const tabs = document.querySelectorAll('.tab');
+  tabs.forEach(t=>{
+    t.addEventListener('click', ()=>{
+      state.tab = t.getAttribute('data-tab');
+      tabs.forEach(x=>x.setAttribute('aria-selected', x===t ? 'true':'false'));
+      document.getElementById('filters').parentElement.hidden = (state.tab!=='news');
+      document.getElementById('paper-filters').hidden = (state.tab!=='papers');
+      document.getElementById('q').placeholder = state.tab==='news'
+        ? 'Search headlines, body, company…' : 'Search papers, arXiv ID, summary…';
+      render();
+    });
+  });
+})();
+
+// paper week filter
+(function buildPaperFilters(){
+  const f = document.getElementById('pfilters');
+  const weeks = Array.from(new Set(PAPERS.map(p=>p.week))).sort().reverse();
+  let h = '<select id="pweek" aria-label="Filter by week"><option value="all">All weeks</option>';
+  weeks.forEach(w=>{ h += '<option value="'+esc(w)+'">'+esc(w)+'</option>'; });
+  h += '</select><span class="pill co" style="align-self:center">LLM Fine-Tuning</span>';
+  f.innerHTML = h;
+  document.getElementById('pweek').addEventListener('change', e=>{ state.pweek=e.target.value; render(); });
+})();
 
 // build filter bar
 (function buildFilters(){
@@ -270,6 +347,47 @@ function cardHTML(it){
   return '<article class="card"><div class="row1">'+idx+hl+pills+'</div>'+summary+body+links+'</article>';
 }
 
+function paperCardHTML(p){
+  let pills = '';
+  if(p.arxiv) pills += '<span class="pill co">arXiv:'+esc(p.arxiv)+'</span>';
+  if(p.published) pills += '<span class="pill">'+esc(p.published)+'</span>';
+  const sum = p.summary ? '<p class="summary">'+esc(p.summary)+'</p>' : '';
+  const body = (p.body && p.body.trim()) ? '<details><summary>Notes</summary><div class="body">'+esc(p.body)+'</div></details>' : '';
+  let links = '';
+  if(p.urls && p.urls.length){
+    links = '<div class="links">';
+    p.urls.forEach((u,i)=>{
+      links += '<a class="lbtn '+(i===0?'primary':'')+'" href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(hostOf(u))+(i===0?' ↗':'')+'</a>';
+    });
+    links += '</div>';
+  }
+  return '<article class="card"><div class="row1"><span class="idx">#'+esc(p.index)+'</span><span class="hl">'+esc(p.headline)+'</span>'+pills+'</div>'+sum+body+links+'</article>';
+}
+
+function renderPapers(){
+  const main = document.getElementById('main');
+  const vis = PAPERS.filter(p=> state.pweek==='all' || p.week===state.pweek).filter(p=>{
+    if(!state.q) return true;
+    return state.q.toLowerCase().split(/\s+/).filter(Boolean).every(w=>p._s.includes(w));
+  });
+  document.getElementById('count').textContent = vis.length + ' / ' + PAPERS.length + ' papers';
+  if(!PAPERS.length){
+    main.innerHTML = '<div class="empty"><strong>The arXiv tab is wired up and waiting.</strong><br><br>No weekly digest has been captured yet. The LLM Fine-Tuning digest runs Saturdays at 08:00 (Asia/Taipei) and now writes to <code>memory/arxiv-weekly/</code> before publishing, so the first batch lands here automatically.</div>';
+    return;
+  }
+  if(!vis.length){ main.innerHTML = '<div class="empty">No papers match your filters.</div>'; return; }
+  const byWeek = {};
+  vis.forEach(p=>{ (byWeek[p.week]=byWeek[p.week]||[]).push(p); });
+  let h = '';
+  Object.keys(byWeek).sort().reverse().forEach(w=>{
+    const list = byWeek[w].slice().sort((a,b)=>a.index-b.index);
+    h += '<section class="day"><h2 class="day-head">'+esc(w)+'<span class="dc">— '+list.length+' paper'+(list.length!==1?'s':'')+' · run '+esc(list[0].date)+'</span></h2>';
+    list.forEach(p=>{ h += paperCardHTML(p); });
+    h += '</section>';
+  });
+  main.innerHTML = h;
+}
+
 let rafPending=false;
 function render(){
   if(rafPending) return;
@@ -280,6 +398,7 @@ function render(){
   });
 }
 function doRender(){
+  if(state.tab==='papers'){ renderPapers(); return; }
   const vis = ITEMS.filter(match);
   document.getElementById("count").textContent = vis.length + " / " + ITEMS.length + " items";
   const main = document.getElementById("main");
@@ -317,7 +436,7 @@ render();
 </html>
 """
 
-out = HTML.replace("__ITEMS__", DATA).replace("__NOTES__", NOTES)
+out = HTML.replace("__ITEMS__", DATA).replace("__NOTES__", NOTES).replace("__PAPERS__", json.dumps(PAPERS, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
 path = os.path.join(HERE, "index.html")
 open(path, "w", encoding="utf-8").write(out)
-print("wrote", path, len(out.encode("utf-8")), "bytes,", len(items), "items")
+print("wrote", path, len(out.encode("utf-8")), "bytes,", len(items), "items,", len(PAPERS), "papers")
