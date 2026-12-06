@@ -1,0 +1,100 @@
+PARSE REPORT — AI News Archive
+============================================
+memory dir: /mnt/btrfs-workspace/ws-398ab6/memory
+files seen: 70 | parsed: 65 | skipped: 5
+
+SKIPPED
+  - 2026-09-16-2001.md: session transcript
+  - 2026-09-19-2003.md: session transcript
+  - 2026-10-01-2114.md: session transcript
+  - 2026-10-08-2242.md: session transcript
+  - 2026-10-09-1046.md: session transcript
+
+TOTAL ITEMS: 553  (reported: 553, also_noted: 0)
+DAYS: 65
+
+ITEMS PER MONTH (all / reported)
+  2026-10:  275 /  275
+  2026-11:  226 /  226
+  2026-12:   52 /   52
+
+SPARSE DAYS (7): 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07
+DAYS WITH 0 REPORTED ITEMS (0): none
+DAYS WITH NOTES: 46
+
+SUSPICIOUS (8)
+  ! 2026-12-02.md: item 3 has 0 URLs: "Enterprise exhaust" framing for open weights (TechCrunch/Rolling-Ston
+  ! 2026-12-03.md: item 3 has 0 URLs: AISI: GPT-6 Astra and GPT-6.2 Astra solve "Zero Energy" (aisi.gov.uk b
+  ! 2026-12-03.md: item 5 has 0 URLs: Cerebras + Nvidia split-inference partnership (CNBC 1 Dec, headline sa
+  ! 2026-12-03.md: item 6 has 0 URLs: OpenAI struggling to close funding round (The Decoder, from FT; Tech F
+  ! 2026-12-03.md: item 8 has 0 URLs: Docker Sandboxes CVE-2026-136998 (CVSS 8.2) (The Hacker News, 1 Dec; E
+  ! 2026-12-03.md: item 9 has 0 URLs: Google roadmap: Search → "personal knowledge agent" from 2027 (The Dec
+  ! 2026-12-05.md: item 5 has 0 URLs: "Claude still falls for old jailbreak exploits" (IEEE Spectrum, HN 262
+  ! 2026-12-06.md: item 8 has 0 URLs: "DKIM was introduced at an unlucky time; or, happy 20 years of CVE-200
+
+PER-DAY TABLE
+  2026-10-01  reported= 8  also_noted= 0  notes=n  [sparse]
+  2026-10-02  reported= 7  also_noted= 0  notes=n  [sparse]
+  2026-10-03  reported=10  also_noted= 0  notes=n  [sparse]
+  2026-10-04  reported=10  also_noted= 0  notes=n  [sparse]
+  2026-10-05  reported=10  also_noted= 0  notes=n  [sparse]
+  2026-10-06  reported=10  also_noted= 0  notes=n  [sparse]
+  2026-10-07  reported= 9  also_noted= 0  notes=n  [sparse]
+  2026-10-08  reported=12  also_noted= 0  notes=n
+  2026-10-09  reported= 9  also_noted= 0  notes=n
+  2026-10-10  reported= 8  also_noted= 0  notes=n
+  2026-10-11  reported=10  also_noted= 0  notes=n
+  2026-10-12  reported=10  also_noted= 0  notes=n
+  2026-10-13  reported=10  also_noted= 0  notes=n
+  2026-10-14  reported=10  also_noted= 0  notes=n
+  2026-10-16  reported=10  also_noted= 0  notes=n
+  2026-10-17  reported= 9  also_noted= 0  notes=n
+  2026-10-18  reported=13  also_noted= 0  notes=n
+  2026-10-19  reported=10  also_noted= 0  notes=n
+  2026-10-20  reported= 9  also_noted= 0  notes=n
+  2026-10-21  reported= 9  also_noted= 0  notes=y
+  2026-10-22  reported= 9  also_noted= 0  notes=y
+  2026-10-23  reported= 8  also_noted= 0  notes=y
+  2026-10-24  reported= 9  also_noted= 0  notes=y
+  2026-10-25  reported= 7  also_noted= 0  notes=y
+  2026-10-26  reported= 8  also_noted= 0  notes=y
+  2026-10-27  reported= 8  also_noted= 0  notes=y
+  2026-10-28  reported= 8  also_noted= 0  notes=y
+  2026-10-29  reported= 8  also_noted= 0  notes=y
+  2026-10-30  reported= 8  also_noted= 0  notes=y
+  2026-10-31  reported= 9  also_noted= 0  notes=y
+  2026-11-01  reported= 8  also_noted= 0  notes=y
+  2026-11-02  reported= 7  also_noted= 0  notes=y
+  2026-11-03  reported= 9  also_noted= 0  notes=y
+  2026-11-04  reported= 9  also_noted= 0  notes=y
+  2026-11-05  reported= 9  also_noted= 0  notes=y
+  2026-11-06  reported= 8  also_noted= 0  notes=y
+  2026-11-07  reported= 8  also_noted= 0  notes=y
+  2026-11-08  reported= 8  also_noted= 0  notes=y
+  2026-11-09  reported= 8  also_noted= 0  notes=y
+  2026-11-10  reported= 8  also_noted= 0  notes=y
+  2026-11-11  reported= 9  also_noted= 0  notes=y
+  2026-11-12  reported=10  also_noted= 0  notes=y
+  2026-11-13  reported= 8  also_noted= 0  notes=y
+  2026-11-14  reported= 9  also_noted= 0  notes=y
+  2026-11-15  reported= 9  also_noted= 0  notes=y
+  2026-11-16  reported= 9  also_noted= 0  notes=y
+  2026-11-17  reported= 9  also_noted= 0  notes=y
+  2026-11-19  reported= 8  also_noted= 0  notes=y
+  2026-11-20  reported= 6  also_noted= 0  notes=y
+  2026-11-21  reported= 6  also_noted= 0  notes=y
+  2026-11-22  reported= 6  also_noted= 0  notes=y
+  2026-11-23  reported= 6  also_noted= 0  notes=y
+  2026-11-24  reported= 7  also_noted= 0  notes=y
+  2026-11-25  reported= 7  also_noted= 0  notes=y
+  2026-11-26  reported= 7  also_noted= 0  notes=y
+  2026-11-27  reported= 7  also_noted= 0  notes=y
+  2026-11-28  reported= 7  also_noted= 0  notes=y
+  2026-11-29  reported= 7  also_noted= 0  notes=y
+  2026-11-30  reported= 7  also_noted= 0  notes=y
+  2026-12-01  reported= 8  also_noted= 0  notes=y
+  2026-12-02  reported= 9  also_noted= 0  notes=y
+  2026-12-03  reported= 9  also_noted= 0  notes=y
+  2026-12-04  reported= 9  also_noted= 0  notes=y
+  2026-12-05  reported= 8  also_noted= 0  notes=y
+  2026-12-06  reported= 9  also_noted= 0  notes=y
