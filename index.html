@@ -48,6 +48,12 @@ h1 .accent{color:var(--accent)}
   padding:10px 20px;
 }
 .filters-inner{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fbar>summary{list-style:none;cursor:pointer;display:none}
+.fbar>summary::-webkit-details-marker{display:none}
+.fsum-label{font-size:13px;color:var(--text);font-weight:600}
+.fsum-cur{font-size:12.5px;color:var(--dim);margin-left:auto;max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fbar>summary::after{content:"▾";color:var(--accent);font-size:12px;margin-left:8px}
+.fbar[open]>summary::after{content:"▴"}
 select{
   min-height:40px; padding:8px 10px;
   background:var(--bg2); color:var(--text);
@@ -131,7 +137,12 @@ main{max-width:860px;margin:0 auto;padding:18px 20px 80px}
   .top-inner{gap:10px}
   h1{font-size:16px}
   .search{flex-basis:100%;max-width:none;margin-left:0}
-  .filters{top:113px;padding:9px 14px}
+  .filters{top:113px;padding:0}
+  .fbar>summary{display:flex;align-items:center;gap:8px;min-height:46px;padding:0 14px;border-bottom:0}
+  .fbar[open]>summary{border-bottom:1px solid var(--border)}
+  .fbar:not([open]) .filters-inner{display:none}
+  .fbar[open] .filters-inner{padding:10px 14px}
+  .fbar:not([open])::after{display:none}
   main{padding:14px 14px 70px}
   .card{padding:12px}
   .chip{min-height:40px;display:inline-flex;align-items:center}
@@ -157,11 +168,17 @@ main{max-width:860px;margin:0 auto;padding:18px 20px 80px}
 </header>
 
 <nav class="filters" aria-label="Filters">
-  <div class="filters-inner" id="filters"></div>
+  <details class="fbar" id="news-fbar">
+    <summary><span class="fsum-label">Filters</span><span class="fsum-cur" id="news-cur"></span></summary>
+    <div class="filters-inner" id="filters"></div>
+  </details>
 </nav>
 
 <nav class="filters" id="paper-filters" aria-label="Paper filters" hidden>
-  <div class="filters-inner" id="pfilters"></div>
+  <details class="fbar" id="paper-fbar">
+    <summary><span class="fsum-label">Filters</span><span class="fsum-cur" id="paper-cur"></span></summary>
+    <div class="filters-inner" id="pfilters"></div>
+  </details>
 </nav>
 
 <main id="main"><div class="empty">Loading…</div></main>
@@ -186,6 +203,29 @@ function hostOf(u){
 ITEMS.forEach(it=>{ it._s = ((it.headline||"")+" "+(it.body||"")+" "+(it.company||"")).toLowerCase(); });
 PAPERS.forEach(p=>{ p._s = ((p.headline||"")+" "+(p.summary||"")+" "+(p.body||"")+" "+(p.arxiv||"")).toLowerCase(); });
 
+// collapsible filter bars: only collapsible on narrow screens
+const isNarrow = ()=> window.matchMedia('(max-width:520px)').matches;
+function setupBar(detailsEl, curEl, idleText){
+  if(!detailsEl) return;
+  const sync = ()=>{
+    if(!isNarrow()){ detailsEl.open = true; if(curEl) curEl.textContent=''; if(idleText) idleText.hidden = true; return; }
+    detailsEl.open = false;
+    if(curEl) curEl.textContent = '';
+    if(idleText) idleText.hidden = false;
+  };
+  // start collapsed on mobile
+  detailsEl.open = !isNarrow();
+  let mql = window.matchMedia('(max-width:520px)');
+  (mql.addEventListener ? mql.addEventListener.bind(mql,'change') : mql.addListener.bind(mql))(sync);
+  // closing after a selection on mobile keeps content visible
+  detailsEl.addEventListener('toggle', ()=>{});
+}
+function paintSummary(curEl, parts){
+  if(!curEl) return;
+  const active = parts.filter(Boolean);
+  curEl.textContent = active.length ? active.join(' · ') : '';
+}
+
 // tabs
 (function buildTabs(){
   const tabs = document.querySelectorAll('.tab');
@@ -193,7 +233,7 @@ PAPERS.forEach(p=>{ p._s = ((p.headline||"")+" "+(p.summary||"")+" "+(p.body||""
     t.addEventListener('click', ()=>{
       state.tab = t.getAttribute('data-tab');
       tabs.forEach(x=>x.setAttribute('aria-selected', x===t ? 'true':'false'));
-      document.getElementById('filters').parentElement.hidden = (state.tab!=='news');
+      document.getElementById('news-fbar').closest('nav').hidden = (state.tab!=='news');
       document.getElementById('paper-filters').hidden = (state.tab!=='papers');
       document.getElementById('q').placeholder = state.tab==='news'
         ? 'Search headlines, body, company…' : 'Search papers, arXiv ID, summary…';
@@ -210,7 +250,12 @@ PAPERS.forEach(p=>{ p._s = ((p.headline||"")+" "+(p.summary||"")+" "+(p.body||""
   weeks.forEach(w=>{ h += '<option value="'+esc(w)+'">'+esc(w)+'</option>'; });
   h += '</select><span class="pill co" style="align-self:center">LLM Fine-Tuning</span>';
   f.innerHTML = h;
-  document.getElementById('pweek').addEventListener('change', e=>{ state.pweek=e.target.value; render(); });
+  document.getElementById('pweek').addEventListener('change', e=>{
+    state.pweek=e.target.value;
+    paintSummary(document.getElementById('paper-cur'), state.pweek==='all'?[]:[state.pweek]);
+    if(isNarrow()){ const d=document.getElementById('paper-fbar'); if(d) d.open=false; }
+    render();
+  });
 })();
 
 // build filter bar
@@ -231,7 +276,15 @@ PAPERS.forEach(p=>{ p._s = ((p.headline||"")+" "+(p.summary||"")+" "+(p.body||""
   h += '<button class="chip clear" type="button" id="clear">Clear filters</button>';
   f.innerHTML = h;
 
-  document.getElementById("month").addEventListener("change", e=>{ state.month=e.target.value; render(); });
+  function paintNews(){
+    const parts=[];
+    if(state.month!=="all") parts.push(state.month);
+    if(state.company) parts.push(state.company);
+    if(state.q) parts.push('"'+state.q+'"');
+    paintSummary(document.getElementById('news-cur'), parts);
+  }
+  window.__paintNews = paintNews;
+  document.getElementById("month").addEventListener("change", e=>{ state.month=e.target.value; paintNews(); render(); });
   f.querySelectorAll("button[data-co]").forEach(btn=>{
     btn.addEventListener("click", ()=>{
       const c = btn.getAttribute("data-co");
@@ -239,6 +292,9 @@ PAPERS.forEach(p=>{ p._s = ((p.headline||"")+" "+(p.summary||"")+" "+(p.body||""
       f.querySelectorAll("button[data-co]").forEach(b=>{
         b.setAttribute("aria-pressed", b.getAttribute("data-co")===state.company ? "true":"false");
       });
+      paintNews();
+      // on mobile, close the bar after picking a company so it stops covering content
+      if(isNarrow()){ const d=document.getElementById('news-fbar'); if(d) d.open=false; }
       render();
     });
   });
@@ -247,6 +303,7 @@ PAPERS.forEach(p=>{ p._s = ((p.headline||"")+" "+(p.summary||"")+" "+(p.body||""
     document.getElementById("q").value="";
     document.getElementById("month").value="all";
     f.querySelectorAll("button[data-co]").forEach(b=>b.setAttribute("aria-pressed","false"));
+    paintNews();
     render();
   });
 })();
@@ -372,7 +429,14 @@ let st=null;
 document.getElementById("q").addEventListener("input", e=>{
   const v=e.target.value;
   clearTimeout(st);
-  st=setTimeout(()=>{ state.q=v; render(); },120);
+  st=setTimeout(()=>{
+    state.q=v; render();
+    const parts=[];
+    if(state.month!=="all") parts.push(state.month);
+    if(state.company) parts.push(state.company);
+    if(state.q) parts.push('"'+state.q+'"');
+    paintSummary(document.getElementById('news-cur'), parts);
+  },120);
 });
 
 render();
