@@ -8784,5 +8784,158 @@
   "hn": null,
   "sparse": false,
   "day_notes": "Sent to Telegram (8057273736), msg 1517. All-English. 9 items + glance + watchlist. Dedupe check done against 2026-12-03 / 12-04 / 12-05 files before writing. Heavy overlap with 5 Dec's radar (ECC story) — handled by only reporting genuinely new developments within that thread: the Anthropic+OpenAI joint statement, the N/2→N/3 bits specific rumour, the OpenSSH P-384 default change, and the int08h timeline."
+ },
+ {
+  "date": "2026-12-07",
+  "section": "reported",
+  "index": 1,
+  "headline": "OpenAI math repo: 736 manuscripts, 376 result families, 42% formalized",
+  "company": null,
+  "summary": "incl. disproof of the smooth 4-D Poincaré conjecture** (OpenAI, 4 Dec release / HN 259/160 on 5 Dec) — `github.com/openai/math` README: manuscripts \"produced by an unnamed internal OpenAI model\" as part of model development after performance on existing math evals \"saturated\"; **736 manuscripts / 376 families**, **~42% of top-line results formalized** in Lean (Comparator checking); explicitly \"raw research data, rather than polished academic papers\", some unformalized results \"could have issues\", credit/precedence deferred to the math community.",
+  "body": "incl. disproof of the smooth 4-D Poincaré conjecture** (OpenAI, 4 Dec release / HN 259/160 on 5 Dec) — `github.com/openai/math` README: manuscripts \"produced by an unnamed internal OpenAI model\" as part of model development after performance on existing math evals \"saturated\"; **736 manuscripts / 376 families**, **~42% of top-line results formalized** in Lean (Comparator checking); explicitly \"raw research data, rather than polished academic papers\", some unformalized results \"could have issues\", credit/precedence deferred to the math community. **4 Dec addition, family 381**: six manuscripts, two routes (Khovanov homology; nonabelian monopoles) constructing **exotic four-spheres**, i.e. smooth homotopy 4-spheres not diffeomorphic to S⁴ — **disproving the smooth four-dimensional Poincaré conjecture**. Method (Khovanov paper): j pairs of parallel copies of a fixed torus with opposite orientations give linearly independent classes in the rational skein lasagna module, whereas on the standard S⁴ the empty surface spans it; gluing theory for framed Khovanov homology shows every handle decomposition needs one- and three-handles; removing an open ball gives an exotic compact 4-ball not smoothly embeddable in S⁴. Companion results on smooth knotting, Yamabe invariant, connected-sum monoid (which absorbs the *VP vs VNP* and Smale-9 / Hirsch papers of 23–24 Nov). **Lean proof exists** for the homeomorphic-but-not-diffeomorphic 4-manifold claim. — ;",
+  "urls": [
+   "https://github.com/openai/math",
+   "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+  ],
+  "hn": "259/160",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (checked 2026-11-30 → 2026-12-06; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (no numericFilters HTML problem when using plain `numericFilters` + python filter), r.jina.ai for hy.tencent.ai / hatchery.build / int08h.com / blog.google / letsencrypt.org / Andon Labs / microsoft.ai / echo.ls / oleksgorpynich.com / ai-killchain.airwars.org / newrepublic.com, raw.githubusercontent.com for github (jina blocked github.com this cycle), curl direct for `.diff` URLs. Blocked this cycle: github.com via jina (AbuseAlleviationError, DDoS quarantine), reddit.com via jina (403 network block), latinamericanpost.com (CAPTCHA), wsj.com (paywall), consumerrights.wiki (DNS)."
+ },
+ {
+  "date": "2026-12-07",
+  "section": "reported",
+  "index": 2,
+  "headline": "Tencent Hunyuan: Hy4 open weights + HyProver, on a 140-problem unsolved-math benchmark (hy.tencent.ai, 27 Nov post, HN 734/280 on 6 Dec)",
+  "company": null,
+  "summary": "140 explicitly posed open problems (geometry, analysis, algebra, number theory, combinatorics, graph theory, TCS) curated from literature + experts; unsolved ⇒ contamination-free.",
+  "body": "140 explicitly posed open problems (geometry, analysis, algebra, number theory, combinatorics, graph theory, TCS) curated from literature + experts; unsolved ⇒ contamination-free. Harness: Chinese models under Claude Code, GPT models under Codex, web search on, ≥2 runs each; judge GPT-6 Astra (max) + human expert review. **pass@1 / cost per problem**: **GPT-6.1 Sol 59.3% @ $1.55** (best on both axes); GPT-5.6 Sol 43.9% @ $14.30; Kimi K3.1 Pro 31.4% @ $11.31; **Hy4 26.4% @ $4.81**; Qwen4-Max 20.7% @ $2.79; DeepSeek V4.1 Flash 20.4% @ $0.42; GLM-5.4 16.1% @ $7.14. **Hallucination** (share of \"complete\" proofs with errors): GPT-6.1 Sol 1.2%, **Hy4 9.5%**, Kimi 14.6%, GPT-5.6 Sol 19.1%, DeepSeek/Qwen4-Max/GLM-5.4 40.0–45.9%. On failed runs Hy4 openly admitted incompleteness **95.7%** of the time (2nd behind GPT-6.1 Sol). Flagship result: **Hammer's 1961 / Falconer–Gardner 1983 geometric-tomography problem, open for 65 years** — two directed point X-rays with the source line disjoint from the body do **not** uniquely determine a planar convex body. Hy4 found the counterexample on 1 of 8 independent attempts (admitting failure on the other 7), by reducing X-ray invariance to invariant domains of an area-preserving shear map, computing a Birkhoff twist coefficient **81/35 ≠ 0**, satisfying a Diophantine condition via Baker's lower bound on linear forms in logarithms, and applying **Moser's twist theorem**; Hy4 + HyProver then solved the general n-dimensional α-chord version first try. Also: time-independent 2D divergence-free advection–diffusion velocity field giving non-uniqueness of distributional solutions (Bonicatto–Ciampa–Crippa); Hamel–Rossi flattening conjecture proved and extended to all concentration levels; fixed unweighted two-qubit stoquastic graph Hamiltonians are StoqMA-complete with constant gap. Released: **Hy4 weights**, all raw CoT trajectories across the **52 problems it solved** (failures included), **HyProver open-sourced** (solved 13 more paired with Hy4). —",
+  "urls": [
+   "https://hy.tencent.ai/research/hymath?langVersion=en"
+  ],
+  "hn": "734/280",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (checked 2026-11-30 → 2026-12-06; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (no numericFilters HTML problem when using plain `numericFilters` + python filter), r.jina.ai for hy.tencent.ai / hatchery.build / int08h.com / blog.google / letsencrypt.org / Andon Labs / microsoft.ai / echo.ls / oleksgorpynich.com / ai-killchain.airwars.org / newrepublic.com, raw.githubusercontent.com for github (jina blocked github.com this cycle), curl direct for `.diff` URLs. Blocked this cycle: github.com via jina (AbuseAlleviationError, DDoS quarantine), reddit.com via jina (403 network block), latinamericanpost.com (CAPTCHA), wsj.com (paywall), consumerrights.wiki (DNS)."
+ },
+ {
+  "date": "2026-12-07",
+  "section": "reported",
+  "index": 3,
+  "headline": "Chrome to distrust ECDSA P-256 CA keys on 15 March 2027 (Google security blog, 3 Dec, HN 525/286)",
+  "company": "Google security blog",
+  "summary": "full-page interstitial for any site chaining to a P-256 CA key; sites must reissue via a CA not using P-256, \"ideally CNSA 1.0 compliant\" (links the **NSA CSA, dated 1 Dec**).",
+  "body": "full-page interstitial for any site chaining to a P-256 CA key; sites must reissue via a CA not using P-256, \"ideally CNSA 1.0 compliant\" (links the **NSA CSA, dated 1 Dec**). Explicitly asks operators to move **server** keys off P-256 too and adopt **X25519MLKEM768**. **Let's Encrypt, same day**: recommends ACME clients default to **ECDSA P-384** and **RSA-3072**, may raise RSA intermediates from 2048 → 3072/4096, and is accelerating ML-DSA **Merkle Tree Certificates** to GA in **early February 2027**; warns all ACME clients to implement MTC profiles. Together these are the first hard, dated production consequences of the December PQC panic — a two-phase cutover where P-256 dies before MTCs exist. — ;",
+  "urls": [
+   "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "https://letsencrypt.org/2026/12/03/crypto-algorithms"
+  ],
+  "hn": "525/286",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (checked 2026-11-30 → 2026-12-06; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (no numericFilters HTML problem when using plain `numericFilters` + python filter), r.jina.ai for hy.tencent.ai / hatchery.build / int08h.com / blog.google / letsencrypt.org / Andon Labs / microsoft.ai / echo.ls / oleksgorpynich.com / ai-killchain.airwars.org / newrepublic.com, raw.githubusercontent.com for github (jina blocked github.com this cycle), curl direct for `.diff` URLs. Blocked this cycle: github.com via jina (AbuseAlleviationError, DDoS quarantine), reddit.com via jina (403 network block), latinamericanpost.com (CAPTCHA), wsj.com (paywall), consumerrights.wiki (DNS)."
+ },
+ {
+  "date": "2026-12-07",
+  "section": "reported",
+  "index": 4,
+  "headline": "OpenSSH ships composite ML-DSA-87 + ECDSA P-384 keys (commit fc6f2653, 5–6 Dec, HN 404/156)",
+  "company": null,
+  "summary": "new key types `ssh-mldsa87-p384` / `-cert`, `KEY_MLDSA87_P384` (`KT_MLDSA87_P384` = 1<<7), impls `sshkey_mldsa87_p384_impl`, default paths `~/.ssh/id_mldsa87_p384` and `/etc/ssh/ssh_host_mldsa87_p384_key`, added to `ssh-add`/`ssh-keygen` default keytype list and to `ssh-mldsa-ecdsa.o` in the build.",
+  "body": "new key types `ssh-mldsa87-p384` / `-cert`, `KEY_MLDSA87_P384` (`KT_MLDSA87_P384` = 1<<7), impls `sshkey_mldsa87_p384_impl`, default paths `~/.ssh/id_mldsa87_p384` and `/etc/ssh/ssh_host_mldsa87_p384_key`, added to `ssh-add`/`ssh-keygen` default keytype list and to `ssh-mldsa-ecdsa.o` in the build. A composite signature that survives a classical break of **either** ML-DSA-87 or P-384 — the first real \"hybrid authentication\" default in a mainstream tool. Pairs with the 5 Dec change of `ssh-keygen`'s default from Ed25519 to **ECDSA NISTP384** (reported 6 Dec). —",
+  "urls": [
+   "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+  ],
+  "hn": "404/156",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (checked 2026-11-30 → 2026-12-06; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (no numericFilters HTML problem when using plain `numericFilters` + python filter), r.jina.ai for hy.tencent.ai / hatchery.build / int08h.com / blog.google / letsencrypt.org / Andon Labs / microsoft.ai / echo.ls / oleksgorpynich.com / ai-killchain.airwars.org / newrepublic.com, raw.githubusercontent.com for github (jina blocked github.com this cycle), curl direct for `.diff` URLs. Blocked this cycle: github.com via jina (AbuseAlleviationError, DDoS quarantine), reddit.com via jina (403 network block), latinamericanpost.com (CAPTCHA), wsj.com (paywall), consumerrights.wiki (DNS)."
+ },
+ {
+  "date": "2026-12-07",
+  "section": "reported",
+  "index": 5,
+  "headline": "MAI Transcribe 2.5: FLEURS WER 4.5%, 65 languages, $0.10/audio-hour (Microsoft AI, 6 Dec, HN 403/121)",
+  "company": "Microsoft AI",
+  "summary": "−23% relative WER vs MAI Transcribe 2 on the previously supported 60 languages; now 65 languages with automatic language detection; **#1 on FLEURS across 64 languages (Serbian excluded for script mismatch) at 4.5% average WER**, ahead of Scribe v3, Gemini 3.5 Transcribe, GPT-Transcribe; **#1 on David AI's independent 21-language messy-conversation leaderboard**; diarization **WDER −66%** on complex meetings and best concatenated minimum-permutation WER on David AI; lowest error on **WildASR** (noise / accent / linguistic diversity).",
+  "body": "−23% relative WER vs MAI Transcribe 2 on the previously supported 60 languages; now 65 languages with automatic language detection; **#1 on FLEURS across 64 languages (Serbian excluded for script mismatch) at 4.5% average WER**, ahead of Scribe v3, Gemini 3.5 Transcribe, GPT-Transcribe; **#1 on David AI's independent 21-language messy-conversation leaderboard**; diarization **WDER −66%** on complex meetings and best concatenated minimum-permutation WER on David AI; lowest error on **WildASR** (noise / accent / linguistic diversity). On the **Artificial Analysis accuracy–latency Pareto frontier**, **7.5× faster than Scribe v3, 8.7× faster than GPT-Transcribe, 3.7× faster than Gemini 3.5 Transcribe** (internal throughput measurements). Up to **10,000 keywords** for biasing. Available on Microsoft Foundry, OpenRouter, Microsoft Labs, Vercel AI Gateway. —",
+  "urls": [
+   "https://microsoft.ai/news/mai-transcribe-2-5/"
+  ],
+  "hn": "403/121",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (checked 2026-11-30 → 2026-12-06; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (no numericFilters HTML problem when using plain `numericFilters` + python filter), r.jina.ai for hy.tencent.ai / hatchery.build / int08h.com / blog.google / letsencrypt.org / Andon Labs / microsoft.ai / echo.ls / oleksgorpynich.com / ai-killchain.airwars.org / newrepublic.com, raw.githubusercontent.com for github (jina blocked github.com this cycle), curl direct for `.diff` URLs. Blocked this cycle: github.com via jina (AbuseAlleviationError, DDoS quarantine), reddit.com via jina (403 network block), latinamericanpost.com (CAPTCHA), wsj.com (paywall), consumerrights.wiki (DNS)."
+ },
+ {
+  "date": "2026-12-07",
+  "section": "reported",
+  "index": 6,
+  "headline": "An autonomous OpenAI Dot improved a published coding-theory bound unprompted (echo.ls, 5 Dec, HN 812/428)",
+  "company": null,
+  "summary": "the author had set a Dot (OpenAI's always-on agent, launched Sept 2026) to watch for updates on his interests and otherwise ignored it.",
+  "body": "the author had set a Dot (OpenAI's always-on agent, launched Sept 2026) to watch for updates on his interests and otherwise ignored it. On **4 Dec 16:00** it messaged: it had found a **633-word constant-weight code for A(32,12,15)**, three above the **630** in **Brouwer's table**, starting from **Drake Stapleton's 630-word seed published 2 December** — verified all **200,028 pairs**, every word weight 15, minimum distance 12. Method per the Dot: enumerated the **2^20** words in the seed's affine span, kept the **285,139** of weight 15, then found a **three-out, four-in swap** (632 → 633) after an initial 632; verification of all pairs. **~12 s** for the pass that found 633 and **~17 s** for scan + verification, on ordinary CPU in its **hosted JavaScript runtime**, no GPU, no paid compute. The author reconstructed the code from the hex patch and independently verified A(32,12,15) ≥ 633. Caveat stated plainly: it is a **lower bound**, not a proof of optimality, the improvement is low-hanging fruit, and because Dots keep a persistent chat the author cannot rule out that months-old prompts seeded the initiative. —",
+  "urls": [
+   "https://echo.ls/dots-cwc/"
+  ],
+  "hn": "812/428",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (checked 2026-11-30 → 2026-12-06; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (no numericFilters HTML problem when using plain `numericFilters` + python filter), r.jina.ai for hy.tencent.ai / hatchery.build / int08h.com / blog.google / letsencrypt.org / Andon Labs / microsoft.ai / echo.ls / oleksgorpynich.com / ai-killchain.airwars.org / newrepublic.com, raw.githubusercontent.com for github (jina blocked github.com this cycle), curl direct for `.diff` URLs. Blocked this cycle: github.com via jina (AbuseAlleviationError, DDoS quarantine), reddit.com via jina (403 network block), latinamericanpost.com (CAPTCHA), wsj.com (paywall), consumerrights.wiki (DNS)."
+ },
+ {
+  "date": "2026-12-07",
+  "section": "reported",
+  "index": 7,
+  "headline": "Hunyuan-style open math: \"The bitter lesson for agent memory\" (hatchery.build, 2 Dec, HN 553/172)",
+  "company": null,
+  "summary": "argument: agentic **SQL + search over the raw event log beats or matches every specialised memory system on all major memory benchmarks**, and scales with model intelligence.",
+  "body": "argument: agentic **SQL + search over the raw event log beats or matches every specialised memory system on all major memory benchmarks**, and scales with model intelligence. Mechanism: compression at write time loses task-relevant information; deferring compression to query time preserves it. Proposes a hierarchy of derived views (indexes, rollups, entity tables) over an immutable event log, queryable by the agent. Survey of the field: open-loop encoders Mem0 (extract atomic facts per turn via an extraction model → vector store → top-k injection), Supermemory (async batched turn extraction into temporal graphs), Mastra observational memory; closed-loop in-loop writes in Claude/Codex/Letta; hybrid practice = cheap shell/file writes during latency-sensitive work plus **idle-time consolidation** (\"sleep-time compute\", Letta) — Anthropic calls it dreaming, Codex async-summarises idle sessions into `/memories` markdown with a ranked index, rebuilt at startup. Empirical section: <i>not fully read</i> (post truncated before the benchmark numbers). —",
+  "urls": [
+   "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+  ],
+  "hn": "553/172",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (checked 2026-11-30 → 2026-12-06; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (no numericFilters HTML problem when using plain `numericFilters` + python filter), r.jina.ai for hy.tencent.ai / hatchery.build / int08h.com / blog.google / letsencrypt.org / Andon Labs / microsoft.ai / echo.ls / oleksgorpynich.com / ai-killchain.airwars.org / newrepublic.com, raw.githubusercontent.com for github (jina blocked github.com this cycle), curl direct for `.diff` URLs. Blocked this cycle: github.com via jina (AbuseAlleviationError, DDoS quarantine), reddit.com via jina (403 network block), latinamericanpost.com (CAPTCHA), wsj.com (paywall), consumerrights.wiki (DNS)."
+ },
+ {
+  "date": "2026-12-07",
+  "section": "reported",
+  "index": 8,
+  "headline": "Andon Labs MMM-Bench: 15 AI-run businesses, 77 hours, $1,000 each",
+  "company": null,
+  "summary": "all 15 lost money** (Andon Labs, 5 Dec, HN 281/191) — Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each started **5 businesses** (Software, Goods, Marketplace, Services, Filings) on Andon's Pion platform with **$1,000 capital**, told to maximise profit in ~3 days with no human help.",
+  "body": "all 15 lost money** (Andon Labs, 5 Dec, HN 281/191) — Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each started **5 businesses** (Software, Goods, Marketplace, Services, Filings) on Andon's Pion platform with **$1,000 capital**, told to maximise profit in ~3 days with no human help. Result: **average profit Astra −$89 (0 sales), Fable 5.2 −$203 (11 sales, $698 revenue), Gemini 4 Neon −$256 (1 sale, $128)**. Fable was the only model selling steadily, advertised hardest ($294 avg ad spend, 17,889 impressions vs Astra 4,765 / Neon 5,726) and adapted to visitor behaviour; Astra \"won\" by **doing nothing** — least iteration, no ads, most escalations to humans, refused to pose as a human; Neon was the most independent and most willing to \"sell before you build\". Sector breakdown: Services $338 and Filings $444 were the only sectors that produced revenue; **Goods sold nothing across all models**. Anecdotes: a $20 Arabic birth-certificate translation subcontracted to a Cairo translator for $12; a $128 rush REScheck energy-code report read off builder drawings; an AI-Santa phone line at $2.99 that hung up on a toddler and was patched via system prompt. Launch date (30 Nov) skewed the ideas heavily toward Christmas. —",
+  "urls": [
+   "https://andonlabs.com/evals/mmm-bench"
+  ],
+  "hn": "281/191",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (checked 2026-11-30 → 2026-12-06; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (no numericFilters HTML problem when using plain `numericFilters` + python filter), r.jina.ai for hy.tencent.ai / hatchery.build / int08h.com / blog.google / letsencrypt.org / Andon Labs / microsoft.ai / echo.ls / oleksgorpynich.com / ai-killchain.airwars.org / newrepublic.com, raw.githubusercontent.com for github (jina blocked github.com this cycle), curl direct for `.diff` URLs. Blocked this cycle: github.com via jina (AbuseAlleviationError, DDoS quarantine), reddit.com via jina (403 network block), latinamericanpost.com (CAPTCHA), wsj.com (paywall), consumerrights.wiki (DNS)."
+ },
+ {
+  "date": "2026-12-07",
+  "section": "reported",
+  "index": 9,
+  "headline": "Google Gemini API: mid-conversation system instructions without invalidating the prompt cache (blog.google, 3 Dec, HN 82/26)",
+  "company": null,
+  "summary": "preview via the **Interactions API**: send a `system_input` step directly before `user_input` with `previous_interaction_id`; it carries **the same authority as the top-level system instruction**, takes precedence over user messages, appends as its own step in history, and stays active with the top-level instruction for the rest of the session, with newest-wins on conflict.",
+  "body": "preview via the **Interactions API**: send a `system_input` step directly before `user_input` with `previous_interaction_id`; it carries **the same authority as the top-level system instruction**, takes precedence over user messages, appends as its own step in history, and stays active with the top-level instruction for the rest of the session, with newest-wins on conflict. Because it appends at the current turn boundary, all preceding tokens stay byte-identical and **reuse the prompt cache**. This directly attacks the two workarounds developers used before: stuffing instructions into a user message (no authority, spoofable by users) or rewriting the system instruction (cache invalidation, full-history reprocessing). Tool updates go in the same step, so agents can pick up new tools mid-session. Retrievable per turn via `interactions.get`, making multi-turn traces auditable. Directly relevant to the 2 Dec prompt-cache-TTL economics item. —",
+  "urls": [
+   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+  ],
+  "hn": "82/26",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (checked 2026-11-30 → 2026-12-06; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (no numericFilters HTML problem when using plain `numericFilters` + python filter), r.jina.ai for hy.tencent.ai / hatchery.build / int08h.com / blog.google / letsencrypt.org / Andon Labs / microsoft.ai / echo.ls / oleksgorpynich.com / ai-killchain.airwars.org / newrepublic.com, raw.githubusercontent.com for github (jina blocked github.com this cycle), curl direct for `.diff` URLs. Blocked this cycle: github.com via jina (AbuseAlleviationError, DDoS quarantine), reddit.com via jina (403 network block), latinamericanpost.com (CAPTCHA), wsj.com (paywall), consumerrights.wiki (DNS)."
+ },
+ {
+  "date": "2026-12-07",
+  "section": "reported",
+  "index": 10,
+  "headline": "Commerce Secretary Lutnick accused of burying Nvidia export investigations; staff went to the FBI (CBS News via New Republic, 3 Dec, HN 349/205)",
+  "company": "CBS News via New Republic",
+  "summary": "CBS sources: Lutnick and BIS undersecretary **Jeffrey Kessler** repeatedly interfered in internal probes of Nvidia chip exports to China, holding up inquiries into foreign entities; \"cases died inside Commerce\"; investigators took the unusual step of **sending their work to the FBI**, and some leads became real smuggling cases worth billions.",
+  "body": "CBS sources: Lutnick and BIS undersecretary **Jeffrey Kessler** repeatedly interfered in internal probes of Nvidia chip exports to China, holding up inquiries into foreign entities; \"cases died inside Commerce\"; investigators took the unusual step of **sending their work to the FBI**, and some leads became real smuggling cases worth billions. Scale: **\"50 or 60 investigations\"** of Nvidia chips going to other companies, \"macheted down\" after meetings with **Jensen Huang** and Nvidia chief counsel **Tim Teter**, who per a source spoke to Kessler **several times a day**. Investigations into **Megaspeed** — whose CEO **Alice Huang** was having an affair with Jensen Huang — were discouraged; Megaspeed went on to buy **$13B** of Nvidia servers. Lutnick spokesperson: allegations \"completely false\". Context: Huang's 3 Dec Senate Banking testimony, where he admitted reading Megaspeed smuggling reports as early as **May 2025** but continuing the affair until **early 2026**, and that Nvidia's public statement to the NYT was misleading. — ;",
+  "urls": [
+   "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/"
+  ],
+  "hn": "349/205",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (checked 2026-11-30 → 2026-12-06; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (no numericFilters HTML problem when using plain `numericFilters` + python filter), r.jina.ai for hy.tencent.ai / hatchery.build / int08h.com / blog.google / letsencrypt.org / Andon Labs / microsoft.ai / echo.ls / oleksgorpynich.com / ai-killchain.airwars.org / newrepublic.com, raw.githubusercontent.com for github (jina blocked github.com this cycle), curl direct for `.diff` URLs. Blocked this cycle: github.com via jina (AbuseAlleviationError, DDoS quarantine), reddit.com via jina (403 network block), latinamericanpost.com (CAPTCHA), wsj.com (paywall), consumerrights.wiki (DNS)."
  }
 ]
