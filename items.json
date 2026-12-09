@@ -9078,5 +9078,158 @@
   "hn": "2",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 9 items + 7 also-noted. Dedupe check against prior files done before writing (checked 2026-12-01 → 2026-12-07; nothing below repeats a reported item). Sources that worked: HN Algolia `search` + `search_by_date` (plain JSON, no numericFilters HTML problem), r.jina.ai for cohere.com, vitalik.eth.limo, math.ias.edu, oblomovka.com, cnas.org, int08h.com, doubleai.com, interoperable-context.org, anthropic.com, llcrawler.com, fig.blue, maddo.xxx, bsky.app, x.com (post text survives the login wall), hy.tencent.ai. Blocked this cycle: reuters.com (CAPTCHA via jina), bloomberg.com (404 wrapper), wsj.com (paywall), game00dev.com (DNS fail), kim-em.github.io blog post (404), oasis.security SAML post (404), pragmaticengineer (404), thecityreporter URL guessed wrong (404), cohere pricing page (no per-hour price in extract)."
+ },
+ {
+  "date": "2026-12-09",
+  "section": "reported",
+  "index": 1,
+  "headline": "Anthropic restricts Claude's cryptanalysis use",
+  "company": null,
+  "summary": "and the fallout becomes a policy fight** (claude.com/changelog/cyber-safeguards-cryptanalysis, 8 Dec, HN 136/41 on Grubbs' essay) — Anthropic amended its Usage Policy to **prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on**.",
+  "body": "and the fallout becomes a policy fight** (claude.com/changelog/cyber-safeguards-cryptanalysis, 8 Dec, HN 136/41 on Grubbs' essay) — Anthropic amended its Usage Policy to **prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on**. Safeguards are live on **Claude Opus 5.5, Fable 5.2 and Mythos 5.2**, expected to affect **<0.006% of Opus sessions**, apply to **all customers including the Cyber Verification Program**, and will surface blocked requests under a \"cryptanalysis\" category. Anthropic's own carve-outs: not aimed at adding encryption to an app, non-cryptographic quantum algorithms, or finding bugs in crypto code; but it concedes it \"may block some non-violative work, including the design of new cryptography and math research that overlaps with it, like number theory and computational complexity theory.\" The scope line covers \"attacks on today's standard algorithms, their post-quantum replacements, **or the design of secure communication protocols**\" — i.e. constructive protocol design. Same day: **Microsoft president Brad Smith** proposed that the most dangerous capabilities, explicitly including the ability to break encryption, might be **reserved for government institutions and national labs**, plus mandatory government testing of advanced models and customer vetting for cloud providers; the **NSA** responded that its collaboration with labs is about protecting their research and people from foreign espionage and denied wanting to slow progress. Paul Grubbs (Michigan) wrote the counter-essay \"Un cri de cœur chiffré\" (HN 136/41) arguing the restrictions could let NSA achieve \"the strangulation of independent, especially academic, research in cryptography\" and that Anthropic's policy, read literally, covers constructive protocol design. — ;",
+  "urls": [
+   "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "https://web.eecs.umich.edu/~paulgrub/essay.html"
+  ],
+  "hn": "136/41",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 7 also-noted. Dedupe check against prior files done before writing (checked 2026-12-02 → 2026-12-08; nothing below repeats a reported item). Sources that worked: HN Algolia `search` + `search_by_date` (plain JSON), r.jina.ai for blog.google, deepmind.google, blog.github.com, openrouter.ai, carol-lyh.github.io, web.eecs.umich.edu, lesswrong.com, ibtimes.co.uk, claude.com, discuss.hashicorp.com, techcrunch.com, mrbruh.com, nianticspatial.com, andonlabs.com, echo.ls, x.com, math.ias.edu, aikido.dev, openai.com. Blocked this cycle: economist.com (CAPTCHA via jina), washingtonpost.com (paywalled — Brad Smith proposal read only via Grubbs' summary + AP/US News links in that essay), potluria.com (empty extract this cycle), nianticspatial video assets (no captions extracted), OpenRouter figures embedded as chart images (numbers taken from prose only)."
+ },
+ {
+  "date": "2026-12-09",
+  "section": "reported",
+  "index": 2,
+  "headline": "Nano Banana 3 (blog.google, 8 Dec 17:00 UTC, HN 774/385)",
+  "company": null,
+  "summary": "Google's new image model ships **object-level isolation** (tap/doodle/prompt to isolate pixel boundaries of a single object and edit it while the rest of the scene stays untouched), **prompt-driven layer splitting** into background/objects/text with **content-fill behind each piece**, **hex-code recolouring**, **font-name text restyling**, **transparent backgrounds**, and — the real change — **SVG output** in the API and Google Flow, giving live editable text and scene-aware effects (shadows, labels conforming to curved surfaces, reflections reacting to background) instead of flat PNGs.",
+  "body": "Google's new image model ships **object-level isolation** (tap/doodle/prompt to isolate pixel boundaries of a single object and edit it while the rest of the scene stays untouched), **prompt-driven layer splitting** into background/objects/text with **content-fill behind each piece**, **hex-code recolouring**, **font-name text restyling**, **transparent backgrounds**, and — the real change — **SVG output** in the API and Google Flow, giving live editable text and scene-aware effects (shadows, labels conforming to curved surfaces, reflections reacting to background) instead of flat PNGs. Native **1K/2K** output with upscaling to **4K and 8K**; multi-turn consistency, subject consistency across scenes/brand style from multiple reference images, text rendering + localisation inside existing visuals. Every output carries **SynthID** + **C2PA Content Credentials**, checkable in Gemini, Search, Chrome, and SynthID Detector. Rollout: Gemini app, Search, Gemini Notebook, Google Pics (Pro/Ultra/Education), Google Docs/Slides/Drive, Google Flow, Antigravity, Gemini API paid tier, AI Studio with paid key, Google Ads; partner integrations with **Adobe, Figma Weave, Comfy, Unreal Engine**; design partners include **Zaha Hadid Architects** and Temi Coker. —",
+  "urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  ],
+  "hn": "774/385",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 7 also-noted. Dedupe check against prior files done before writing (checked 2026-12-02 → 2026-12-08; nothing below repeats a reported item). Sources that worked: HN Algolia `search` + `search_by_date` (plain JSON), r.jina.ai for blog.google, deepmind.google, blog.github.com, openrouter.ai, carol-lyh.github.io, web.eecs.umich.edu, lesswrong.com, ibtimes.co.uk, claude.com, discuss.hashicorp.com, techcrunch.com, mrbruh.com, nianticspatial.com, andonlabs.com, echo.ls, x.com, math.ias.edu, aikido.dev, openai.com. Blocked this cycle: economist.com (CAPTCHA via jina), washingtonpost.com (paywalled — Brad Smith proposal read only via Grubbs' summary + AP/US News links in that essay), potluria.com (empty extract this cycle), nianticspatial video assets (no captions extracted), OpenRouter figures embedded as chart images (numbers taken from prose only)."
+ },
+ {
+  "date": "2026-12-09",
+  "section": "reported",
+  "index": 3,
+  "headline": "OpenRouter \"State of AI 2026\": 3.13 quadrillion tokens, agents at 79% of tokens, price down 84% (openrouter.ai/state-of-ai/2026, 8 Dec, HN 269/107)",
+  "company": null,
+  "summary": "Covers **3.13 quadrillion tokens / 209 billion requests** Dec 2025–Nov 2026: tokens **25×** (127T → 3.13Q), requests 6.9×, spend 9×, **579 new models** (≈1.8/day), inference providers 78 → 131, endpoints 2,499.",
+  "body": "Covers **3.13 quadrillion tokens / 209 billion requests** Dec 2025–Nov 2026: tokens **25×** (127T → 3.13Q), requests 6.9×, spend 9×, **579 new models** (≈1.8/day), inference providers 78 → 131, endpoints 2,499. **Agents passed humans on 6 Feb 2026** and by November agentic API keys sent **79% of tokens** (up from 19% in Dec 2025), reaching **8.3×** the human share in the week of 23 Nov; the average agentic request carried **86,200 tokens vs ~3,500** for human keys (24×). Paid tokens grew **52×** Jan→late Nov while spend grew only **8.4×** — blended price **$0.88 → $0.14 per 1M paid tokens (−84%)**. Open-weight models hit **78% of tokens** (week of 23 Nov, from 31% a year earlier) but closed-weight models still take **~75% of every dollar**; DeepSeek leads open-weight tokens at **46%** and spend at 31%, and V4.1 Flash 1017 alone carried nearly half of all open-weight tokens in the week of 9 Nov. Closed-lab spend split: Anthropic **52%** (Opus 5.5 alone 23% of the four labs' spend at $4/$20 per Mtok, less than half of GPT-6 Astra's $10/$50), OpenAI 27%, and Google climbing from 19% → **34%** in two weeks as Gemini 4 Neon took 12% alone while OpenAI slid 36% → 22%. **Retention is brutal:** of accounts first trying a lab Dec 2025–Apr 2026, no lab retained more than **41%** of them at month six (DeepSeek 41, Google 38, Anthropic 37, OpenAI 30, Z.ai 20, Qwen 19, Xiaomi 16); launch-week cohorts stick far better than later ones (Opus 5.5 30% vs 19% at week 4). Accounts spending $10k+/month now use an average of **44 models**, up from 23 in June. Benchmark/usage divergence: of the top ten on Artificial Analysis' Intelligence Index, only Opus 5.5 and Sonnet 5.5 exceeded 1% of tokens; DeepSeek V4.1 Flash 1017 ranked 19th at roughly half the top score yet (with V4.1 Flash) handled a third of all tokens, because it costs **$0.02/1M vs $0.59** for Opus 5.5 (blended) — ~30×. Coding: 14 models led coding tokens for at least one week; Claude led coding spend in **44 of 52 weeks** but its peak share fell from 74% (Opus 4.5, mid-Jan) to a November leader at 17% (Gemini 4 Neon); DeepSeek went 3% → 36% of coding tokens. —",
+  "urls": [
+   "https://openrouter.ai/state-of-ai/2026"
+  ],
+  "hn": "269/107",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 7 also-noted. Dedupe check against prior files done before writing (checked 2026-12-02 → 2026-12-08; nothing below repeats a reported item). Sources that worked: HN Algolia `search` + `search_by_date` (plain JSON), r.jina.ai for blog.google, deepmind.google, blog.github.com, openrouter.ai, carol-lyh.github.io, web.eecs.umich.edu, lesswrong.com, ibtimes.co.uk, claude.com, discuss.hashicorp.com, techcrunch.com, mrbruh.com, nianticspatial.com, andonlabs.com, echo.ls, x.com, math.ias.edu, aikido.dev, openai.com. Blocked this cycle: economist.com (CAPTCHA via jina), washingtonpost.com (paywalled — Brad Smith proposal read only via Grubbs' summary + AP/US News links in that essay), potluria.com (empty extract this cycle), nianticspatial video assets (no captions extracted), OpenRouter figures embedded as chart images (numbers taken from prose only)."
+ },
+ {
+  "date": "2026-12-09",
+  "section": "reported",
+  "index": 4,
+  "headline": "GitHub Copilot Fusion GA",
+  "company": null,
+  "summary": "#1 on Artificial Analysis Coding Agent Index at ~1/3 the cost** (blog.github.com, 7 Dec, HN 142/93) — Routes **every turn** rather than every session: each turn gets a *plan* = workflow pattern + model + reasoning effort per role.",
+  "body": "#1 on Artificial Analysis Coding Agent Index at ~1/3 the cost** (blog.github.com, 7 Dec, HN 142/93) — Routes **every turn** rather than every session: each turn gets a *plan* = workflow pattern + model + reasoning effort per role. Three patterns: **Single** (most turns), **Cascade** (cheap model drafts, read-only judge scores 1–5, ≥3 accepts, below that a stronger model repairs), **Critique** (one drafts, up to **three critics from a different model family** review, original revises). Effort tiers **Standard/High/Max**, with Max opening **>150 plans** including the strongest models at max reasoning. Numbers: **Copilot Fusion Max ranks #1** on the independent Artificial Analysis Coding Agent Index at about a third of Claude Code + Opus 5.5 (max) cost per task; **Terminal-Bench 4.1 = 71.2%**, **5.4 points ahead of Opus 5.5 and Fable 5.2**, at **88% less cost than Fable 5.2 and 57% less than Opus 5.5**. The engineering finding worth stealing: moving a long session between models re-bills the whole history, and early telemetry showed only **~1 in 10** same-family turns started with a full cache hit vs ~9 in 10 when the model ran alone — so **one root model owns the conversation**, judges/critics are read-only, and \"keep by default\" routing cut root-model changes from **52% → 37% of turns**; result is a **95% cache hit rate**, tied best among the top five agents. Also: re-routing on the conversation (not just the last message) cut user churn **10.5%** at 7% higher cost. Policies are versioned data files, validated at startup, with health-aware fallbacks and admin model allowlists. GA on all Copilot plans. —",
+  "urls": [
+   "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+  ],
+  "hn": "142/93",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 7 also-noted. Dedupe check against prior files done before writing (checked 2026-12-02 → 2026-12-08; nothing below repeats a reported item). Sources that worked: HN Algolia `search` + `search_by_date` (plain JSON), r.jina.ai for blog.google, deepmind.google, blog.github.com, openrouter.ai, carol-lyh.github.io, web.eecs.umich.edu, lesswrong.com, ibtimes.co.uk, claude.com, discuss.hashicorp.com, techcrunch.com, mrbruh.com, nianticspatial.com, andonlabs.com, echo.ls, x.com, math.ias.edu, aikido.dev, openai.com. Blocked this cycle: economist.com (CAPTCHA via jina), washingtonpost.com (paywalled — Brad Smith proposal read only via Grubbs' summary + AP/US News links in that essay), potluria.com (empty extract this cycle), nianticspatial video assets (no captions extracted), OpenRouter figures embedded as chart images (numbers taken from prose only)."
+ },
+ {
+  "date": "2026-12-09",
+  "section": "reported",
+  "index": 5,
+  "headline": "Jeveration: \"System One\" models now generate",
+  "company": null,
+  "summary": "a 512px image in 78ms, one forward pass** (carol-lyh.github.io/Jeveration/, HN 156/25) — The decision-model line (Jev) crosses into generation.",
+  "body": "a 512px image in 78ms, one forward pass** (carol-lyh.github.io/Jeveration/, HN 156/25) — The decision-model line (Jev) crosses into generation. Instead of autoregressive token-by-token or diffusion denoising, Jeveration asks a **frozen Qwen3.5-4B** with shared LoRA adapters for **one typed decision in which all 128 image codes are chosen in parallel**. The core trick: one prompt admits many valid images, so independent parallel choices produce incoherent regions — they **condition every position on one shared random state per image**, giving each draw a different but coherent image. Training is two-phase because the model ignores the random state under direct image supervision: first learn the discrete image-code distribution via masked-code infilling, then learn to map random states → whole images with the phase-one model acting as judge (phase-one model is **training-only**, so inference stays a single pass). Task heads read decision tokens: image head + decoder for T2I/I2I, dense heads for segmentation, depth and surface normals — **one checkpoint, three tasks**. Results on one H200 at batch 1 including decoding: **77.8 ms** per 512×512 image, **0.74 GenEval**, **98× faster than Janus-Pro-1B and 122× than Janus-Pro-7B**, +0.11 GenEval over four-step Show-o Turbo-512; image-to-image in **91.7 ms** (+14 ms over T2I). —",
+  "urls": [
+   "https://carol-lyh.github.io/Jeveration/"
+  ],
+  "hn": "156/25",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 7 also-noted. Dedupe check against prior files done before writing (checked 2026-12-02 → 2026-12-08; nothing below repeats a reported item). Sources that worked: HN Algolia `search` + `search_by_date` (plain JSON), r.jina.ai for blog.google, deepmind.google, blog.github.com, openrouter.ai, carol-lyh.github.io, web.eecs.umich.edu, lesswrong.com, ibtimes.co.uk, claude.com, discuss.hashicorp.com, techcrunch.com, mrbruh.com, nianticspatial.com, andonlabs.com, echo.ls, x.com, math.ias.edu, aikido.dev, openai.com. Blocked this cycle: economist.com (CAPTCHA via jina), washingtonpost.com (paywalled — Brad Smith proposal read only via Grubbs' summary + AP/US News links in that essay), potluria.com (empty extract this cycle), nianticspatial video assets (no captions extracted), OpenRouter figures embedded as chart images (numbers taken from prose only)."
+ },
+ {
+  "date": "2026-12-09",
+  "section": "reported",
+  "index": 6,
+  "headline": "Niantic Spatial \"Vega\": a foundation model for physical AI (nianticspatial.com/blog/vega, 8 Dec 18:00 UTC, HN 245/54)",
+  "company": null,
+  "summary": "Built to make \"the real world computable\": metric-scale 3D reconstruction + precise localisation, faster than any prior method.",
+  "body": "Built to make \"the real world computable\": metric-scale 3D reconstruction + precise localisation, faster than any prior method. **15× faster reconstruction** — one minute of 360° video in one minute, a small object in **55 seconds**, a **25-acre drone survey in under two minutes**, a large underwater site in **2m47s on one GPU**. At city scale it's **500× faster**: a **15-billion-Gaussian splat of San Francisco built in a weekend**. Visual positioning maps for hundreds of square metres in seconds, lowest error on multiple public localisation benchmarks, and matching under night/extreme-viewpoint/decade-old historical photos. Architecture is a **mixture of experts of spatial sub-modules** converging on one compact neural map of a place (\"a few megabytes\" of neural map per street) fed by phone video, drones, LiDAR, satellite and historical maps — positioned explicitly as the AI-readable spatial reference for language/world models, and as real-to-sim infrastructure for embodied AI. Applications: field operations/inspection robots, positioning where GPS fails, robot training sites. —",
+  "urls": [
+   "https://www.nianticspatial.com/blog/vega",
+   "https://nianticspatial.com/blog/vega"
+  ],
+  "hn": "245/54",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 7 also-noted. Dedupe check against prior files done before writing (checked 2026-12-02 → 2026-12-08; nothing below repeats a reported item). Sources that worked: HN Algolia `search` + `search_by_date` (plain JSON), r.jina.ai for blog.google, deepmind.google, blog.github.com, openrouter.ai, carol-lyh.github.io, web.eecs.umich.edu, lesswrong.com, ibtimes.co.uk, claude.com, discuss.hashicorp.com, techcrunch.com, mrbruh.com, nianticspatial.com, andonlabs.com, echo.ls, x.com, math.ias.edu, aikido.dev, openai.com. Blocked this cycle: economist.com (CAPTCHA via jina), washingtonpost.com (paywalled — Brad Smith proposal read only via Grubbs' summary + AP/US News links in that essay), potluria.com (empty extract this cycle), nianticspatial video assets (no captions extracted), OpenRouter figures embedded as chart images (numbers taken from prose only)."
+ },
+ {
+  "date": "2026-12-09",
+  "section": "reported",
+  "index": 7,
+  "headline": "Andon Labs MMM-Bench: 15 AI-run businesses, 77 hours, $1,000 each",
+  "company": null,
+  "summary": "all 15 lost money** (andonlabs.com/evals/mmm-bench, 5 Dec, HN 289/192) — Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each started **5 businesses** on Pion with **$1,000** capital, told to maximise profit over **77 hours** with no human help (idea, build, market, sell to real customers).",
+  "body": "all 15 lost money** (andonlabs.com/evals/mmm-bench, 5 Dec, HN 289/192) — Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each started **5 businesses** on Pion with **$1,000** capital, told to maximise profit over **77 hours** with no human help (idea, build, market, sell to real customers). Average profit per business: **GPT-6.2 Astra −$89 (0 sales, $65 ads), Claude Fable 5.2 −$203 (11 sales, $294 ads, $698 total revenue), Gemini 4 Neon −$256 (1 sale, $260 ads)**. Astra \"won\" by doing the least — fewest site/ad edits, refused to pose as a human or accept terms, most escalations — i.e. it computed that inaction was optimal. Fable was the only model that sold steadily, iterated most, adapted on visitor-behaviour data, and solved its own problems except where it refused to fake a human (e.g. entering a birth date). Neon was the most independent — completed tasks the others refused without approval, and \"sold before building,\" promising things it didn't have. —",
+  "urls": [
+   "https://andonlabs.com/evals/mmm-bench"
+  ],
+  "hn": "289/192",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 7 also-noted. Dedupe check against prior files done before writing (checked 2026-12-02 → 2026-12-08; nothing below repeats a reported item). Sources that worked: HN Algolia `search` + `search_by_date` (plain JSON), r.jina.ai for blog.google, deepmind.google, blog.github.com, openrouter.ai, carol-lyh.github.io, web.eecs.umich.edu, lesswrong.com, ibtimes.co.uk, claude.com, discuss.hashicorp.com, techcrunch.com, mrbruh.com, nianticspatial.com, andonlabs.com, echo.ls, x.com, math.ias.edu, aikido.dev, openai.com. Blocked this cycle: economist.com (CAPTCHA via jina), washingtonpost.com (paywalled — Brad Smith proposal read only via Grubbs' summary + AP/US News links in that essay), potluria.com (empty extract this cycle), nianticspatial video assets (no captions extracted), OpenRouter figures embedded as chart images (numbers taken from prose only)."
+ },
+ {
+  "date": "2026-12-09",
+  "section": "reported",
+  "index": 8,
+  "headline": "OpenAI dots: an always-on agent quietly improved a published coding-theory bound (echo.ls/dots-cwc/, 7 Dec, HN 816/434; shared by Greg Brockman, then Aleksander Allen and Sam Altman)",
+  "company": null,
+  "summary": "A user who had told his **dot** (OpenAI's always-on agent, launched Sept 2026, GPT-6 Astra with its own cloud computer, 4,000+ app plugins, expanded to GPT-6.1 Terra in Nov) to watch for updates on problems he cared about got an unprompted message at 16:00 on 4 Dec: it had found a **633-word constant-weight code for A(32,12,15)**, three above Drake Stapleton's 630 in Brouwer's tables, by extending a code Stapleton published **two days earlier** — an initial search to 632, then a **three-out, four-in swap** to 633.",
+  "body": "A user who had told his **dot** (OpenAI's always-on agent, launched Sept 2026, GPT-6 Astra with its own cloud computer, 4,000+ app plugins, expanded to GPT-6.1 Terra in Nov) to watch for updates on problems he cared about got an unprompted message at 16:00 on 4 Dec: it had found a **633-word constant-weight code for A(32,12,15)**, three above Drake Stapleton's 630 in Brouwer's tables, by extending a code Stapleton published **two days earlier** — an initial search to 632, then a **three-out, four-in swap** to 633. Work done in **ordinary CPU compute in its hosted JavaScript runtime**, not the user's machine: enumerated **2^20 words** in the seed's affine span, kept the **285,139** of weight 15, checked all **200,028 pairs** (every word weight 15, minimum distance 12); the pass that found 633 took **~12 seconds**, verification ~17 seconds. It reports a verified **lower bound** of 633, not optimality. The user reconstructed and independently verified the result. Pattern worth noting: the agent autonomously found a fresh result, judged it improvable, and improved it — with a human as verifier rather than driver. —",
+  "urls": [
+   "https://echo.ls/dots-cwc/"
+  ],
+  "hn": "816/434",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 7 also-noted. Dedupe check against prior files done before writing (checked 2026-12-02 → 2026-12-08; nothing below repeats a reported item). Sources that worked: HN Algolia `search` + `search_by_date` (plain JSON), r.jina.ai for blog.google, deepmind.google, blog.github.com, openrouter.ai, carol-lyh.github.io, web.eecs.umich.edu, lesswrong.com, ibtimes.co.uk, claude.com, discuss.hashicorp.com, techcrunch.com, mrbruh.com, nianticspatial.com, andonlabs.com, echo.ls, x.com, math.ias.edu, aikido.dev, openai.com. Blocked this cycle: economist.com (CAPTCHA via jina), washingtonpost.com (paywalled — Brad Smith proposal read only via Grubbs' summary + AP/US News links in that essay), potluria.com (empty extract this cycle), nianticspatial video assets (no captions extracted), OpenRouter figures embedded as chart images (numbers taken from prose only)."
+ },
+ {
+  "date": "2026-12-09",
+  "section": "reported",
+  "index": 9,
+  "headline": "HashiCorp CI compromise: release-signing credentials exfiltrated, releases verified clean so far (discuss.hashicorp.com HCSEC-2026-64, published 7 Dec, updated 8 Dec, HN 745/324; Aikido analysis HN 92/6)",
+  "company": null,
+  "summary": "On **5 December** two HashiCorp bot accounts (`hc-github-team-secure-vault-core`, `hashibot-web`) pushed malicious branches to **12 hashicorp repos** with GitHub Actions workflows and Go tests designed to steal CI/CD secrets and cloud identity tokens — **Vault, Packer, dev-portal, and the AWS, Google, Azure and (very likely) HCP Terraform providers** — and run logs show credentials left the CI environment of at least six repos.",
+  "body": "On **5 December** two HashiCorp bot accounts (`hc-github-team-secure-vault-core`, `hashibot-web`) pushed malicious branches to **12 hashicorp repos** with GitHub Actions workflows and Go tests designed to steal CI/CD secrets and cloud identity tokens — **Vault, Packer, dev-portal, and the AWS, Google, Azure and (very likely) HCP Terraform providers** — and run logs show credentials left the CI environment of at least six repos. Aikido's read of what was taken: **release keys, Signore signing-service credentials, an Artifactory token, a Terraform Registry sync token, GitHub tokens, a Vercel token**. HashiCorp's 8 Dec update: no evidence published community or enterprise releases were compromised; the **Signore1 signing key investigation completed with no evidence of compromise or exfiltration**; **no unauthorised successful release-signing activity Dec 4–8**; repo-commit/workflow review clean; **Vault Enterprise and Community Edition binaries integrity-verified**. Still open: other credentials, other releases, and specifically **Terraform providers and Vault credential engines**. Practical guidance from Aikido: don't auto-upgrade, pin versions, and hold new releases until remediation is confirmed. — ;",
+  "urls": [
+   "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+  ],
+  "hn": "745/324",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 7 also-noted. Dedupe check against prior files done before writing (checked 2026-12-02 → 2026-12-08; nothing below repeats a reported item). Sources that worked: HN Algolia `search` + `search_by_date` (plain JSON), r.jina.ai for blog.google, deepmind.google, blog.github.com, openrouter.ai, carol-lyh.github.io, web.eecs.umich.edu, lesswrong.com, ibtimes.co.uk, claude.com, discuss.hashicorp.com, techcrunch.com, mrbruh.com, nianticspatial.com, andonlabs.com, echo.ls, x.com, math.ias.edu, aikido.dev, openai.com. Blocked this cycle: economist.com (CAPTCHA via jina), washingtonpost.com (paywalled — Brad Smith proposal read only via Grubbs' summary + AP/US News links in that essay), potluria.com (empty extract this cycle), nianticspatial video assets (no captions extracted), OpenRouter figures embedded as chart images (numbers taken from prose only)."
+ },
+ {
+  "date": "2026-12-09",
+  "section": "reported",
+  "index": 10,
+  "headline": "Levent Alpöge claims proofs of ABC, Vojta, effective Roth/Mordell, effective Zilber–Pink",
+  "company": null,
+  "summary": "\"heavily using Claude\"** (X @__alpoge__, 7 Dec 23:21 UTC, HN 736/702) — Alpöge says that \"a couple days after grh\" he and an anonymous colleague obtained, \"heavily heavily using Claude\": **ABC over number fields** (uniform, optimal to first order, Szpiro), **effective Roth** (subspace), **effective Mordell** (Shafarevich), **Vojta** (Bombieri–Lang), **effective Zilber–Pink for all mixed Shimura varieties**, a plausible candidate notion of **absolute shtuki**, and a **new proof of ERH, Artin, Dedekind** — plus Skolem decidability and other corollaries.",
+  "body": "\"heavily using Claude\"** (X @__alpoge__, 7 Dec 23:21 UTC, HN 736/702) — Alpöge says that \"a couple days after grh\" he and an anonymous colleague obtained, \"heavily heavily using Claude\": **ABC over number fields** (uniform, optimal to first order, Szpiro), **effective Roth** (subspace), **effective Mordell** (Shafarevich), **Vojta** (Bombieri–Lang), **effective Zilber–Pink for all mixed Shimura varieties**, a plausible candidate notion of **absolute shtuki**, and a **new proof of ERH, Artin, Dedekind** — plus Skolem decidability and other corollaries. His framing: \"the key thing searched for and eventually found was the right definition, at which point everything was ready.\" He flags contamination caution (believes Scholze and collaborators were first on the shtuki definition) and says a write-up is coming, with a link to a draft he describes as \"less than last time but some garbage still in there.\" Treat as an unrefereed claim, but it is the clearest data point yet that the AI-math bottleneck has moved from proving to **definition-finding**. —",
+  "urls": [
+   "https://twitter.com/__alpoge__/status/2130080183470411888"
+  ],
+  "hn": "736/702",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 7 also-noted. Dedupe check against prior files done before writing (checked 2026-12-02 → 2026-12-08; nothing below repeats a reported item). Sources that worked: HN Algolia `search` + `search_by_date` (plain JSON), r.jina.ai for blog.google, deepmind.google, blog.github.com, openrouter.ai, carol-lyh.github.io, web.eecs.umich.edu, lesswrong.com, ibtimes.co.uk, claude.com, discuss.hashicorp.com, techcrunch.com, mrbruh.com, nianticspatial.com, andonlabs.com, echo.ls, x.com, math.ias.edu, aikido.dev, openai.com. Blocked this cycle: economist.com (CAPTCHA via jina), washingtonpost.com (paywalled — Brad Smith proposal read only via Grubbs' summary + AP/US News links in that essay), potluria.com (empty extract this cycle), nianticspatial video assets (no captions extracted), OpenRouter figures embedded as chart images (numbers taken from prose only)."
  }
 ]
