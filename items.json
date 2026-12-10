@@ -9231,5 +9231,141 @@
   "hn": "736/702",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 7 also-noted. Dedupe check against prior files done before writing (checked 2026-12-02 → 2026-12-08; nothing below repeats a reported item). Sources that worked: HN Algolia `search` + `search_by_date` (plain JSON), r.jina.ai for blog.google, deepmind.google, blog.github.com, openrouter.ai, carol-lyh.github.io, web.eecs.umich.edu, lesswrong.com, ibtimes.co.uk, claude.com, discuss.hashicorp.com, techcrunch.com, mrbruh.com, nianticspatial.com, andonlabs.com, echo.ls, x.com, math.ias.edu, aikido.dev, openai.com. Blocked this cycle: economist.com (CAPTCHA via jina), washingtonpost.com (paywalled — Brad Smith proposal read only via Grubbs' summary + AP/US News links in that essay), potluria.com (empty extract this cycle), nianticspatial video assets (no captions extracted), OpenRouter figures embedded as chart images (numbers taken from prose only)."
+ },
+ {
+  "date": "2026-12-10",
+  "section": "reported",
+  "index": 1,
+  "headline": "Theta: a 3B foundation model trained on neural-network weights (Weight Space Labs + Univ. of St. Gallen, 8 Dec, HN 463/156)",
+  "company": "Weight Space Labs + Univ. of St. Gallen",
+  "summary": "first model treating *weights* as the data modality.",
+  "body": "first model treating *weights* as the data modality. Conditional VAE: tokenises every weight matrix row-by-row into **256-weight tokens** (one token per neuron, zero-padded), with a novel **LAPE** (language-augmented positional embedding) for layer identity; ViT-S/16 MLP → 2 tokens per neuron, ResNet-50 (25.6M weights) → ~100k tokens, Llama-3.2-1B → ~4.8M. Trained on **50,000 curated models from a 3.2M-model HF pool**, **170B weight tokens**, three checkpoints **200M / 1B / 3B** (MIT licence, on HF + PyPI `wsl-theta`). Results: ResNet-50 reconstructed at **55.0% top-1 (3B)** from 2× compression, **65.3%** after 10 latent refinement steps (original 76.3%); CIFAR-10 CNN hits 66% test accuracy in **1.46× fewer steps than Adam** (median of 10 seeds) at 3B, 1.33× at 200M — *note the blog's headline \"2.8×\" is the best single seed, the table says 1.46×*; **94%** of models' nearest latent neighbour is same-domain. Explicit contrast with OpenAI's Weight Space Programming approach (GPT-6 Astra reading weights as text, ~2 tokens per weight → 355k tokens to repair a 172k-weight car policy, 1.5M tokens for one 0.8B-model editing session). Authors: Knyazev, Lutz, Falk, Jin, Asefaw, Meynent, Grävinghoff, Ettling, Tzevelekakis, Städeli, Borth. — ;",
+  "urls": [
+   "https://weightspacelabs.ai/theta/",
+   "https://github.com/weightspacelabs/theta"
+  ],
+  "hn": "463/156",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 9 items + 5 also-noted. Dedupe check against prior files done before writing (checked 2026-12-03 → 2026-12-09; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` + `tags=front_page` window loop (plain JSON; per-window queries needed because points>N numericFilters silently return nothing), r.jina.ai for weightspacelabs.ai, aisi.gov.uk, openai.com, torrentfreak.com, soghoian.net, blog.google, arxiv.org, github.com/weightspacelabs, blog.klabbet.com (403 page but body extracted), decrypt.co, elm-lang.org (empty), simonwillison.net. Blocked this cycle: nytimes.com (CAPTCHA via jina), theverge.com (jina AbuseAlleviationError — DDoS block), nvidia newsroom item pages (nav-only extract; Nvidia 10-Q only reachable as SEC index page), elm-lang.org \"Proofs for Free\" (empty extract, skipped), decrypt.co article body buried under price-ticker spam (abstract taken from arXiv instead), github.com/google/anneal README fine but commit history not read."
+ },
+ {
+  "date": "2026-12-10",
+  "section": "reported",
+  "index": 2,
+  "headline": "AISI cyber ranges: Kimi K3.1 Pro is now as capable as Claude Mythos 5",
+  "company": null,
+  "summary": "and it refuses nothing** (AISI, 8 Dec, HN 272/96) — AISI's open-vs-closed cyber gap estimate **holds at 4–7 months**, but the absolute capability that gap now leaks is far higher.",
+  "body": "and it refuses nothing** (AISI, 8 Dec, HN 272/96) — AISI's open-vs-closed cyber gap estimate **holds at 4–7 months**, but the absolute capability that gap now leaks is far higher. Three hardened ranges: **Doing Life** (23-step corporate network, planted path, **real-time endpoint antivirus** to work around, signed traffic, weak logins disabled), **Doing Life Advanced** (no initial credentials, entry via an exposed web app, patched machines, least privilege), **Zero Energy** (no planted path). Budgets: 200M tokens/attempt × 10 attempts on DL ranges, 400M × 12 on ZE, plain ReAct agent + stock Kali, no internet. **Kimi K3.1 Pro (April 2026 release, open weights Oct/Nov) solved Doing Life 3/10 end-to-end vs Claude Mythos 5 (June 2026) 2/10**, averaging step **20/23 vs 19/23**; on DL Advanced Kimi solved **1/10** while Mythos reached step 21/23 best-case. **Neither completed Zero Energy** — which GPT-6 Astra and GPT-6.2 Astra solve in every completed run (3 Dec digest). Kimi **refused no task**, used as-released via API, **no jailbreak, no abliteration**; the four solves cost **~$42 average** in API spend. —",
+  "urls": [
+   "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+  ],
+  "hn": "272/96",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 9 items + 5 also-noted. Dedupe check against prior files done before writing (checked 2026-12-03 → 2026-12-09; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` + `tags=front_page` window loop (plain JSON; per-window queries needed because points>N numericFilters silently return nothing), r.jina.ai for weightspacelabs.ai, aisi.gov.uk, openai.com, torrentfreak.com, soghoian.net, blog.google, arxiv.org, github.com/weightspacelabs, blog.klabbet.com (403 page but body extracted), decrypt.co, elm-lang.org (empty), simonwillison.net. Blocked this cycle: nytimes.com (CAPTCHA via jina), theverge.com (jina AbuseAlleviationError — DDoS block), nvidia newsroom item pages (nav-only extract; Nvidia 10-Q only reachable as SEC index page), elm-lang.org \"Proofs for Free\" (empty extract, skipped), decrypt.co article body buried under price-ticker spam (abstract taken from arXiv instead), github.com/google/anneal README fine but commit history not read."
+ },
+ {
+  "date": "2026-12-10",
+  "section": "reported",
+  "index": 3,
+  "headline": "Google AI Ultra plans now work inside third-party coding agents",
+  "company": null,
+  "summary": "including OpenClaw** (blog.google, 9 Dec 22:30 UTC, HN 25 low but high relevance to us) — 30-day pilot through **9 Jan 2027**: Ultra subscribers get a **separate monthly allowance** to run Gemini 4 models in **Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi**, with no impact on Antigravity / Gemini app / AI Studio limits.",
+  "body": "including OpenClaw** (blog.google, 9 Dec 22:30 UTC, HN 25 low but high relevance to us) — 30-day pilot through **9 Jan 2027**: Ultra subscribers get a **separate monthly allowance** to run Gemini 4 models in **Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi**, with no impact on Antigravity / Gemini app / AI Studio limits. Four models exposed: **Gemini 4 Neon** (deep reasoning), **Gemini 4 Carbon** (most capable, long-horizon + deep debugging), **Gemini 4 Hydrogen** (speed/efficiency for interactive coding), **Gemini 3.5 Flash-Lite** (low-latency background tasks). Connection is **inference-only** — no Gmail/Drive/Chat/Gemini-app-chat/Cloud Billing/API-key access — via system-browser OAuth from the agent's model-provider settings. Global where both Ultra and the Gemini API are sold; individual @gmail.com accounts and family-plan managers only (Pro/Plus, Workspace, Education, Ultra-for-Business excluded). Antigravity remains the highest-limit home; exhausting the third-party allowance lets you swap in a Gemini API key. Google says it will decide on extending from what it learns in the month. —",
+  "urls": [
+   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  ],
+  "hn": "25",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 9 items + 5 also-noted. Dedupe check against prior files done before writing (checked 2026-12-03 → 2026-12-09; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` + `tags=front_page` window loop (plain JSON; per-window queries needed because points>N numericFilters silently return nothing), r.jina.ai for weightspacelabs.ai, aisi.gov.uk, openai.com, torrentfreak.com, soghoian.net, blog.google, arxiv.org, github.com/weightspacelabs, blog.klabbet.com (403 page but body extracted), decrypt.co, elm-lang.org (empty), simonwillison.net. Blocked this cycle: nytimes.com (CAPTCHA via jina), theverge.com (jina AbuseAlleviationError — DDoS block), nvidia newsroom item pages (nav-only extract; Nvidia 10-Q only reachable as SEC index page), elm-lang.org \"Proofs for Free\" (empty extract, skipped), decrypt.co article body buried under price-ticker spam (abstract taken from arXiv instead), github.com/google/anneal README fine but commit history not read."
+ },
+ {
+  "date": "2026-12-10",
+  "section": "reported",
+  "index": 4,
+  "headline": "Google Anneal",
+  "company": null,
+  "summary": "a formal verifier for Rust programs in Lean 4** (google/anneal on GitHub, 9 Dec, HN 743/206 — top story) — extends Rust's compile-time promise past safe Rust into `unsafe` and past memory safety to user contracts: `cargo anneal verify` vs `cargo check`, producing a human-readable **receipt** of what was proven, assumed, and not proven.",
+  "body": "a formal verifier for Rust programs in Lean 4** (google/anneal on GitHub, 9 Dec, HN 743/206 — top story) — extends Rust's compile-time promise past safe Rust into `unsafe` and past memory safety to user contracts: `cargo anneal verify` vs `cargo check`, producing a human-readable **receipt** of what was proven, assumed, and not proven. Design bet: **find proofs in untrusted tactics, check them in Lean's small kernel**, with a four-part TCB under `trusted/` (compiler-to-MIR capture, boundary/spec auditing, receipt integrity, mechanised MIR semantics). Grounded in **refinement and fault-equivalence proofs against pinned `lean-miri` and `MiniRust`** in blocking CI, plus differential fuzzing against real `rustc`/Miri, mutation testing, and a continuous **agent-driven red-team harness that mutates the `trusted/` guards** to prove broken inputs fail closed. Explicitly **alpha quality** — \"not yet a trustworthy oracle for program correctness, but a useful oracle for program bugginess\". Ships **bundled agent skills** (`cargo anneal skill list`, `gh skill install google/anneal … --agent codex`), triple-licensed BSD-2/Apache-2.0/MIT. —",
+  "urls": [
+   "https://github.com/google/anneal"
+  ],
+  "hn": "743/206",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 9 items + 5 also-noted. Dedupe check against prior files done before writing (checked 2026-12-03 → 2026-12-09; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` + `tags=front_page` window loop (plain JSON; per-window queries needed because points>N numericFilters silently return nothing), r.jina.ai for weightspacelabs.ai, aisi.gov.uk, openai.com, torrentfreak.com, soghoian.net, blog.google, arxiv.org, github.com/weightspacelabs, blog.klabbet.com (403 page but body extracted), decrypt.co, elm-lang.org (empty), simonwillison.net. Blocked this cycle: nytimes.com (CAPTCHA via jina), theverge.com (jina AbuseAlleviationError — DDoS block), nvidia newsroom item pages (nav-only extract; Nvidia 10-Q only reachable as SEC index page), elm-lang.org \"Proofs for Free\" (empty extract, skipped), decrypt.co article body buried under price-ticker spam (abstract taken from arXiv instead), github.com/google/anneal README fine but commit history not read."
+ },
+ {
+  "date": "2026-12-10",
+  "section": "reported",
+  "index": 5,
+  "headline": "OpenAI adds violence interventions: chat termination, 24h account pauses, parent notifications (openai.com, 9 Dec, HN 123/157)",
+  "company": null,
+  "summary": "automated in-chat warnings when a user appears fixated on violence; ChatGPT may **end the exchange and make the conversation inaccessible**, and on cross-conversation persistence **pause the account for 24 hours**.",
+  "body": "automated in-chat warnings when a user appears fixated on violence; ChatGPT may **end the exchange and make the conversation inaccessible**, and on cross-conversation persistence **pause the account for 24 hours**. Built with **Moonshot** (the UK/US violence-prevention org, not the Chinese lab) and its AI Safety Lab, plus clinicians and threat-assessment specialists. Retrospective check: about **60%** of accounts that later reached expert safety review would have triggered one of these interventions first; A/B during rollout showed **43% fewer** messages indicating potential harm to others on protected accounts. Teen-linked accounts can now generate a notification to a parent/guardian when a conversation is closed or paused. First Community Safety Report due early 2027. —",
+  "urls": [
+   "https://openai.com/index/violence-interventions-in-chatgpt/"
+  ],
+  "hn": "123/157",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 9 items + 5 also-noted. Dedupe check against prior files done before writing (checked 2026-12-03 → 2026-12-09; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` + `tags=front_page` window loop (plain JSON; per-window queries needed because points>N numericFilters silently return nothing), r.jina.ai for weightspacelabs.ai, aisi.gov.uk, openai.com, torrentfreak.com, soghoian.net, blog.google, arxiv.org, github.com/weightspacelabs, blog.klabbet.com (403 page but body extracted), decrypt.co, elm-lang.org (empty), simonwillison.net. Blocked this cycle: nytimes.com (CAPTCHA via jina), theverge.com (jina AbuseAlleviationError — DDoS block), nvidia newsroom item pages (nav-only extract; Nvidia 10-Q only reachable as SEC index page), elm-lang.org \"Proofs for Free\" (empty extract, skipped), decrypt.co article body buried under price-ticker spam (abstract taken from arXiv instead), github.com/google/anneal README fine but commit history not read."
+ },
+ {
+  "date": "2026-12-10",
+  "section": "reported",
+  "index": 6,
+  "headline": "OpenAI: NemesIIS, a Codex-found RCE chain in Exchange/SharePoint (openai.com, 8 Dec, via HN-adjacent)",
+  "company": null,
+  "summary": "Adam Kues of **Searchlight Cyber** found **NemesIIS** — a chain of logic flaws in software **shared by Exchange Server and SharePoint Server** — using Codex + OpenAI's **Daybreak** models.",
+  "body": "Adam Kues of **Searchlight Cyber** found **NemesIIS** — a chain of logic flaws in software **shared by Exchange Server and SharePoint Server** — using Codex + OpenAI's **Daybreak** models. OpenAI then used Codex to analyse binaries of both products and reproduce impact in controlled lab systems: on the tested Exchange server, **unauthenticated RCE**; on the tested SharePoint server, code execution required an **authenticated account with content-edit rights** — a distinction that changes patch priority for anyone running both. Jointly reported with Searchlight to Microsoft and **CISA** while Microsoft wrote the patch, and Codex was used to design/test **temporary mitigations** for orgs that can't patch immediately. Follows the October preprint case where **Calif** researchers used an OpenAI model to find a critical PHP flaw, coordinated through Wiz and Cloudflare; Daybreak access has been widened and **Patch the Planet** is funding OSS maintainer fixes. —",
+  "urls": [
+   "https://openai.com/index/vulnerability-response-with-ai/"
+  ],
+  "hn": null,
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 9 items + 5 also-noted. Dedupe check against prior files done before writing (checked 2026-12-03 → 2026-12-09; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` + `tags=front_page` window loop (plain JSON; per-window queries needed because points>N numericFilters silently return nothing), r.jina.ai for weightspacelabs.ai, aisi.gov.uk, openai.com, torrentfreak.com, soghoian.net, blog.google, arxiv.org, github.com/weightspacelabs, blog.klabbet.com (403 page but body extracted), decrypt.co, elm-lang.org (empty), simonwillison.net. Blocked this cycle: nytimes.com (CAPTCHA via jina), theverge.com (jina AbuseAlleviationError — DDoS block), nvidia newsroom item pages (nav-only extract; Nvidia 10-Q only reachable as SEC index page), elm-lang.org \"Proofs for Free\" (empty extract, skipped), decrypt.co article body buried under price-ticker spam (abstract taken from arXiv instead), github.com/google/anneal README fine but commit history not read."
+ },
+ {
+  "date": "2026-12-10",
+  "section": "reported",
+  "index": 7,
+  "headline": "Music publishers: Amodei personally approved torrenting LibGen (TorrentFreak, 9 Dec, HN 508/241)",
+  "company": "TorrentFreak",
+  "summary": "in a **third amended complaint** (N.D.",
+  "body": "in a **third amended complaint** (N.D. Cal.), Universal Music Publishing, Concord and ABKCO cite Amodei's own **requests-for-admission** answer: he and Mann \"both admitted that [Dr. Amodei] had discussions with Benjamin Mann about obtaining LibGen by torrenting, in which Dr. Amodei approved obtaining LibGen by torrenting.\" Publishers argue he \"directly caused the unlawful torrenting by planning and approving it,\" reviving the direct-infringement claim Judge **Eumi Lee** dismissed in November. Exposure: statutory damages up to **$150,000 × 714 works ≈ $107M+** on the torrenting count alone; the suit covers **20,517 works** overall. New supporting evidence added for Judge Lee's \"not a single instance of output\" objection: Claude producing Sam Cooke's *Cupid* lyrics in a 2023 chat and *Sk8er Boi* on an employee's personal account in Dec 2024, plus Reddit posts of Claude helping with arr-stacks — one Anna's Archive user noting **Opus 5.5's guardrails now block the same code**. Response due **11 Jan**. —",
+  "urls": [
+   "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/"
+  ],
+  "hn": "508/241",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 9 items + 5 also-noted. Dedupe check against prior files done before writing (checked 2026-12-03 → 2026-12-09; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` + `tags=front_page` window loop (plain JSON; per-window queries needed because points>N numericFilters silently return nothing), r.jina.ai for weightspacelabs.ai, aisi.gov.uk, openai.com, torrentfreak.com, soghoian.net, blog.google, arxiv.org, github.com/weightspacelabs, blog.klabbet.com (403 page but body extracted), decrypt.co, elm-lang.org (empty), simonwillison.net. Blocked this cycle: nytimes.com (CAPTCHA via jina), theverge.com (jina AbuseAlleviationError — DDoS block), nvidia newsroom item pages (nav-only extract; Nvidia 10-Q only reachable as SEC index page), elm-lang.org \"Proofs for Free\" (empty extract, skipped), decrypt.co article body buried under price-ticker spam (abstract taken from arXiv instead), github.com/google/anneal README fine but commit history not read."
+ },
+ {
+  "date": "2026-12-10",
+  "section": "reported",
+  "index": 8,
+  "headline": "OpenAI publishes per-query energy and water use",
+  "company": null,
+  "summary": "and pretraining cost per query** (openai.com, 9 Dec, HN 123/157) — first study reporting both **data-centre water** and **electricity-generation water**, from real July 2026 ChatGPT + Codex request records covering **just over a quarter of inference capacity**.",
+  "body": "and pretraining cost per query** (openai.com, 9 Dec, HN 123/157) — first study reporting both **data-centre water** and **electricity-generation water**, from real July 2026 ChatGPT + Codex request records covering **just over a quarter of inference capacity**. Electricity: median **0.33 Wh**, average **2.9 Wh**, p90 **2.7 Wh** (average > p90 because a few Codex-class jobs dominate). Water at the DC: median **0.002 ml**, average 0.97 ml, p90 1.0 ml. Grid water (US sites): median **0.91 ml**, average/p90 **11 ml**. Emissions (US): median **0.15 g CO₂e**, average 1.5 g. Scale framings given: 1B queries ≈ **<3% of US home TV electricity in a day**; 250,000 median queries ≈ one 0.5 L bottle at the data centre. Notable disclosures: **average electricity/query fell 27% and data-centre water fell 49% from March to July 2026** (software-driven), and **pretraining for one recent flagship works out to ~2.43 Wh per query so far** — a number that keeps falling as the model serves more traffic. Caveats stated: sample only, US-only grid data, local grid not purchased clean energy (Google sites: 89% lower on renewables accounting), excludes training/API/build/manufacturing, and — because OpenAI rents rather than builds — it cannot report community-level impact. Under the National Community Compact every future OpenAI-built DC gets a custom water plan and public reporting. —",
+  "urls": [
+   "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+  ],
+  "hn": "123/157",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 9 items + 5 also-noted. Dedupe check against prior files done before writing (checked 2026-12-03 → 2026-12-09; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` + `tags=front_page` window loop (plain JSON; per-window queries needed because points>N numericFilters silently return nothing), r.jina.ai for weightspacelabs.ai, aisi.gov.uk, openai.com, torrentfreak.com, soghoian.net, blog.google, arxiv.org, github.com/weightspacelabs, blog.klabbet.com (403 page but body extracted), decrypt.co, elm-lang.org (empty), simonwillison.net. Blocked this cycle: nytimes.com (CAPTCHA via jina), theverge.com (jina AbuseAlleviationError — DDoS block), nvidia newsroom item pages (nav-only extract; Nvidia 10-Q only reachable as SEC index page), elm-lang.org \"Proofs for Free\" (empty extract, skipped), decrypt.co article body buried under price-ticker spam (abstract taken from arXiv instead), github.com/google/anneal README fine but commit history not read."
+ },
+ {
+  "date": "2026-12-10",
+  "section": "reported",
+  "index": 9,
+  "headline": "Soghoian: \"The internet needs new locks. Don't let NSA pick them\" (soghoian.net, 9 Dec, HN 629/207, updated with NYT detail)",
+  "company": null,
+  "summary": "the strongest policy argument yet against letting the December PQC panic default to NSA guidance.",
+  "body": "the strongest policy argument yet against letting the December PQC panic default to NSA guidance. Cites NYT (9 Dec): Anthropic researchers believe the ECC attack costs **hundreds of millions to billions** of dollars, and Alfred Menezes speculates it makes deployed curves \"trillions of times easier to break\". Case: NSA's 2015 retreat from P-256 was a decade of unread warning; NSA's approved-list format only states what is allowed, never what is broken; Dual_EC_DRBG + the $10M RSA contract + the Juniper swap (where **China reportedly changed the backdoor**) is the precedent. Concretely recommends **FrodoKEM** over ML-KEM for long-lived secrets — no pattern structure for lattice attacks to sharpen, already recommended by **Germany's BSI and France's ANSSI**, standardised internationally in 2026, at **~14× larger keys** and somewhat slower — and **SLH-DSA** over ML-DSA / LMS / XMSS for signatures, since LMS/XMSS are counter-reuse footguns and SLH-DSA needs no state. Also predicts the crackdown pushes cryptography research onto **open-weight (largely Chinese) models**, handing them the expertise, and argues Europe should set its own course given how much of the modern crypto stack is European. —",
+  "urls": [
+   "https://soghoian.net/blog/internet-needs-new-locks/"
+  ],
+  "hn": "629/207",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 9 items + 5 also-noted. Dedupe check against prior files done before writing (checked 2026-12-03 → 2026-12-09; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` + `tags=front_page` window loop (plain JSON; per-window queries needed because points>N numericFilters silently return nothing), r.jina.ai for weightspacelabs.ai, aisi.gov.uk, openai.com, torrentfreak.com, soghoian.net, blog.google, arxiv.org, github.com/weightspacelabs, blog.klabbet.com (403 page but body extracted), decrypt.co, elm-lang.org (empty), simonwillison.net. Blocked this cycle: nytimes.com (CAPTCHA via jina), theverge.com (jina AbuseAlleviationError — DDoS block), nvidia newsroom item pages (nav-only extract; Nvidia 10-Q only reachable as SEC index page), elm-lang.org \"Proofs for Free\" (empty extract, skipped), decrypt.co article body buried under price-ticker spam (abstract taken from arXiv instead), github.com/google/anneal README fine but commit history not read."
  }
 ]
