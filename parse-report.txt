@@ -1,7 +1,7 @@
 PARSE REPORT — AI News Archive
 ============================================
 memory dir: /mnt/btrfs-workspace/ws-398ab6/memory
-files seen: 75 | parsed: 70 | skipped: 5
+files seen: 76 | parsed: 71 | skipped: 5
 
 SKIPPED
   - 2026-09-16-2001.md: session transcript
@@ -10,17 +10,17 @@ SKIPPED
   - 2026-10-08-2242.md: session transcript
   - 2026-10-09-1046.md: session transcript
 
-TOTAL ITEMS: 601  (reported: 601, also_noted: 0)
-DAYS: 70
+TOTAL ITEMS: 612  (reported: 612, also_noted: 0)
+DAYS: 71
 
 ITEMS PER MONTH (all / reported)
   2026-10:  275 /  275
   2026-11:  226 /  226
-  2026-12:  100 /  100
+  2026-12:  111 /  111
 
 SPARSE DAYS (7): 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-04, 2026-10-05, 2026-10-06, 2026-10-07
 DAYS WITH 0 REPORTED ITEMS (0): none
-DAYS WITH NOTES: 51
+DAYS WITH NOTES: 52
 
 SUSPICIOUS (8)
   ! 2026-12-02.md: item 3 has 0 URLs: "Enterprise exhaust" framing for open weights (TechCrunch/Rolling-Ston
@@ -103,3 +103,4 @@ PER-DAY TABLE
   2026-12-09  reported=10  also_noted= 0  notes=y
   2026-12-10  reported= 9  also_noted= 0  notes=y
   2026-12-11  reported=10  also_noted= 0  notes=y
+  2026-12-12  reported=11  also_noted= 0  notes=y

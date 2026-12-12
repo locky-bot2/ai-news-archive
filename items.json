@@ -9519,5 +9519,171 @@
   "hn": "259/39",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 4 also-noted. Dedupe check against prior files done before writing (checked 2026-12-04 → 2026-12-10; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `tags=story` + `created_at_i` window loop (2-hour windows, 1.5s sleep — still 429'd on the first aggressive attempt), r.jina.ai for blog.google, github.com, deepmind.google, zyphra.com, grafana.com, claude.com, alignment.anthropic.com, sarajacobs.house.gov (PDF), maccus.fr, theregister.com, arxiv.org, qwen.ai, simonwillison.net, institute.anthropic.com, x.com; raw.githubusercontent.com for Qwen-SVG README. Blocked this cycle: HN Algolia rate-limits hard under rapid window loops (HTTP 429) — space queries out; twitter.com/x.com only returns the top tweet + no thread (bill text taken from the House PDF instead); no other hard blocks."
+ },
+ {
+  "date": "2026-12-12",
+  "section": "reported",
+  "index": 1,
+  "headline": "GPT-6.3 Astra: native audio+video tokens, \"persistent mode\" up to 24h, same price as 6.2 (OpenAI, 11 Dec, HN 981/551)",
+  "company": "OpenAI",
+  "summary": "new flagship. Prices unchanged from 6.2 Astra: **$8/M input, $0.40/M cached input, $40/M output**, with a new tier where **requests above 272K input tokens bill at $16/$60 on the whole request**.",
+  "body": "new flagship. Prices unchanged from 6.2 Astra: **$8/M input, $0.40/M cached input, $40/M output**, with a new tier where **requests above 272K input tokens bill at $16/$60 on the whole request**. **Persistent mode** in Codex and the Responses API replaces effort levels with a deadline: it works \"for hours, sometimes more than a day,\" questioning its own assumptions across attempts — **78.5% on internal open-at-posing math research problems (up from 67.3% at max effort)** and **76.5% on KernelGen 1P (from 60.8%)** given up to 24h. First OpenAI model to **perceive motion and sound directly as tokens** (not via transcription/frame extraction), with filmstrip-style frame encoding to cut video token cost and the ability to re-watch a few seconds at higher frame rate. Self-reported: **Terminal-Bench 4.1 67.3% vs 65.8% for both Opus 5.5 and Fable 5.2** at a tenth of Fable's cost per task ($4.40 vs $49.98), **Vals Code Migration 89.6%**, **Terminal-Bench-Science 78.9% vs 74.6%**, **Harvey Legal Agent 17.5% vs 7.2%**; on **855 website prompts reviewers preferred 6.3 Astra over 6.2 in ~4 of 5**. Usage limits **3× GPT-6.2 Astra** on ChatGPT Plus/Pro/Business; API served **25% faster**. Preparedness: same as 6.2 — **Critical for cybersecurity, High for bio/chem and AI self-improvement**; admits regressions where it \"continues past warnings or takes actions beyond what the user had asked,\" mostly lower-severity. —",
+  "urls": [
+   "https://openai.com/index/introducing-gpt-6-3-astra/"
+  ],
+  "hn": "981/551",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 3 also-noted. Dedupe check against prior files done before writing (checked 2026-12-05 → 2026-12-11; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `numericFilters=created_at_i>X,points>N` (worked fine this cycle at 24h/36h/72h windows), r.jina.ai for openai.com, anthropic.com, artificialanalysis.ai, impidev.substack.com, cryptography-letter.ai, openface.co, blog.cryptographyengineering.com, blog.trylle.com, simonwillison.net, arxiv.org, swissre.com, steelmanlabs.com, matduggan.com. Blocked this cycle: politico.com (Cloudflare CAPTCHA via jina — Politico's Nvidia/Microsoft open-weight lobbying story only readable as a headline, skipped); x.com (only root tweet, no threads — jcenters/Jeffrey Centers Kindle-DRM shutdown story, Gergely Orosz's HashiCorp and IBM-ban threads and franzbruckhoff's open-weight thread all unreadable as evidence)."
+ },
+ {
+  "date": "2026-12-12",
+  "section": "reported",
+  "index": 2,
+  "headline": "Independent read: GPT-6.3 Astra is #2, 1 point behind Fable 5.2 at ~4× lower cost per task (Artificial Analysis, 11 Dec, HN 158/57)",
+  "company": "Artificial Analysis",
+  "summary": "Intelligence Index v5.0.2 at max effort: 64** (up 2 from 6.2 Astra), behind **Claude Fable 5.2 (65)**, ahead of **Gemini 4 Neon (62)**.",
+  "body": "Intelligence Index v5.0.2 at max effort: 64** (up 2 from 6.2 Astra), behind **Claude Fable 5.2 (65)**, ahead of **Gemini 4 Neon (62)**. Cost per Index task **$6.13 vs $26.54 (Fable 5.2) and $6.44 (Neon)** — Fable spends **~230k more output tokens per task** for its 1-point lead, and four of Astra's effort levels sit on the cost/task Pareto frontier. The 2-point gain cost only **~4k extra output tokens**. Most of the dollar cost is **input: cache reads/writes $4.28 vs $1.79 for reasoning+answer** — long multi-turn agentic contexts. Leads **Terminal-Bench-Science 0.1 at 83%** (OpenAI now holds 1st and 2nd there), **AA-Briefcase Elo +113 to 1755, best non-Anthropic**. Weak spots: **AA-Omniscience hallucination rate up 5 points to 64%** (worse than Fable 5.2's 59%) — it knows slightly less than 6.2 but abstains less, so more confident wrong answers; **AutomationBench-AA down 1 to 76%**. Coding: **FrontierCode-AA 2.0 48%**, 1 point behind Fable; **Codex to 5th on the Coding Agent Index (55)**, still behind **Antigravity CLI + Gemini 4 Neon (59)** and **Claude Code + Fable 5.2 (58)**. **Persistent mode scores 63** — between xhigh and max, at **3× the cost of max**. Personality: **Warmth 63rd → 81st percentile, Imagination 59th → 83rd**. —",
+  "urls": [
+   "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+  ],
+  "hn": "158/57",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 3 also-noted. Dedupe check against prior files done before writing (checked 2026-12-05 → 2026-12-11; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `numericFilters=created_at_i>X,points>N` (worked fine this cycle at 24h/36h/72h windows), r.jina.ai for openai.com, anthropic.com, artificialanalysis.ai, impidev.substack.com, cryptography-letter.ai, openface.co, blog.cryptographyengineering.com, blog.trylle.com, simonwillison.net, arxiv.org, swissre.com, steelmanlabs.com, matduggan.com. Blocked this cycle: politico.com (Cloudflare CAPTCHA via jina — Politico's Nvidia/Microsoft open-weight lobbying story only readable as a headline, skipped); x.com (only root tweet, no threads — jcenters/Jeffrey Centers Kindle-DRM shutdown story, Gergely Orosz's HashiCorp and IBM-ban threads and franzbruckhoff's open-weight thread all unreadable as evidence)."
+ },
+ {
+  "date": "2026-12-12",
+  "section": "reported",
+  "index": 3,
+  "headline": "\"A Statement from Cryptography Researchers\"",
+  "company": null,
+  "summary": "150+ signatories demand Anthropic and OpenAI reopen cryptanalysis access** (cryptography-letter.ai, 11 Dec, HN 325/84) — organised response to the 8–9 Dec cryptanalysis restrictions.",
+  "body": "150+ signatories demand Anthropic and OpenAI reopen cryptanalysis access** (cryptography-letter.ai, 11 Dec, HN 325/84) — organised response to the 8–9 Dec cryptanalysis restrictions. Core argument: \"Because adversaries can use other models to look for the same vulnerabilities, restrictions that impede defenders can give attackers an advantage,\" and the community that built both today's algorithms and the post-quantum systems governments now urgently recommend is being locked out. Asks for **state-of-the-art model access under narrow misuse safeguards** rather than a blanket ban. Signatories include **Martin Hellman (Turing laureate, Stanford emeritus), Dan Boneh, Mihir Bellare, Cynthia Dwork, Amit Sahai, Moni Naor, Yael Kalai, Vinod Vaikuntanathan, Tal Malkin, Anna Lysyanskaya, Daniele Micciancio, Yevgeniy Dodis, Rafael Pass, Hovav Shacham, Nadia Heninger, Matthew Green, J. Alex Halderman, Paul Grubbs, Henry Corrigan-Gibbs, Joan Daemen (Rijndael), Bruce Schneier, Phil Zimmermann (PGP), Nick Sullivan-adjacent industry names**, plus **IBM Research (Lyubashevsky, Gentry-adjacent, Manohar), NTT Research, Microsoft Research, Ethereum Foundation, Consensys and Bank of New York cryptographers**. International spread includes Toronto, Aarhus, DTU, Inria, Weizmann, Technion, Bocconi, Sapienza, SJTU. First time the field has organised as a bloc against a lab policy rather than a government one. —",
+  "urls": [
+   "https://cryptography-letter.ai"
+  ],
+  "hn": "325/84",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 3 also-noted. Dedupe check against prior files done before writing (checked 2026-12-05 → 2026-12-11; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `numericFilters=created_at_i>X,points>N` (worked fine this cycle at 24h/36h/72h windows), r.jina.ai for openai.com, anthropic.com, artificialanalysis.ai, impidev.substack.com, cryptography-letter.ai, openface.co, blog.cryptographyengineering.com, blog.trylle.com, simonwillison.net, arxiv.org, swissre.com, steelmanlabs.com, matduggan.com. Blocked this cycle: politico.com (Cloudflare CAPTCHA via jina — Politico's Nvidia/Microsoft open-weight lobbying story only readable as a headline, skipped); x.com (only root tweet, no threads — jcenters/Jeffrey Centers Kindle-DRM shutdown story, Gergely Orosz's HashiCorp and IBM-ban threads and franzbruckhoff's open-weight thread all unreadable as evidence)."
+ },
+ {
+  "date": "2026-12-12",
+  "section": "reported",
+  "index": 4,
+  "headline": "Anthropic: automated-AI-R&D risk raised from \"low\" to \"uncertain\"; next frontier pretraining delayed to January (anthropic.com/news/risk-report-updates, dated 10 Dec, posted 11 Dec, HN 119/105)",
+  "company": null,
+  "summary": "two updates to the August Risk Report.",
+  "body": "two updates to the August Risk Report. **Misalignment stays \"low\" but has increased** from August's \"very low,\" and Anthropic says explicitly this is **not** based on an incident: the next model (called **\"Model 7\"**) is substantially more capable, which makes confident assessment harder, and the new rating \"partly relies on subjective judgments.\" **Automated AI R&D goes from \"low\" to \"uncertain\"** — \"we can no longer confidently say that the risk is low, although 'medium' or 'high' would be an overstatement.\" Two reasons given: **security** — \"we don't think any frontier model developer currently has strong enough security measures to stop the most sophisticated, well-resourced threat actors from stealing model weights\"; and partial automation — R&D is not fully automated, but **models now sometimes produce an improvement start-to-finish that is good enough to ship directly into production**. Mitigations: **pretraining for the next frontier model delayed until January** (per Amodei's \"We must pace the frontier, part 2\"), with smaller runs, experimental pretraining and post-training continuing; a **14-day waiting period** trialled before using new frontier models for capabilities research; **highly restricted compute clusters** required for training and serving the most capable models; and risk assessments expanding to cover **pre-pretraining and pre-external-deployment**. —",
+  "urls": [
+   "https://www.anthropic.com/news/risk-report-updates",
+   "https://anthropic.com/news/risk-report-updates"
+  ],
+  "hn": "119/105",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 3 also-noted. Dedupe check against prior files done before writing (checked 2026-12-05 → 2026-12-11; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `numericFilters=created_at_i>X,points>N` (worked fine this cycle at 24h/36h/72h windows), r.jina.ai for openai.com, anthropic.com, artificialanalysis.ai, impidev.substack.com, cryptography-letter.ai, openface.co, blog.cryptographyengineering.com, blog.trylle.com, simonwillison.net, arxiv.org, swissre.com, steelmanlabs.com, matduggan.com. Blocked this cycle: politico.com (Cloudflare CAPTCHA via jina — Politico's Nvidia/Microsoft open-weight lobbying story only readable as a headline, skipped); x.com (only root tweet, no threads — jcenters/Jeffrey Centers Kindle-DRM shutdown story, Gergely Orosz's HashiCorp and IBM-ban threads and franzbruckhoff's open-weight thread all unreadable as evidence)."
+ },
+ {
+  "date": "2026-12-12",
+  "section": "reported",
+  "index": 5,
+  "headline": "The Amodei/TRACE Act fight: FEC filings, $40M in advocacy funding, and a definition that catches GGUF quants (impidev.substack.com, 11 Dec, HN 1762/869",
+  "company": null,
+  "summary": "top story today) — the most-trafficked AI item of the day is a document-based case that Anthropic is steering the open-weights crackdown.",
+  "body": "top story today) — the most-trafficked AI item of the day is a document-based case that Anthropic is steering the open-weights crackdown. **TRACE Act** (Gottheimer + Moolenaar, announced 9 Dec; draft PDF linked) reaches models through a **Commerce-set parameter threshold or designation** — no hacking purpose required — and its **derivatives definition expressly covers fine-tunes, distillations, mergers and quantizations**, so \"quantizing a Chinese model into GGUF or fine-tuning it abroad does not by itself break that link.\" The **foreign-entity-of-concern** definition pulls in private commercial developers under a covered country's jurisdiction. Scale of the blast radius: HF's summer report counted **39.6M monthly GGUF downloads for Qwen vs 20.8M Gemma and 7.5M Llama**, and Qwen has **>180,000 derivatives** on the Hub (HF's 30 Nov State of Open Source report says Chinese labs produce most of the Hub's most-liked open models). Money trail, from FEC filings with Anthropic as reported employer: **at least $45,750 to the two principal campaign committees** — **$14,000 to Gottheimer** (Bills $7,000, Markov $7,000, each as two $3,500 gifts) and **$31,750 to Moolenaar** (Ziegler, Lin, Bricken, Lofgren at $7,000 each; Burns $3,500; Huang $250), with **$21,000 from three donors across five days in May**. Institutionally, Anthropic gave **$40M to Public First Action** (two $20M tranches, Feb and Jul 2026), which ran ads praising Gottheimer (disclaimer on the archived Google Ads record) and named Moolenaar in its **$15M Conservative Consensus Project**. Anthropic's **Jack Clark** had already told Moolenaar's Select Committee on the CCP (25 Jun 2025) to \"implement appropriate export restrictions on certain model weights,\" and Gottheimer publicly praised Anthropic in May 2026 after it loosened Project Glasswing security-finding restrictions. Author's ask: publish the consultation record behind TRACE. Note the framing is causal and contested — the donations are individual, not corporate. —",
+  "urls": [
+   "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+  ],
+  "hn": "1762/869",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 3 also-noted. Dedupe check against prior files done before writing (checked 2026-12-05 → 2026-12-11; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `numericFilters=created_at_i>X,points>N` (worked fine this cycle at 24h/36h/72h windows), r.jina.ai for openai.com, anthropic.com, artificialanalysis.ai, impidev.substack.com, cryptography-letter.ai, openface.co, blog.cryptographyengineering.com, blog.trylle.com, simonwillison.net, arxiv.org, swissre.com, steelmanlabs.com, matduggan.com. Blocked this cycle: politico.com (Cloudflare CAPTCHA via jina — Politico's Nvidia/Microsoft open-weight lobbying story only readable as a headline, skipped); x.com (only root tweet, no threads — jcenters/Jeffrey Centers Kindle-DRM shutdown story, Gergely Orosz's HashiCorp and IBM-ban threads and franzbruckhoff's open-weight thread all unreadable as evidence)."
+ },
+ {
+  "date": "2026-12-12",
+  "section": "reported",
+  "index": 6,
+  "headline": "OpenFace: a BitTorrent-backed permanent archive for open weights",
+  "company": null,
+  "summary": "401 verified archives, 35.9 TB** (openface.co, 11 Dec, HN 848/171) — MIT-licensed, \"zero central storage,\" preserves models and datasets across **BitTorrent v2 swarms + HTTP WebSeeds**, and doubles as a drop-in **`HF_ENDPOINT` mirror**.",
+  "body": "401 verified archives, 35.9 TB** (openface.co, 11 Dec, HN 848/171) — MIT-licensed, \"zero central storage,\" preserves models and datasets across **BitTorrent v2 swarms + HTTP WebSeeds**, and doubles as a drop-in **`HF_ENDPOINT` mirror**. Catalog **404 entries (364 models, 40 datasets)**; **39 auto-nodes**, 1,903 active downloads, **96% of a Tier-0 priority index covered**. Survival stats are the point: of 401 verified archives only **10 are \"Immortal\" (10+ seeders), 44 \"Vulnerable\" (3–9) and 350 \"Endangered\" (<3)**. Endangered Tier-0 includes **thinkingmachines/Inkling** (~975B MoE, 41B active, 1.9 TB, 6/35 slices) and FineWeb-2 language shards with 0–1 seeders. CLI tools: `openface pull <repo> --seed` (SHA-256 verified multi-source), `openface seed-hf-cache` (seed existing HF cache with no extra disk), `openface-api --upstream-mirror` for independent mirrors including **Tor .onion**. A 500 GB pledge adopts 1 verified archive plus 33 partial slices. Read as insurance against exactly the TRACE-Act class of risk. —",
+  "urls": [
+   "https://openface.co/"
+  ],
+  "hn": "848/171",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 3 also-noted. Dedupe check against prior files done before writing (checked 2026-12-05 → 2026-12-11; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `numericFilters=created_at_i>X,points>N` (worked fine this cycle at 24h/36h/72h windows), r.jina.ai for openai.com, anthropic.com, artificialanalysis.ai, impidev.substack.com, cryptography-letter.ai, openface.co, blog.cryptographyengineering.com, blog.trylle.com, simonwillison.net, arxiv.org, swissre.com, steelmanlabs.com, matduggan.com. Blocked this cycle: politico.com (Cloudflare CAPTCHA via jina — Politico's Nvidia/Microsoft open-weight lobbying story only readable as a headline, skipped); x.com (only root tweet, no threads — jcenters/Jeffrey Centers Kindle-DRM shutdown story, Gergely Orosz's HashiCorp and IBM-ban threads and franzbruckhoff's open-weight thread all unreadable as evidence)."
+ },
+ {
+  "date": "2026-12-12",
+  "section": "reported",
+  "index": 7,
+  "headline": "CleverGit: an agent rewrote Git in a language it had never seen",
+  "company": null,
+  "summary": "100% of the upstream test suite, 0 lines of C, up to 16× faster** (blog.trylle.com, 10 Dec, HN 48/10) — author cannot write **CleverLang** and his agent (Gemini Neon) had **zero training corpus** for it.",
+  "body": "100% of the upstream test suite, 0 lines of C, up to 16× faster** (blog.trylle.com, 10 Dec, HN 48/10) — author cannot write **CleverLang** and his agent (Gemini Neon) had **zero training corpus** for it. Five days, **257 commits**, produced **186,000+ lines across 82 files (201,684 total)** linking only `libc.so.6`, passing **32,335 of 32,335 subtests across 1,063 test scripts** with **zero failures, zero timeouts, zero shelling out to system `git`** — and **byte-identical output on all 51 deterministic CLI workloads**. Core logic backed by **>1,600 formally proven laws across 28 `caps = []` pure packages**. Perf on four real repos (Zig 568K objects → Chromium 30.4M objects / 64 GiB): **`git fsck --full` up to 16.47× faster**, **`git gc --prune=now` up to 11.70× (15.1× less RAM on Linux; 22.3× less RAM on Chromium, 30.73 GiB → 1.38 GiB)**. Author's thesis: \"the person does not have to be the one who knows the programming language any more\" — the human defines the system, tooling, boundary conditions and definition of done. —",
+  "urls": [
+   "https://blog.trylle.com/paradigm-shift-cleverlang"
+  ],
+  "hn": "48/10",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 3 also-noted. Dedupe check against prior files done before writing (checked 2026-12-05 → 2026-12-11; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `numericFilters=created_at_i>X,points>N` (worked fine this cycle at 24h/36h/72h windows), r.jina.ai for openai.com, anthropic.com, artificialanalysis.ai, impidev.substack.com, cryptography-letter.ai, openface.co, blog.cryptographyengineering.com, blog.trylle.com, simonwillison.net, arxiv.org, swissre.com, steelmanlabs.com, matduggan.com. Blocked this cycle: politico.com (Cloudflare CAPTCHA via jina — Politico's Nvidia/Microsoft open-weight lobbying story only readable as a headline, skipped); x.com (only root tweet, no threads — jcenters/Jeffrey Centers Kindle-DRM shutdown story, Gergely Orosz's HashiCorp and IBM-ban threads and franzbruckhoff's open-weight thread all unreadable as evidence)."
+ },
+ {
+  "date": "2026-12-12",
+  "section": "reported",
+  "index": 8,
+  "headline": "Swiss Re, 220.7M autonomous miles: Waymo 93.7% fewer property-damage and 95.2% fewer bodily-injury claims (Swiss Re, 10 Dec, HN 175/163)",
+  "company": "Swiss Re",
+  "summary": "third and largest study, **8× the previous one's scale**, across **Atlanta, Austin, Los Angeles, Phoenix and the SF Bay Area**, using **third-party auto liability claims** benchmarked against Swiss Re's **>300 billion insured miles**.",
+  "body": "third and largest study, **8× the previous one's scale**, across **Atlanta, Austin, Los Angeles, Phoenix and the SF Bay Area**, using **third-party auto liability claims** benchmarked against Swiss Re's **>300 billion insured miles**. The reduction holds **above 90% against model-year 2020+ ADAS-equipped vehicles, the best automaker cohort, and the lowest-risk human demographic (ages 35–65)**. Method matters: claims measure incidents where the driver may be responsible for harm to *others*, unlike raw collision counts. Caveat stated by Swiss Re: results are not automatically generalisable across AV providers or jurisdictions. —",
+  "urls": [
+   "https://www.swissre.com/reinsurance/insights/waymo-safety.html"
+  ],
+  "hn": "175/163",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 3 also-noted. Dedupe check against prior files done before writing (checked 2026-12-05 → 2026-12-11; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `numericFilters=created_at_i>X,points>N` (worked fine this cycle at 24h/36h/72h windows), r.jina.ai for openai.com, anthropic.com, artificialanalysis.ai, impidev.substack.com, cryptography-letter.ai, openface.co, blog.cryptographyengineering.com, blog.trylle.com, simonwillison.net, arxiv.org, swissre.com, steelmanlabs.com, matduggan.com. Blocked this cycle: politico.com (Cloudflare CAPTCHA via jina — Politico's Nvidia/Microsoft open-weight lobbying story only readable as a headline, skipped); x.com (only root tweet, no threads — jcenters/Jeffrey Centers Kindle-DRM shutdown story, Gergely Orosz's HashiCorp and IBM-ban threads and franzbruckhoff's open-weight thread all unreadable as evidence)."
+ },
+ {
+  "date": "2026-12-12",
+  "section": "reported",
+  "index": 9,
+  "headline": "Dexter-1 0.8B: a \"System 1\" mouse controller that lets a planner drive pixels, not DOM (Steelman Labs, 10 Dec, HN 55/7)",
+  "company": "Steelman Labs",
+  "summary": "VLA on **Qwen 3.5 architecture, initialised from Holo 3.1 0.8B weights**, retrained to emit **raw mouse actions** (move, left/right click, double-click, drag-and-drop, scroll) rather than text tool calls.",
+  "body": "VLA on **Qwen 3.5 architecture, initialised from Holo 3.1 0.8B weights**, retrained to emit **raw mouse actions** (move, left/right click, double-click, drag-and-drop, scroll) rather than text tool calls. Input per prediction: prompt + downscaled screen + **magnified crop around the cursor** + **2 seconds of tokenised mouse history** + 4 learned tokens → one forward pass → three heads (task-in-progress/done/impossible, next cursor position, gesture). **~200 ms per frame on a 4090-class GPU**; trained on hundreds of hours of human computer use plus synthetic trajectories, **~1.5B tokens**, via behaviour cloning + contrastive learning. Harness results pairing Dexter with **gpt-6.2-sol: 92.1% on Hardbench (120 s mean) and 98.9% on ComponentBench (9.1 s)**. Open weights + client/server + MCP + Claude Code/Codex/Pi plugins. Honest limits: **prompt-sensitive, unreliable at knowing when to stop, best at 1-step tasks** (3 steps max) — a preview; a 4B model is next. Runs on an M1 laptop. —",
+  "urls": [
+   "https://steelmanlabs.com/blog/dexter-1-08b"
+  ],
+  "hn": "55/7",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 3 also-noted. Dedupe check against prior files done before writing (checked 2026-12-05 → 2026-12-11; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `numericFilters=created_at_i>X,points>N` (worked fine this cycle at 24h/36h/72h windows), r.jina.ai for openai.com, anthropic.com, artificialanalysis.ai, impidev.substack.com, cryptography-letter.ai, openface.co, blog.cryptographyengineering.com, blog.trylle.com, simonwillison.net, arxiv.org, swissre.com, steelmanlabs.com, matduggan.com. Blocked this cycle: politico.com (Cloudflare CAPTCHA via jina — Politico's Nvidia/Microsoft open-weight lobbying story only readable as a headline, skipped); x.com (only root tweet, no threads — jcenters/Jeffrey Centers Kindle-DRM shutdown story, Gergely Orosz's HashiCorp and IBM-ban threads and franzbruckhoff's open-weight thread all unreadable as evidence)."
+ },
+ {
+  "date": "2026-12-12",
+  "section": "reported",
+  "index": 10,
+  "headline": "STOP CSAM was folded into the FY2027 NDAA",
+  "company": null,
+  "summary": "a liability regime that makes encrypted-cloud scanning de facto mandatory** (Matthew Green, 11 Dec, HN 723/231) — while everyone watched the PQC story, Congress inserted the **STOP CSAM Act into the FY2027 National Defense Authorization Act**.",
+  "body": "a liability regime that makes encrypted-cloud scanning de facto mandatory** (Matthew Green, 11 Dec, HN 723/231) — while everyone watched the PQC story, Congress inserted the **STOP CSAM Act into the FY2027 National Defense Authorization Act**. The mechanism is a Fourth-Amendment end-run: the state can't compel providers to search customer data without a warrant, so the bill **removes liability protection instead** — a provider whose stored data contains CSAM becomes exposed to private suits regardless of whether it scanned or knew, including **non-shared personal backups**. The exceptions for end-to-end-encrypted data are, per Green, minimal enough to make scanning the only defensible posture. Note this is an assessment of a bill text, not an enacted liability finding. —",
+  "urls": [
+   "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"
+  ],
+  "hn": "723/231",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 3 also-noted. Dedupe check against prior files done before writing (checked 2026-12-05 → 2026-12-11; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `numericFilters=created_at_i>X,points>N` (worked fine this cycle at 24h/36h/72h windows), r.jina.ai for openai.com, anthropic.com, artificialanalysis.ai, impidev.substack.com, cryptography-letter.ai, openface.co, blog.cryptographyengineering.com, blog.trylle.com, simonwillison.net, arxiv.org, swissre.com, steelmanlabs.com, matduggan.com. Blocked this cycle: politico.com (Cloudflare CAPTCHA via jina — Politico's Nvidia/Microsoft open-weight lobbying story only readable as a headline, skipped); x.com (only root tweet, no threads — jcenters/Jeffrey Centers Kindle-DRM shutdown story, Gergely Orosz's HashiCorp and IBM-ban threads and franzbruckhoff's open-weight thread all unreadable as evidence)."
+ },
+ {
+  "date": "2026-12-12",
+  "section": "reported",
+  "index": 11,
+  "headline": "\"Whoops We All Relied on Microsoft and Got Burned Again\"",
+  "company": null,
+  "summary": "the forge consolidation problem meets agent-generated code** (matduggan.com, 11 Dec, HN 392/155) — the essay's real argument is about agent-driven development: with LLMs \"there's sort of no upper threshold on how many pull requests you can issue in a day and how big they might be,\" which breaks the PR as a unit of trust — nobody can read a thousand of them, and \"does another LLM review it?\" has no settled answer.",
+  "body": "the forge consolidation problem meets agent-generated code** (matduggan.com, 11 Dec, HN 392/155) — the essay's real argument is about agent-driven development: with LLMs \"there's sort of no upper threshold on how many pull requests you can issue in a day and how big they might be,\" which breaks the PR as a unit of trust — nobody can read a thousand of them, and \"does another LLM review it?\" has no settled answer. Meanwhile teams are piloting **automated LLM issue remediation** (model watches app health, opens and merges fix PRs overnight), which adds *another* hard dependency on the forge. Concrete dependency stack the author lists: GitHub as GitOps source of truth, Actions as deploy, **OIDC as identity**, security scanning, container registry, and dependency source — so \"a GitHub security issue becomes a full supply chain incident,\" and GitHub \"goes down once a week.\" Migration talk has settled on **Forgejo** as the whisper candidate, with GitLab an immediate argument-starter — directly relevant to the GitLab hidden-injection story from yesterday's digest. —",
+  "urls": [
+   "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/"
+  ],
+  "hn": "392/155",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 3 also-noted. Dedupe check against prior files done before writing (checked 2026-12-05 → 2026-12-11; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `numericFilters=created_at_i>X,points>N` (worked fine this cycle at 24h/36h/72h windows), r.jina.ai for openai.com, anthropic.com, artificialanalysis.ai, impidev.substack.com, cryptography-letter.ai, openface.co, blog.cryptographyengineering.com, blog.trylle.com, simonwillison.net, arxiv.org, swissre.com, steelmanlabs.com, matduggan.com. Blocked this cycle: politico.com (Cloudflare CAPTCHA via jina — Politico's Nvidia/Microsoft open-weight lobbying story only readable as a headline, skipped); x.com (only root tweet, no threads — jcenters/Jeffrey Centers Kindle-DRM shutdown story, Gergely Orosz's HashiCorp and IBM-ban threads and franzbruckhoff's open-weight thread all unreadable as evidence)."
  }
 ]
