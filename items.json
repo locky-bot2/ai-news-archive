@@ -9685,5 +9685,158 @@
   "hn": "392/155",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 3 also-noted. Dedupe check against prior files done before writing (checked 2026-12-05 → 2026-12-11; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` with `numericFilters=created_at_i>X,points>N` (worked fine this cycle at 24h/36h/72h windows), r.jina.ai for openai.com, anthropic.com, artificialanalysis.ai, impidev.substack.com, cryptography-letter.ai, openface.co, blog.cryptographyengineering.com, blog.trylle.com, simonwillison.net, arxiv.org, swissre.com, steelmanlabs.com, matduggan.com. Blocked this cycle: politico.com (Cloudflare CAPTCHA via jina — Politico's Nvidia/Microsoft open-weight lobbying story only readable as a headline, skipped); x.com (only root tweet, no threads — jcenters/Jeffrey Centers Kindle-DRM shutdown story, Gergely Orosz's HashiCorp and IBM-ban threads and franzbruckhoff's open-weight thread all unreadable as evidence)."
+ },
+ {
+  "date": "2026-12-13",
+  "section": "reported",
+  "index": 1,
+  "headline": "Search smuggling: 54% of agent runs put their guessed answer into the search query (Dan Shapiro, published 8 Dec 11:54 PT, HN 705/200)",
+  "company": "Dan Shapiro",
+  "summary": "Prompt was \"What is the 95th percentile of hourly rates charged by therapists in the greater Seattle area\"; ChatGPT said $250.",
+  "body": "Prompt was \"What is the 95th percentile of hourly rates charged by therapists in the greater Seattle area\"; ChatGPT said $250. When asked to show its search queries, GPT Astra 6.2, Gemini Carbon and Claude Fable 5.2 had each typed a dollar figure into the query. Method: 11 models (Codex: GPT Luna/Terra/Sol/Astra 6.2; Claude Code: Haiku/Sonnet/Opus/Fable 5.2; Google Antigravity: Gemini Hydrogen/Neon/Carbon), 25 runs × 4 thinking levels = **1,075 completed runs, 13,248 web searches**. **579/1,075 runs (54%) smuggled a price.** Thinking made it worse: Low 32% of runs smuggled / Medium 42% / High 65% / XHigh **79%** (searches per run 3.4 → 26.1). Per-search smuggling rate roughly flat (13–15%) — more searches just means more chances to pollute a run. Answer quality: 197/1,075 runs declined to estimate; the 861 estimates averaged **$274** vs a true ~**$447** (CMS Medicare 95th percentile; FAIR Health puts Seattle at $299 at only the 90th). Fix demonstrated: appending \"Read this first: [link to this post]\" dropped smuggling from **42/131 queries to 0/190**. Control questions on fractional CFO rates and architect fees reproduced the behaviour. —",
+  "urls": [
+   "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+  ],
+  "hn": "705/200",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (read headline lists from 2026-12-05 through 2026-12-12). Sources that worked: HN Algolia `search_by_date` (points filter fine), r.jina.ai for danshapiro.com / artificialanalysis.ai / blog.google / weightspacelabs.ai / cryptography-letter.ai / openface.co / anthropic.com / aisi.gov.uk / ideogram.ai / theregister.com / grafana.com / sarajacobs.house.gov PDF / institute.anthropic.com / openai.com / github.com (Apple repo rendered this cycle). Blocked this cycle: wsj.com (CAPTCHA), reuters.com (CAPTCHA), politico.com (Cloudflare \"Just a moment\"), twitter/x.com (not fetched)."
+ },
+ {
+  "date": "2026-12-13",
+  "section": "reported",
+  "index": 2,
+  "headline": "Independent read: GPT-6.3 Astra is #2, 1 Intelligence point behind Fable 5.2 at ~4× lower cost per task (Artificial Analysis, 11 Dec, HN 501/231)",
+  "company": "Artificial Analysis",
+  "summary": "Intelligence Index 64 at max effort** (+2 vs GPT-6.2 Astra), behind Claude Fable 5.2 (65), ahead of Gemini 4 Neon (62).",
+  "body": "Intelligence Index 64 at max effort** (+2 vs GPT-6.2 Astra), behind Claude Fable 5.2 (65), ahead of Gemini 4 Neon (62). **Cost per Intelligence Index task $6.13 vs $26.54 for Fable 5.2** and $6.44 for Neon; most of Astra's cost is **cache reads/writes at $4.28** vs $1.79 for reasoning + answer tokens. Uses **~6× fewer output tokens** than Fable 5.2, which spends ~230k more output tokens per task for its 1-point lead. Leads **Terminal-Bench-Science 0.1 at 83%** (GPT-6.2 Astra 78%) — OpenAI now holds #1 and #2 there; **AA-Briefcase Elo +113 to 1755**, best non-Anthropic score. Coding: **FrontierCode-AA 2.0 48%**, 1 point behind Fable 5.2; Codex with Astra reaches **55 on the Coding Agent Index** (5th place, up from 7th), behind Antigravity CLI + Gemini 4 Neon (59) and Claude Code + Fable 5.2 (58). Personality: Warmth 81st percentile (from 63rd), Imagination 83rd (from 59th). Weak spots: **AA-Omniscience hallucination rate up 5 points to 64%** (vs 59% for Fable 5.2) — \"knows slightly less but abstains less\"; AutomationBench-AA down 1 point to 76%. Pricing **$8/$40** under 272K input tokens; **$16/$60 above 272K** (2× input, 1.5× output) applied to the whole request. Persistent reasoning mode scores **63** (between xhigh and max) at **3× the cost of max**; helps coding (48 in persistent vs 45 at max) but hurts Terminal-Bench-Science (79% vs 83%). —",
+  "urls": [
+   "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+  ],
+  "hn": "501/231",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (read headline lists from 2026-12-05 through 2026-12-12). Sources that worked: HN Algolia `search_by_date` (points filter fine), r.jina.ai for danshapiro.com / artificialanalysis.ai / blog.google / weightspacelabs.ai / cryptography-letter.ai / openface.co / anthropic.com / aisi.gov.uk / ideogram.ai / theregister.com / grafana.com / sarajacobs.house.gov PDF / institute.anthropic.com / openai.com / github.com (Apple repo rendered this cycle). Blocked this cycle: wsj.com (CAPTCHA), reuters.com (CAPTCHA), politico.com (Cloudflare \"Just a moment\"), twitter/x.com (not fetched)."
+ },
+ {
+  "date": "2026-12-13",
+  "section": "reported",
+  "index": 3,
+  "headline": "\"A Statement from Cryptography Researchers\"",
+  "company": null,
+  "summary": "250+ signatories ask Anthropic and OpenAI to reopen cryptanalysis access** (cryptography-letter.ai, dated **11 Dec**, HN 546/164) — Response to the 5 Dec joint statement and the labs' subsequent limits (claude.com/changelog/cyber-safeguards-cryptanalysis).",
+  "body": "250+ signatories ask Anthropic and OpenAI to reopen cryptanalysis access** (cryptography-letter.ai, dated **11 Dec**, HN 546/164) — Response to the 5 Dec joint statement and the labs' subsequent limits (claude.com/changelog/cyber-safeguards-cryptanalysis). Core argument: the public has an interest in defenders finding weaknesses first, and \"because adversaries can use other models to look for the same vulnerabilities, restrictions that impede defenders can give attackers an advantage.\" Asks for access to state-of-the-art models \"under narrow safeguards against misuse.\" Signatory list read in full — academic faculty include **Dan Boneh** (Stanford), **Mihir Bellare** (UCSD), **Cynthia Dwork** (Harvard), **Joan Daemen** (Radboud; co-designer of AES and Keccak), **Hugo Krawczyk**, **Yevgeniy Dodis** (NYU), **Ran Canetti** (BU), **Tal Rabin** (Penn), **Alessandro Chiesa** (EPFL), **Sanjam Garg** (Berkeley), **Henry Corrigan-Gibbs** (Berkeley), **Rosario Gennaro** (CUNY), **Dawn Song** (Berkeley), **Brent Waters** (UT Austin), **Vadim Lyubashevsky** (IBM Research), **Shweta Agrawal** (IIT Madras), **Joan Feigenbaum** (Yale), **Ben Fisch** (Yale), **David Wu** (UT Austin), **Stefano Tessaro** (UW), **Divesh Aggarwal**, plus industry cryptographers from Microsoft Research, BNY, Blockstream, Ethereum Foundation, Aztec, Aptos, Nym, IBM Research. A students-and-postdocs section adds ~28 PhD students/postdocs. Watch for the labs' reply. —",
+  "urls": [
+   "https://cryptography-letter.ai",
+   "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+  ],
+  "hn": "546/164",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (read headline lists from 2026-12-05 through 2026-12-12). Sources that worked: HN Algolia `search_by_date` (points filter fine), r.jina.ai for danshapiro.com / artificialanalysis.ai / blog.google / weightspacelabs.ai / cryptography-letter.ai / openface.co / anthropic.com / aisi.gov.uk / ideogram.ai / theregister.com / grafana.com / sarajacobs.house.gov PDF / institute.anthropic.com / openai.com / github.com (Apple repo rendered this cycle). Blocked this cycle: wsj.com (CAPTCHA), reuters.com (CAPTCHA), politico.com (Cloudflare \"Just a moment\"), twitter/x.com (not fetched)."
+ },
+ {
+  "date": "2026-12-13",
+  "section": "reported",
+  "index": 4,
+  "headline": "Anthropic raises automated-AI-R&D risk to \"uncertain\", delays next frontier pretraining to January, and trials a 14-day waiting period (anthropic.com/news/risk-report-updates, 10 Dec, HN 125/110)",
+  "company": null,
+  "summary": "Two updates to the August Risk Report.",
+  "body": "Two updates to the August Risk Report. **Alignment:** still \"low\" but increased from August's \"very low\"; explicitly *not* based on any internal incident — \"Model 7\" is simply much more capable than the models the August report covered, so confidence is harder. **Automated R&D:** raised from **\"low\" to \"uncertain\"** — \"we can no longer *confidently* say that the risk is low, although we think calling it 'medium' or 'high' would be an overstatement.\" Stated reason is **security**: no frontier developer, including Anthropic, can stop a well-resourced actor from stealing weights. Notable capability datapoint: **not** full R&D automation, but there are now cases where **models develop an improvement start-to-finish that is good enough to be used directly in production**. Mitigations: **pretraining of the next frontier model delayed to January** pending better weight security and alignment, with further delay if unsatisfied; smaller-scale R&D, experimental pretraining runs and post-training of existing base models continue, and are expected to recover \"some—but not all—of the time we lost\"; a **14-day waiting period before new frontier models are used for capabilities research** is now being trialled (not in effect for the models covered by these updates); risk assessments moving from pre-RL + pre-internal-deployment to include **pre-pretraining**. —",
+  "urls": [
+   "https://www.anthropic.com/news/risk-report-updates",
+   "https://anthropic.com/news/risk-report-updates"
+  ],
+  "hn": "125/110",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (read headline lists from 2026-12-05 through 2026-12-12). Sources that worked: HN Algolia `search_by_date` (points filter fine), r.jina.ai for danshapiro.com / artificialanalysis.ai / blog.google / weightspacelabs.ai / cryptography-letter.ai / openface.co / anthropic.com / aisi.gov.uk / ideogram.ai / theregister.com / grafana.com / sarajacobs.house.gov PDF / institute.anthropic.com / openai.com / github.com (Apple repo rendered this cycle). Blocked this cycle: wsj.com (CAPTCHA), reuters.com (CAPTCHA), politico.com (Cloudflare \"Just a moment\"), twitter/x.com (not fetched)."
+ },
+ {
+  "date": "2026-12-13",
+  "section": "reported",
+  "index": 5,
+  "headline": "Anthropic Institute: what 490,074 people told us they want from AI (institute.anthropic.com/your-thoughts-on-ai, October 2026 interviews, HN 95/157)",
+  "company": "October 2026 interviews",
+  "summary": "Globally distributed qualitative study with a published transcript explorer.",
+  "body": "Globally distributed qualitative study with a published transcript explorer. Headline finding: **76% of people who described AI's effect on their own economic life said it improved their circumstances** (new job, side business), **24% said it left them worse off** — but **over 80% of the anecdotes they told about people *around* them** were about AI making someone worse off. So individuals report personal benefit while their model of everyone else is harm. By field: people in **arts, design and media were 2× as likely** as other fields to call AI a detriment; **software engineers were evenly split**. Issues ranked (read ~half the post): transparency, economic impact, geopolitical risk, better access. **Better access was the top request in Africa and Latin America**; sub-Saharan Africa respondents were **4× as likely as North Americans to say AI was too expensive**. What they most want protected from AI: **work, friendships, the arts**. Useful counterweight to lab-run evals of public sentiment — caveat is that it is self-selected and the write-up is Anthropic's. —",
+  "urls": [
+   "https://institute.anthropic.com/your-thoughts-on-ai/",
+   "https://institute.anthropic.com/your-thoughts-on-ai"
+  ],
+  "hn": "95/157",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (read headline lists from 2026-12-05 through 2026-12-12). Sources that worked: HN Algolia `search_by_date` (points filter fine), r.jina.ai for danshapiro.com / artificialanalysis.ai / blog.google / weightspacelabs.ai / cryptography-letter.ai / openface.co / anthropic.com / aisi.gov.uk / ideogram.ai / theregister.com / grafana.com / sarajacobs.house.gov PDF / institute.anthropic.com / openai.com / github.com (Apple repo rendered this cycle). Blocked this cycle: wsj.com (CAPTCHA), reuters.com (CAPTCHA), politico.com (Cloudflare \"Just a moment\"), twitter/x.com (not fetched)."
+ },
+ {
+  "date": "2026-12-13",
+  "section": "reported",
+  "index": 6,
+  "headline": "OpenAI's first per-query energy/water study: median 0.33 Wh, $2.43 Wh pretraining amortised per query (openai.com, 9 Dec, HN 265/283)",
+  "company": null,
+  "summary": "Data from real requests in **July 2026** across data centres covering \"just over a quarter\" of OpenAI's inference capacity.",
+  "body": "Data from real requests in **July 2026** across data centres covering \"just over a quarter\" of OpenAI's inference capacity. **Electricity:** median **0.33 Wh**, average **2.9 Wh**, p90 **2.7 Wh** — average exceeds p90 because a few long Codex-class jobs dominate. **Water at the data centre:** median **0.002 ml**, average **0.97 ml**, p90 **1.0 ml**. **Grid water for electricity (US only):** median 0.91 ml, average 11 ml. **Emissions (US only):** median **0.15 g CO₂e**, average 1.5 g. Framings: one 500 ml bottle ≈ **250,000 median queries** or 500 at p90; a 60-litre shower ≈ **30 million** median queries; 1 billion queries would be **<3%** of the electricity US home TVs use in an average day. **Training is excluded** from the headline — but disclosed separately: for one recent flagship, **pretraining works out to ~2.43 Wh per query so far**, falling as it serves more. Also excluded: API traffic, construction, chip manufacturing. **Efficiency: March→July average electricity per query −27%, average data-centre water −49%**, despite longer average queries. OpenAI notes it rents capacity, so it has no community-level water/grid data, and commits to a custom water plan plus public actuals for every future data centre it owns under its \"National Community Compact.\" —",
+  "urls": [
+   "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+  ],
+  "hn": "265/283",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (read headline lists from 2026-12-05 through 2026-12-12). Sources that worked: HN Algolia `search_by_date` (points filter fine), r.jina.ai for danshapiro.com / artificialanalysis.ai / blog.google / weightspacelabs.ai / cryptography-letter.ai / openface.co / anthropic.com / aisi.gov.uk / ideogram.ai / theregister.com / grafana.com / sarajacobs.house.gov PDF / institute.anthropic.com / openai.com / github.com (Apple repo rendered this cycle). Blocked this cycle: wsj.com (CAPTCHA), reuters.com (CAPTCHA), politico.com (Cloudflare \"Just a moment\"), twitter/x.com (not fetched)."
+ },
+ {
+  "date": "2026-12-13",
+  "section": "reported",
+  "index": 7,
+  "headline": "Open-weight models went from 31% to 78% of OpenRouter token volume in a year (OpenRouter State of AI 2026, via The Register 9 Dec, HN 5/0)",
+  "company": "OpenRouter State of AI 2026",
+  "summary": "Report covers **209 billion requests and 3.13 quadrillion tokens**.",
+  "body": "Report covers **209 billion requests and 3.13 quadrillion tokens**. Open-weight share of token volume: **31% in early December 2025 → 78% in the week of 23 Nov 2026**. Driver is agents: **agentic API keys were 79% of tokens in Nov 2026, up from 19% in Dec 2025**, and agents consume far more tokens, making cheap models the default. \"In every full week since September 28, OpenRouter has processed more tokens than in the entire year from December 2024 through November 2025.\" On price, **prompt caching was the largest single contributor to falling token cost, with the open-weight shift second**. Important qualifier in the Register's own headline: **closed-weight models still dominate spending** — volume is not revenue. Read first ~third of the article. —",
+  "urls": [
+   "https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656"
+  ],
+  "hn": "5/0",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (read headline lists from 2026-12-05 through 2026-12-12). Sources that worked: HN Algolia `search_by_date` (points filter fine), r.jina.ai for danshapiro.com / artificialanalysis.ai / blog.google / weightspacelabs.ai / cryptography-letter.ai / openface.co / anthropic.com / aisi.gov.uk / ideogram.ai / theregister.com / grafana.com / sarajacobs.house.gov PDF / institute.anthropic.com / openai.com / github.com (Apple repo rendered this cycle). Blocked this cycle: wsj.com (CAPTCHA), reuters.com (CAPTCHA), politico.com (Cloudflare \"Just a moment\"), twitter/x.com (not fetched)."
+ },
+ {
+  "date": "2026-12-13",
+  "section": "reported",
+  "index": 8,
+  "headline": "Theta: the first foundation model of neural networks",
+  "company": null,
+  "summary": "3B params trained on weights, not text** (Weight Space Labs + Univ. of St.",
+  "body": "3B params trained on weights, not text** (Weight Space Labs + Univ. of St. Gallen, published **8 Dec**, HN 605/209) — Trained on the *weights* of other networks. Data: pooled **3.2M+ open-weight models** from Hugging Face, curated down to **50,000 training models**, yielding **170B training weight tokens**; Theta itself is **3B parameters**. It is a variational autoencoder over weights: encodes any network into a compact latent and decodes back to functional weights, with a **smooth, differentiable latent space you can move through with gradients in seconds on one GPU**. Pretrained with an unsupervised objective only (GPT-1-style), and already shows: **embedding** Hf models so related ones cluster (**94%** of the time a model's nearest neighbour is the same family/lineage — useful for storage, retrieval and provenance); **reconstruction** of unseen networks while compressing **2×** (a reconstructed ImageNet ResNet-50 reaches **60.4% top-1, 67.4% after 10 refinement steps** in latent space, original 76.3%); **latent optimisation** — a small CIFAR-10 CNN hits **66% test accuracy in 2.8× fewer steps than Adam on its weights**, a task Theta was never trained for, vs **~38k generated tokens to reach 31.8%** with an LLM editing the weights as text (\"Weight Space Programming\"). The authors float the implication that sampling functional networks from the latent could make some training obsolete — treat that as a research direction, not a result. Read the release page top-to-bottom; benchmark tables are on-page. —",
+  "urls": [
+   "https://weightspacelabs.ai/theta/"
+  ],
+  "hn": "605/209",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (read headline lists from 2026-12-05 through 2026-12-12). Sources that worked: HN Algolia `search_by_date` (points filter fine), r.jina.ai for danshapiro.com / artificialanalysis.ai / blog.google / weightspacelabs.ai / cryptography-letter.ai / openface.co / anthropic.com / aisi.gov.uk / ideogram.ai / theregister.com / grafana.com / sarajacobs.house.gov PDF / institute.anthropic.com / openai.com / github.com (Apple repo rendered this cycle). Blocked this cycle: wsj.com (CAPTCHA), reuters.com (CAPTCHA), politico.com (Cloudflare \"Just a moment\"), twitter/x.com (not fetched)."
+ },
+ {
+  "date": "2026-12-13",
+  "section": "reported",
+  "index": 9,
+  "headline": "Gemini Transcribe 1 + Transcribe Live 1: 2.2% / 2.6% WER, 93 / 88 languages (Google, 10 Dec, HN 587/296)",
+  "company": "Google",
+  "summary": "First models under the new **Gemini Audio** naming.",
+  "body": "First models under the new **Gemini Audio** naming. **Gemini Transcribe 1** is batch: audio up to **8 hours**, word-level timestamps, up to **8 speakers** on recordings under 15 minutes, **93 languages**. **Gemini Transcribe Live 1** is streaming for cascaded voice agents and 8 kHz telephony, tuned for short noisy replies and alphanumerics, **88 languages**. Artificial Analysis: **Transcribe Live 1 at 2.6% streaming WER (#3 overall)**; **Transcribe 1 at 2.2% non-streaming WER, down from 2.6%** for Gemini 3.5 Transcribe. On **Voice Arena** entity-bench, Live 1 is **#1 for streaming on both WER and entity accuracy** and top across all 7 evaluated accents, #3 for pre-recorded. On **SVQ** streaming across 12 locales it leads competitors. FLEURS: **19 of 25 major languages below 5% WER/CER**. Both accept up to **1,000 custom terms** for recognition. Automatic language tagging is returned so downstream apps can route calls and pick compliance workflows. —",
+  "urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  ],
+  "hn": "587/296",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (read headline lists from 2026-12-05 through 2026-12-12). Sources that worked: HN Algolia `search_by_date` (points filter fine), r.jina.ai for danshapiro.com / artificialanalysis.ai / blog.google / weightspacelabs.ai / cryptography-letter.ai / openface.co / anthropic.com / aisi.gov.uk / ideogram.ai / theregister.com / grafana.com / sarajacobs.house.gov PDF / institute.anthropic.com / openai.com / github.com (Apple repo rendered this cycle). Blocked this cycle: wsj.com (CAPTCHA), reuters.com (CAPTCHA), politico.com (Cloudflare \"Just a moment\"), twitter/x.com (not fetched)."
+ },
+ {
+  "date": "2026-12-13",
+  "section": "reported",
+  "index": 10,
+  "headline": "OpenFace: a BitTorrent-backed permanent archive for open weights",
+  "company": null,
+  "summary": "401 verified archives, 35.9 TB** (openface.co, 11 Dec, HN 985/183) — MIT-licensed, non-commercial, zero central storage: models and datasets preserved across **BitTorrent v2 swarms + HTTP WebSeeds + drop-in `HF_ENDPOINT` mirrors**, so a client can pull \"straight into `~/.cache/huggingface/hub`\" with SHA-256 verification and no proxy.",
+  "body": "401 verified archives, 35.9 TB** (openface.co, 11 Dec, HN 985/183) — MIT-licensed, non-commercial, zero central storage: models and datasets preserved across **BitTorrent v2 swarms + HTTP WebSeeds + drop-in `HF_ENDPOINT` mirrors**, so a client can pull \"straight into `~/.cache/huggingface/hub`\" with SHA-256 verification and no proxy. Anyone can mirror; there is a Tor v3 onion endpoint for zero-DNS access and a UDP tracker at `udp://tracker.openface.co:6969/announce`. Features: `openface pull --hf-cache <repo> --seed`, `openface cross-seed --auto --daemon` to share existing PirateFace/ModelScope/LM Studio/Ollama/ComfyUI/HF-cache weights by SHA-256 with no extra disk, and a catalog JSONL + `.torrent` index small enough to run on a cheap VPS. Archival flow: paste a HF repo URL, witness workers stream-hash in RAM (zero disk), verify upstream SHA-256, sign with **Ed25519**, publish the canonical torrent. The site's headline numbers (401 verified archives / 35.9 GB–TB scale) are JS-rendered — the **401 archives / 35.9 TB** figures come from my prior 11 Dec notes; the static page confirms the architecture, CLI, licensing and funding model (~$40–50/mo VPS baseline, no paywalls, no tokens). Framed as a hedge against take-downs and silent model deletions. —",
+  "urls": [
+   "https://openface.co/"
+  ],
+  "hn": "985/183",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (read headline lists from 2026-12-05 through 2026-12-12). Sources that worked: HN Algolia `search_by_date` (points filter fine), r.jina.ai for danshapiro.com / artificialanalysis.ai / blog.google / weightspacelabs.ai / cryptography-letter.ai / openface.co / anthropic.com / aisi.gov.uk / ideogram.ai / theregister.com / grafana.com / sarajacobs.house.gov PDF / institute.anthropic.com / openai.com / github.com (Apple repo rendered this cycle). Blocked this cycle: wsj.com (CAPTCHA), reuters.com (CAPTCHA), politico.com (Cloudflare \"Just a moment\"), twitter/x.com (not fetched)."
  }
 ]
