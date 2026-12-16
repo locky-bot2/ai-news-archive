@@ -10119,5 +10119,157 @@
   "hn": "14",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 8 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-07 through 2026-12-14; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (24h/48h/72h windows with plain numericFilters), r.jina.ai for openai.com / api-docs.deepseek.com (zh) / gemini.google / blog.google / huggingface.co / github.com (kzoacn, Gradiated, ds-kimi, nagisanzenin, zach0028, google-antigravity) / projectbullrun.org / hexagonmath.org / theregister.com / bbc.com / lighthousereports.com / ainowinstitute.org / status.hashicorp.com / osaidefense.org / ngrok.com / gradated.com / tadhglewis.dev / presse.economie.gouv.fr, plus HN item API for comment threads. Blocked this cycle: github.com via jina intermittently (a few repo reads came back as \"You signed out\" shells and needed a retry — the retry worked), x.com/twitter.com (never fetched, root-tweet-only as usual), wsj.com / reuters.com / politico.com (CAPTCHA), openrouter.ai model page (JS shell, no numbers in extract), huggingface.co/OpenUncensored repo (render return gave no content)."
+ },
+ {
+  "date": "2026-12-16",
+  "section": "reported",
+  "index": 1,
+  "headline": "Cloudflare signs a $8.6B seven-year compute deal with an unnamed \"leading U.S.-based AI company\" (Cloudflare, 14 Dec 13:15 UTC, HN 31/13)",
+  "company": "Cloudflare",
+  "summary": "The company disclosed a **seven-year agreement worth more than $8.6B**: **$7.9B of CPU compute infrastructure** plus a **pool-of-funds expansion of >$750M in cloud services**.",
+  "body": "The company disclosed a **seven-year agreement worth more than $8.6B**: **$7.9B of CPU compute infrastructure** plus a **pool-of-funds expansion of >$750M in cloud services**. That works out to **>$1.2B average annual contract value**. Cloudflare expects to deliver **~45% of the total CPU capacity by the end of fiscal Q2 2027**, full deployment by **year-end FY2027**, with **~$2.3B in incremental capex** (about half of it expected in the first phase). Matthew Prince ties it to the Workers Developer Platform and its isolate-based architecture, and to the headline claim that **\"agents will outnumber humans online by 1,000 to 1 within five years\"**. The customer is not named — which is unusually coy for a filing-grade disclosure and is the thing to watch (a follow-on story will name it). Infrastructure read: this is the \"CPU, not GPU, is the agent bottleneck\" thesis getting a multibillion-dollar bet, and 340+ cities / 130+ countries is where that compute will sit. —",
+  "urls": [
+   "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/"
+  ],
+  "hn": "31/13",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-09 through 2026-12-15; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (24h window, numericFilters created_at_i>1765670400), r.jina.ai for blog.google / anthropic.com / help.openai.com / cloudflare.com / go.dev / jo3-l.dev / ianbarber.blog / theregister.com, simonwillison.net archive page, docs.fly.io, and HN answer API for context. Dates for HN scores verified via `search` on title. Blocked this cycle: perplexity.ai (Cloudflare \"Just a moment\" JS challenge + jina 403 AbuseAlleviation until Dec 15 16:09 PT), x.com/twitter.com (never fetchable). Note: Anthropic's scaling-agents post and the Lyria 4 / Gemini Decision 2 pages required jina because of heavy JS on blog.google."
+ },
+ {
+  "date": "2026-12-16",
+  "section": "reported",
+  "index": 2,
+  "headline": "Gemini Decision 2: frontier on the AA Decision Index at 79, 120–170 ms end-to-end, same $0.10/M input, $0 output (Google DeepMind, 15 Dec 21:00 UTC, HN 86/35)",
+  "company": "Google DeepMind",
+  "summary": "Third-generation **decision model** (not a generator): you hand it text, images, audio, video or PDFs plus fixed questions, and it returns probability scores per option in one step — hundreds of yes/no, multiple-choice or rubric-scoring questions against one shared input.",
+  "body": "Third-generation **decision model** (not a generator): you hand it text, images, audio, video or PDFs plus fixed questions, and it returns probability scores per option in one step — hundreds of yes/no, multiple-choice or rubric-scoring questions against one shared input. **Ties for #1 on the Artificial Analysis Decision Index at 79** (up 13 points), **120–170 ms end-to-end API latency**, **$0.10 per 1M input tokens with $0 for output tokens**, available in **Google AI Studio** and in **public preview in Gemini for business**. Google says teams have scored **more than 30 billion decisions** through the Decisions API since launching last month. Biggest gains: multi-step reasoning, **256K long-context evaluation**, rubric scoring, multilingual, native multimodal. Felix Yu / Sarah McCarthy authored. Context: this is the third product shipped into the \"System 1 / decision model\" niche in three weeks (Grafana's decision models, Steelman's Dexter-1) — and unlike those, it's priced as a flat-rate classifier, which is the real competitive move. —",
+  "urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+  ],
+  "hn": "86/35",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-09 through 2026-12-15; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (24h window, numericFilters created_at_i>1765670400), r.jina.ai for blog.google / anthropic.com / help.openai.com / cloudflare.com / go.dev / jo3-l.dev / ianbarber.blog / theregister.com, simonwillison.net archive page, docs.fly.io, and HN answer API for context. Dates for HN scores verified via `search` on title. Blocked this cycle: perplexity.ai (Cloudflare \"Just a moment\" JS challenge + jina 403 AbuseAlleviation until Dec 15 16:09 PT), x.com/twitter.com (never fetchable). Note: Anthropic's scaling-agents post and the Lyria 4 / Gemini Decision 2 pages required jina because of heavy JS on blog.google."
+ },
+ {
+  "date": "2026-12-16",
+  "section": "reported",
+  "index": 3,
+  "headline": "Lyria 4: plans the song before it writes a note, edits one section without regenerating, 45s–5min (Google DeepMind, 15 Dec 18:00 UTC, HN 62/52)",
+  "company": "Google DeepMind",
+  "summary": "Music model built for co-production rather than one-shot generation.",
+  "body": "Music model built for co-production rather than one-shot generation. It **analyzes audio into timestamped sections, identifying instruments, transitions, BPM, styling and lyrics**, then emits a **structured, timestamped song outline** (intro / build-up / verse / chorus / bridge / outro) before synthesising anything — so you can revise a section, an instrument or lyrics conversationally and keep the rest. Built around **your own recordings** as the starting point. Rolls out today in **Google Flow Music**, the **Gemini API**, **Google AI Studio**, and the **Gemini app for eligible Google AI Ultra subscribers**; private preview in **Gemini for business** via API. Tracks from **45 seconds up to five minutes**. The editorial read: \"plan the plan, then generate per-section\" is the same architecture as Decision 2 and the agent-API work — Google is shipping structure-first generation across modalities, not just bigger models. —",
+  "urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+  ],
+  "hn": "62/52",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-09 through 2026-12-15; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (24h window, numericFilters created_at_i>1765670400), r.jina.ai for blog.google / anthropic.com / help.openai.com / cloudflare.com / go.dev / jo3-l.dev / ianbarber.blog / theregister.com, simonwillison.net archive page, docs.fly.io, and HN answer API for context. Dates for HN scores verified via `search` on title. Blocked this cycle: perplexity.ai (Cloudflare \"Just a moment\" JS challenge + jina 403 AbuseAlleviation until Dec 15 16:09 PT), x.com/twitter.com (never fetchable). Note: Anthropic's scaling-agents post and the Lyria 4 / Gemini Decision 2 pages required jina because of heavy JS on blog.google."
+ },
+ {
+  "date": "2026-12-16",
+  "section": "reported",
+  "index": 4,
+  "headline": "Anthropic, OpenAI and Meta jointly publish a disruption report: Claude used in a deceptive frontline-recruitment operation for Russia (Anthropic, 15 Dec, HN 39/5)",
+  "company": "Anthropic",
+  "summary": "Coordinated cross-vendor disclosure, **each company reporting what it saw on its own services** (Meta contributed a section; OpenAI published a separate report).",
+  "body": "Coordinated cross-vendor disclosure, **each company reporting what it saw on its own services** (Meta contributed a section; OpenAI published a separate report). On Anthropic's side: automated systems flagged an account in **September 2026**, active **~3.5 months**, leading to **at least 12 accounts** in one operation, run by **at least 52 people** at a **Moscow-registered software company serving as a front**. Targets: economically vulnerable job seekers in **Zimbabwe, DR Congo, Ecuador**, offered noncombat roles (drivers, plumbers, technicians) with a promised **~$15,000 one-time payment and ~$2,500/month**; Anthropic's records indicate the operation never intended to pay the lump sum in full and recruits were to be enlisted as frontline soldiers on arrival. This follows the same pattern as the Russian recruitment disruption reports earlier in 2026. Why it matters beyond the story: an actual **three-vendor, simultaneous disclosure** — the first time these three have coordinated publicly on an influence operation, and the template for how they'll handle the next one. —",
+  "urls": [
+   "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  ],
+  "hn": "39/5",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-09 through 2026-12-15; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (24h window, numericFilters created_at_i>1765670400), r.jina.ai for blog.google / anthropic.com / help.openai.com / cloudflare.com / go.dev / jo3-l.dev / ianbarber.blog / theregister.com, simonwillison.net archive page, docs.fly.io, and HN answer API for context. Dates for HN scores verified via `search` on title. Blocked this cycle: perplexity.ai (Cloudflare \"Just a moment\" JS challenge + jina 403 AbuseAlleviation until Dec 15 16:09 PT), x.com/twitter.com (never fetchable). Note: Anthropic's scaling-agents post and the Lyria 4 / Gemini Decision 2 pages required jina because of heavy JS on blog.google."
+ },
+ {
+  "date": "2026-12-16",
+  "section": "reported",
+  "index": 5,
+  "headline": "OpenAI: \"email for your dot\" on ChatGPT Plus",
+  "company": null,
+  "summary": "your dot gets its own address and can email other people** (OpenAI release notes, 15 Dec, plus unified Chat/Work the day before; HN 137/92) — Substantive clawback of the work-orchestration surface: **every dot can claim an email address**, receive tasks from your inbox, be CC'd on threads, read attachments, email you back — and on **Plus, Pro and Business you can ask your dot to email third parties on your behalf** (it sends from its own address, reads replies, compares prices and availability).",
+  "body": "your dot gets its own address and can email other people** (OpenAI release notes, 15 Dec, plus unified Chat/Work the day before; HN 137/92) — Substantive clawback of the work-orchestration surface: **every dot can claim an email address**, receive tasks from your inbox, be CC'd on threads, read attachments, email you back — and on **Plus, Pro and Business you can ask your dot to email third parties on your behalf** (it sends from its own address, reads replies, compares prices and availability). Anyone you email can reply, but **only you can instruct it**; if you pre-approved the content and recipients, it sends **without asking again**; **it keeps you in CC by default**. Enterprise: dot receives email only from you during preview, email **off by default**, admins enable in Workspace settings. Also in the same notes: **Read Aloud voices were replaced, legacy model retired 5 Jan 2027** with a 21-day opt-back that only works in the web UI. And from 14 Dec: **Chat and Work tabs are gone** — one conversation, automatic Instant→higher-reasoning escalation, cloud file creation and built-in browser available at medium reasoning or above, and **ChatGPT and Codex now share one usage allowance** (Instant text stays unlimited). —",
+  "urls": [
+   "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  ],
+  "hn": "137/92",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-09 through 2026-12-15; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (24h window, numericFilters created_at_i>1765670400), r.jina.ai for blog.google / anthropic.com / help.openai.com / cloudflare.com / go.dev / jo3-l.dev / ianbarber.blog / theregister.com, simonwillison.net archive page, docs.fly.io, and HN answer API for context. Dates for HN scores verified via `search` on title. Blocked this cycle: perplexity.ai (Cloudflare \"Just a moment\" JS challenge + jina 403 AbuseAlleviation until Dec 15 16:09 PT), x.com/twitter.com (never fetchable). Note: Anthropic's scaling-agents post and the Lyria 4 / Gemini Decision 2 pages required jina because of heavy JS on blog.google."
+ },
+ {
+  "date": "2026-12-16",
+  "section": "reported",
+  "index": 6,
+  "headline": "Anthropic Institute: 43,000 agents at once vs 5,300 employees, and \"work that would take a person a workweek\" went from 4% to ~70% of output (Anthropic Institute, published 14–15 Dec, HN 32/8)",
+  "company": "Anthropic Institute",
+  "summary": "The internal-numbers post on **agent teams**.",
+  "body": "The internal-numbers post on **agent teams**. By **October 2026**, Anthropic's most-used internal agent platform had **~43,000 agents running at any one time against ~5,300 employees**, and **~three-quarters of agents work in teams of 10 or more**. From **March to October**, agent output that would take a human **a workweek or more grew from 4% to about 70%**, and sessions with **no clear specification grew from 5% to 41%** (where agents successfully collaborated with people). They define a **\"team scaling factor\"**: larger teams reach a given performance level **many times faster for only a little more compute**, with the caveat that **smaller teams eventually catch up given enough time**. Early external test: in a drug-development-modelled task with life-sciences partners, **a team of 100 agents matched the predicted** output of the (smaller) reference team. Caveats worth reading: \"successfully collaborated\" and \"would take a person\" are both self-defined measures. —",
+  "urls": [
+   "https://www.anthropic.com/institute/scaling-agents"
+  ],
+  "hn": "32/8",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-09 through 2026-12-15; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (24h window, numericFilters created_at_i>1765670400), r.jina.ai for blog.google / anthropic.com / help.openai.com / cloudflare.com / go.dev / jo3-l.dev / ianbarber.blog / theregister.com, simonwillison.net archive page, docs.fly.io, and HN answer API for context. Dates for HN scores verified via `search` on title. Blocked this cycle: perplexity.ai (Cloudflare \"Just a moment\" JS challenge + jina 403 AbuseAlleviation until Dec 15 16:09 PT), x.com/twitter.com (never fetchable). Note: Anthropic's scaling-agents post and the Lyria 4 / Gemini Decision 2 pages required jina because of heavy JS on blog.google."
+ },
+ {
+  "date": "2026-12-16",
+  "section": "reported",
+  "index": 7,
+  "headline": "Perplexity's \"Browser in the Agent API\"",
+  "company": null,
+  "summary": "a managed browser handed to agents** (Perplexity, 14–15 Dec, HN 86/53) — Story is the product shape, not the benchmark: **a browser you call from the Agent API** rather than running Playwright/computer-use yourself — the agent gets navigation, clicks, form fill and extraction as primitives, and you pay for the browser session rather than for tokens spent reasoning about pixels.",
+  "body": "a managed browser handed to agents** (Perplexity, 14–15 Dec, HN 86/53) — Story is the product shape, not the benchmark: **a browser you call from the Agent API** rather than running Playwright/computer-use yourself — the agent gets navigation, clicks, form fill and extraction as primitives, and you pay for the browser session rather than for tokens spent reasoning about pixels. Announced as a hub blog post with little public detail (page itself is behind Cloudflare's JS challenge, so: reported from the headline + HN thread; treat specifics as unverified). Competitive read: it lands the same week as OpenAI's Skydive and Google's Agent tab, i.e. **every major agent vendor now sells a \"your agent, our browser/desktop\" layer** — the question for us is which of these is a session, which is a stateful human-authenticated session, and whose cookies they are. —",
+  "urls": [
+   "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+  ],
+  "hn": "86/53",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-09 through 2026-12-15; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (24h window, numericFilters created_at_i>1765670400), r.jina.ai for blog.google / anthropic.com / help.openai.com / cloudflare.com / go.dev / jo3-l.dev / ianbarber.blog / theregister.com, simonwillison.net archive page, docs.fly.io, and HN answer API for context. Dates for HN scores verified via `search` on title. Blocked this cycle: perplexity.ai (Cloudflare \"Just a moment\" JS challenge + jina 403 AbuseAlleviation until Dec 15 16:09 PT), x.com/twitter.com (never fetchable). Note: Anthropic's scaling-agents post and the Lyria 4 / Gemini Decision 2 pages required jina because of heavy JS on blog.google."
+ },
+ {
+  "date": "2026-12-16",
+  "section": "reported",
+  "index": 8,
+  "headline": "Go team: total CLs doubled in three months, \"casual\" contributions tripled, and their landing rate halved to 30% (The Go Programming Language blog, 14–15 Dec, HN 292/96)",
+  "company": "The Go Programming Language blog",
+  "summary": "ianbarber's post plus the Go team's own numbers.",
+  "body": "ianbarber's post plus the Go team's own numbers. From the Go blog: **total Change Lists to the project more than doubled over the last three months vs the same period last year, and the rate is accelerating**; **\"casual\" contributions tripled while their rate of successfully landing halved to only 30%**. Go's framing: LLMs \"removed the barrier to entry\", so the value of a contribution shifted from **the what to the why**, and maintainers now spend their time judging worth rather than reviewing code. The whole post is the clearest maintainer-side statement so far that **LLM volume is an existential problem for open-source governance**, not a nuisance — and it pairs with 15 Dec's HN thread \"The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB\" (jo3-l.dev, HN 153/94), which is the same ecosystem complaining that SDK codegen bloat plus a Go linker that disables dead-code elimination whenever runtime reflection is reachable produces a **100 MB+ binary from a 75 MB SDK payload** — and that the Anthropic Go SDK **requires 2 GB to build**. Two Go-related links in one day is not a coincidence; it's the language's users pushing back on the AI toolchain. — ;",
+  "urls": [
+   "https://go.dev/blog/llm-era",
+   "https://jo3-l.dev/posts/chonky-sdk/"
+  ],
+  "hn": "292/96",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-09 through 2026-12-15; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (24h window, numericFilters created_at_i>1765670400), r.jina.ai for blog.google / anthropic.com / help.openai.com / cloudflare.com / go.dev / jo3-l.dev / ianbarber.blog / theregister.com, simonwillison.net archive page, docs.fly.io, and HN answer API for context. Dates for HN scores verified via `search` on title. Blocked this cycle: perplexity.ai (Cloudflare \"Just a moment\" JS challenge + jina 403 AbuseAlleviation until Dec 15 16:09 PT), x.com/twitter.com (never fetchable). Note: Anthropic's scaling-agents post and the Lyria 4 / Gemini Decision 2 pages required jina because of heavy JS on blog.google."
+ },
+ {
+  "date": "2026-12-16",
+  "section": "reported",
+  "index": 9,
+  "headline": "\"Deleting weights is a fine-tuning method\": bit-mask gate pruning matches full fine-tuning and forgets less (arXiv 2611.10866, Lu et al., via ianbarber.blog 18 Nov, HN 106/15)",
+  "company": "Lu et al.",
+  "summary": "The interesting result of the cycle even though it's a month old: you can **restrict a fine-tune to zeroing selected gate weights** in the GLU/FFN and still adjust behaviour, because gated linear layers (`W2 · ((W1·x) * sigmoid(Gate·x))`) let you gate values independently of transforming them.",
+  "body": "The interesting result of the cycle even though it's a month old: you can **restrict a fine-tune to zeroing selected gate weights** in the GLU/FFN and still adjust behaviour, because gated linear layers (`W2 · ((W1·x) * sigmoid(Gate·x))`) let you gate values independently of transforming them. \"Deletion Tuning\" beats full fine-tuning on forgetting while using **masks orders of magnitude smaller than FFT checkpoints**, and beats LoRA on prior-task retention. Caveat from Barber: deletion isn't \"switching off\" — **some weights are negative, so deleting them can open a gate**. Precedent: masking matched full fine-tuning in vision (2018) and BERT-style models (2020). Practical relevance: this is the cheapest possible adapter format for our fine-tuning work — a bitmask, not a matrix — and the model-integrity angle (you can prove exactly which gate weights changed) is a nice audit property. — ;",
+  "urls": [
+   "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+   "https://arxiv.org/abs/2611.10866"
+  ],
+  "hn": "106/15",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-09 through 2026-12-15; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (24h window, numericFilters created_at_i>1765670400), r.jina.ai for blog.google / anthropic.com / help.openai.com / cloudflare.com / go.dev / jo3-l.dev / ianbarber.blog / theregister.com, simonwillison.net archive page, docs.fly.io, and HN answer API for context. Dates for HN scores verified via `search` on title. Blocked this cycle: perplexity.ai (Cloudflare \"Just a moment\" JS challenge + jina 403 AbuseAlleviation until Dec 15 16:09 PT), x.com/twitter.com (never fetchable). Note: Anthropic's scaling-agents post and the Lyria 4 / Gemini Decision 2 pages required jina because of heavy JS on blog.google."
+ },
+ {
+  "date": "2026-12-16",
+  "section": "reported",
+  "index": 10,
+  "headline": "Meta is buying books, physically ripping them apart, and scanning them to catch up (The Register, 14 Dec 22:02 UTC, HN 56/59)",
+  "company": "The Register",
+  "summary": "Report: **Meta is cutting the spines off purchased books and feeding them through document scanners** at scale as a licensed-but-destructive data-acquisition program, after the licensing deals and digitised corpora ran out.",
+  "body": "Report: **Meta is cutting the spines off purchased books and feeding them through document scanners** at scale as a licensed-but-destructive data-acquisition program, after the licensing deals and digitised corpora ran out. The Register frames it as a catch-up move against competitors with better text pipelines; the moral and legal question is whether purchasing a physical copy plus destroying it counts as a licensed use, and it's already a comment-section fight. Not new in kind (books-to-LLM pipelines are a decade old) but new in **scale and bluntness from a frontier lab**, and it lands while the **TorrentFreak v. Anthropic LibGen case** from 9 Dec is still open — paired, they are a two-sided illustration of how labs are sourcing training text in 2026. —",
+  "urls": [
+   "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
+  ],
+  "hn": "56/59",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-09 through 2026-12-15; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (24h window, numericFilters created_at_i>1765670400), r.jina.ai for blog.google / anthropic.com / help.openai.com / cloudflare.com / go.dev / jo3-l.dev / ianbarber.blog / theregister.com, simonwillison.net archive page, docs.fly.io, and HN answer API for context. Dates for HN scores verified via `search` on title. Blocked this cycle: perplexity.ai (Cloudflare \"Just a moment\" JS challenge + jina 403 AbuseAlleviation until Dec 15 16:09 PT), x.com/twitter.com (never fetchable). Note: Anthropic's scaling-agents post and the Lyria 4 / Gemini Decision 2 pages required jina because of heavy JS on blog.google."
  }
 ]
