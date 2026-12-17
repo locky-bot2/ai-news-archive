@@ -10271,5 +10271,186 @@
   "hn": "56/59",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-09 through 2026-12-15; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (24h window, numericFilters created_at_i>1765670400), r.jina.ai for blog.google / anthropic.com / help.openai.com / cloudflare.com / go.dev / jo3-l.dev / ianbarber.blog / theregister.com, simonwillison.net archive page, docs.fly.io, and HN answer API for context. Dates for HN scores verified via `search` on title. Blocked this cycle: perplexity.ai (Cloudflare \"Just a moment\" JS challenge + jina 403 AbuseAlleviation until Dec 15 16:09 PT), x.com/twitter.com (never fetchable). Note: Anthropic's scaling-agents post and the Lyria 4 / Gemini Decision 2 pages required jina because of heavy JS on blog.google."
+ },
+ {
+  "date": "2026-12-17",
+  "section": "reported",
+  "index": 1,
+  "headline": "Gemini Titanium: a frontier cyber-defense model that found 140 unknown Chrome bugs in 48 hours of human testing (Google DeepMind, 16 Dec 16:00 UTC, HN 621/295)",
+  "company": "Google DeepMind",
+  "summary": "Google's new **cyber defense** model, sold only through a new **Fairwind Beacon** tier of the Fairwind trusted-defender program (vetted critical-infrastructure operators, allied governments, red-team/security research vendors).",
+  "body": "Google's new **cyber defense** model, sold only through a new **Fairwind Beacon** tier of the Fairwind trusted-defender program (vetted critical-infrastructure operators, allied governments, red-team/security research vendors). Numbers from the post: on **SEC-bench Pro** 92.2% pass@1; **63.5%** successful Chrome ACEs on ExploitBench PLUS and **100%** (capabilities reached) on ExploitBench V8; **SRE-Bench 99.2%** reverse engineering; **WebExploitBench v1.2 +14.6 pp** over Gemini 4 Neon; Google SecOps **85.2%** on real customer alert benchmarks and **79.9%** on simulated root-cause analysis at **2.3×** the speed of the prior top scorer. In production-style evals: Chrome's security team ran it inside **CodeMender** on Chromium's multi-process C++ codebase — **5× more verified vulnerabilities than competing models** and **140 previously unknown bugs**, with higher-quality patches in **>97%** of cases; Chrome's pipeline landed **>2,000 security fixes in 2026**. **Wiz** ran it in Red Agent and got a buried route from a JS file to unauthenticated cloud access in **15 minutes in a single run**, where **370+ prior agent-hours had found zero critical findings**. **Mandiant** rebuilt a standalone program **99.05% byte-for-byte** (vs **<1%** for the prior cyber model) and got all known privilege-escalation paths on a 9-machine/37-vuln test network in **under two hours**. An early-access program of 48 hours with **five** external researchers produced **>100 zero-days** on critical internet systems. Safety numbers: **0.0%** attack success on Gray Swan's Indirect Prompt Injection Benchmark 1.0 and **0.3%** ASR@15 on the new 2.0 (vs 2.3% for Neon); prompt-injection red-team 65.3% and cyber-jailbreak 58.4%. **$6/M input, $30/M output**, Fairwind Beacon partners now, API + CodeMender \"in the coming weeks.\" Also named as Beacon partners: Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake, Zscaler. —",
+  "urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  ],
+  "hn": "621/295",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
+ },
+ {
+  "date": "2026-12-17",
+  "section": "reported",
+  "index": 2,
+  "headline": "Google to pay $1B and let schools opt out of AI Mode in an FTC settlement (Reuters, 16 Dec 15:54 UTC, HN 546/220)",
+  "company": "Reuters",
+  "summary": "Largest consumer-protection AI settlement to date and a direct hit on **AI Mode in schools**: **$1 billion** payment plus a requirement that **schools be able to opt out** of AI Mode rather than having it deployed by default to education accounts.",
+  "body": "Largest consumer-protection AI settlement to date and a direct hit on **AI Mode in schools**: **$1 billion** payment plus a requirement that **schools be able to opt out** of AI Mode rather than having it deployed by default to education accounts. HN commenters reported their children's school accounts already had Gemini disabled the morning the story broke, which is the tell that the opt-out is being enforced at the admin console level. Caveat: reuters.com renders as a CAPTCHA wall to my fetcher, so the specifics above are from the headline/summary and the HN discussion — the settlement document and the FTC's own press release are the follow-ups to read. Framework for why this is bigger than the fine: the complaint line is \"AI inserted into an environment where it was never requested,\" which is the same argument as the default-on AI features fight in browsers and OSes. —",
+  "urls": [
+   "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+  ],
+  "hn": "546/220",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
+ },
+ {
+  "date": "2026-12-17",
+  "section": "reported",
+  "index": 3,
+  "headline": "Gemini Live 1 and Gemini Live Duplex 1: the first full-duplex model that sees, listens and talks at once (Google DeepMind, 16 Dec 20:00 UTC, HN 203/82)",
+  "company": "Google DeepMind",
+  "summary": "Two models, one foundation.",
+  "body": "Two models, one foundation. **Gemini Live Duplex 1** is Google's first **full-duplex** audio-visual model: you can think out loud, pause mid-sentence or drop in \"mm-hmm\" without cutting it off, and it interjects proactively; it **keeps watching while it speaks**, weaving your audio, your video and its own speech into one continuous stream rather than taking turns. **Gemini Live 1** is the production replacement — **70+ languages, 2,000+ voices**, better multilingual task completion, smoother narration during multi-step tool calls. Benchmarks: **Live Duplex 1 debuts #1 on the Artificial Analysis Speech-to-Speech Index** (Live 1 climbs to **#3**) and leads Hume's Real World VoiceEQ; **88.4%** average on **Full-Duplex-Bench v1.5**; both lead a new **LiveAV-Bench** Google is publishing (paper included) specifically to measure turn-taking *while video streams*. **Implicit context caching on both with a 95% discount on cached input tokens** — the cost number that makes long multi-turn voice agents viable. Available today in **AI Studio** and via the **Live Interactions API**; Live 1 is live in the Gemini app on mobile. —",
+  "urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  ],
+  "hn": "203/82",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
+ },
+ {
+  "date": "2026-12-17",
+  "section": "reported",
+  "index": 4,
+  "headline": "OpenAI's \"dynamic weird machine programming\": a model drives an exploit while it runs, turns a 0% lab exploit into 100% on Rocky Linux (OpenAI, 16 Dec 13:05 UTC, HN 99/56)",
+  "company": "OpenAI",
+  "summary": "The most important security-research frame of the cycle.",
+  "body": "The most important security-research frame of the cycle. Starting from **Ikotas Labs'** NGINX HTTP/2 heap-overflow (tracked **CVE-2026-123007**, fixed in **NGINX Open Source 1.31.9 and 1.30.7**), OpenAI's GPT-6 Cyber was given the NGINX source plus the live memory-reader primitive and told to decide what to inspect and do next **at runtime**. On a Rocky Linux test server under heavy load, the hardcoded exploit **stopped in every observed run**; the agentic version **reached code execution in every run** under the same conditions, **without being told it was Rocky Linux**, and determined **AVX-512 support at runtime**. The framing is the keeper: old world = work out the exploit, then run it; new world = **\"the exploit can keep working itself out while it runs — no final version ever needs to exist.\"** OpenAI also connected Ikotas Labs to F5/NGINX's response team. For defenders this collapses the \"vulnerable vs reliably exploitable\" gap that used to buy patching time — and note the companion point that agents chain tiny mistakes into compromise (register → reporting SQL injection → reset-token theft → admin). —",
+  "urls": [
+   "https://openai.com/index/dynamic-weird-machine-programming/"
+  ],
+  "hn": "99/56",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
+ },
+ {
+  "date": "2026-12-17",
+  "section": "reported",
+  "index": 5,
+  "headline": "Muse Ember 1.1: Meta's smallest multimodal model is built to be the subagent, not the agent (Meta, 16 Dec 20:31 UTC, HN 98/36)",
+  "company": "Meta",
+  "summary": "Small, cheap, natively **text/image/audio/video**, aimed at high-volume agent work.",
+  "body": "Small, cheap, natively **text/image/audio/video**, aimed at high-volume agent work. Benchmark gains over **Muse Ember 1.0**: **Terminal-Bench 4.1-AA 41.9 → 54.0**, **Coding Agent Index-AA 40 → 46**, **AutomationBench-AA 37.8 → 42.2**, **Agents' Last Exam 61.6 → 66.4**, **Personal Superintelligence Index 46.7 → 50.6**, **Arena-3D Elo 1,577 → 1,690**, **GDP.pdf-AA 22.8 → 27.4**. It now beats **Claude Haiku 5.5** on Terminal-Bench (33.3), Coding Agent Index (30) and AutomationBench (13.9) and beats **GPT-6 Luna** on the same board. Partner quotes carry the deployment story: **You.com** measured **p95 2.2 s, 4–13× faster than leading open-weight models with 36–48% fewer output tokens**; **Cloudflare** saw **up to 30% faster at the tail**; **Cline** calls it purpose-built for the subagent slot. Positioned explicitly to be paired with **Muse Wonder** (planning) and **Muse Spark** (orchestration). —",
+  "urls": [
+   "https://dev.meta.ai/models/muse-ember"
+  ],
+  "hn": "98/36",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
+ },
+ {
+  "date": "2026-12-17",
+  "section": "reported",
+  "index": 6,
+  "headline": "Anthropic Economic Index: productivity up 20% in AI-exposed industries, but unemployment and pay are flat (Anthropic, 15-16 Dec, HN 46/62)",
+  "company": "Anthropic",
+  "summary": "The December report (\"Undercurrents\") is a careful attempt to *not* overclaim.",
+  "body": "The December report (\"Undercurrents\") is a careful attempt to *not* overclaim. Findings: in AI-exposed industries, output per hour is **over 20% above pre-ChatGPT** (Nov 2022) vs **3%** for less-exposed ones; in the **most-exposed quarter of industries** annual productivity growth has speeded up **6 pp more** than elsewhere since 2025; a 10 pp increase in observed exposure predicts **+2.4 pp/yr** productivity growth (95% CI 1.2–3.5). Anthropic's own cautious estimate: **AI added 0.3–1.0 pp/yr** to US labor productivity since 2025 — far below the 4.4 pp extrapolation and the firm surveys' ~0.4 pp. Crucially **unemployment (4.0%) and real pay show no AI signal**; the **labor share** began falling again in 2025. Survey side: workers report AI could do **44% of their tasks autonomously, up from 36% in April** (they had predicted 51% in a year, so on trajectory); **49%** of computing-occupation work conversations are computing tasks, while **34%** of sales workers' conversations are computing vs just 6% actual sales; **49% of employees** expect AI to be good for their pay vs 69% self-employed and 78% owners. And the human-capital number that matters: **four-year US computing-major enrollment is down just under 20% from its 2024 peak**, after rising 54% from 2017 to 2024 — a 10 pp exposure increase predicts a 3.1% enrollment drop. —",
+  "urls": [
+   "https://www.anthropic.com/research/economic-index-december-2026-report"
+  ],
+  "hn": "46/62",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
+ },
+ {
+  "date": "2026-12-17",
+  "section": "reported",
+  "index": 7,
+  "headline": "AI attack tools are making margin calls on tech debt: ARTEX backdoors on 81 US government servers within 13 hours of a patch (Krebs on Security, 16 Dec 03:26 UTC, HN 500/288)",
+  "company": "Krebs on Security",
+  "summary": "The threat model has changed from zero-days to **composition**: **ARTEX**, an open-source autonomous pentest framework first posted July 2026 and pulled offline in October, lives on in dozens of forks (**CyberStrikeAI**, **Cairn**) that are cheap, unauthenticated and mostly pointed at Chinese LLM APIs with looser guardrails.",
+  "body": "The threat model has changed from zero-days to **composition**: **ARTEX**, an open-source autonomous pentest framework first posted July 2026 and pulled offline in October, lives on in dozens of forks (**CyberStrikeAI**, **Cairn**) that are cheap, unauthenticated and mostly pointed at Chinese LLM APIs with looser guardrails. **Infrawatch** described a Chinese-speaking actor using ARTEX to plant working web shells on **81 U.S. government servers in under 13 hours**, exploiting **CVE-2026-142748** that Microsoft had patched **24 hours earlier**; **Censys** found **~1.5 million** internet-facing Microsoft servers vulnerable, and only a low single-digit percentage of identifiable builds patched the day after. **Hunt Intelligence** says **5–10% of ARTEX targets get breached** and has tracked **~12,000 internet addresses** associated with active ARTEX-style platforms in 30 days. **Patrick Gray** (Risky Business) and **Chris Krebs** supply the quotable diagnosis: defenders relied on \"there aren't enough man hours in the underground to exploit everything,\" and there now are — with criminal and state actors sharing the same operationally sloppy infrastructure. Companion item: **Allstate's service-status page** says it has been attacked \"almost continuously by AI tools\" (HN 395/306). —",
+  "urls": [
+   "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+  ],
+  "hn": "500/288",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
+ },
+ {
+  "date": "2026-12-17",
+  "section": "reported",
+  "index": 8,
+  "headline": "The end of Anna's Archive: servers seized, team fine, operation \"likely over\" (Anna's Archive, 16 Dec 18:58 UTC, HN 2,055/468)",
+  "company": "Anna's Archive",
+  "summary": "The shadow library behind much of the training-data provenance fight announced it is **locked out of its servers** by \"an enforcement action,\" volunteers are safe but without servers or data access **operations cannot continue**, and this \"will likely be the end of Anna's Archive.\" Data is **partly backed up by volunteers and a small number of companies**; donations are also locked out and **will not be refunded**; the last full source git tree was posted (a zip on a raw IP).",
+  "body": "The shadow library behind much of the training-data provenance fight announced it is **locked out of its servers** by \"an enforcement action,\" volunteers are safe but without servers or data access **operations cannot continue**, and this \"will likely be the end of Anna's Archive.\" Data is **partly backed up by volunteers and a small number of companies**; donations are also locked out and **will not be refunded**; the last full source git tree was posted (a zip on a raw IP). The post signs off with Anna's **PGP public key** and an explicit warning that anything not signed with it is fraud. Timing is not subtle: it lands a week after the **TorrentFreak v. Anthropic LibGen** hearing noise, the same month as **Meta's book-scanning program**, and during the **OpenFace / BitTorrent open-weights archive** debate — i.e. the same week the \"who owns the corpus\" question got louder from all four directions. —",
+  "urls": [
+   "https://annas-archive.gl/"
+  ],
+  "hn": "2",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
+ },
+ {
+  "date": "2026-12-17",
+  "section": "reported",
+  "index": 9,
+  "headline": "Open Intelligence Foundation's open letter to Congress: \"downloading a model is not a crime\" (Open Intelligence Foundation, 16 Dec 00:36 UTC, HN 1,161/393)",
+  "company": "Open Intelligence Foundation",
+  "summary": "A public petition targeting the **TRACE Act (H.R. 11301)** and the wider cluster — SAFE AI Act, MONITOR Act, RSI Safety Act, Remote Access Security Act, semiconductor export rules, Commerce regulations.",
+  "body": "A public petition targeting the **TRACE Act (H.R. 11301)** and the wider cluster — SAFE AI Act, MONITOR Act, RSI Safety Act, Remote Access Security Act, semiconductor export rules, Commerce regulations. Its legal spine: **Lamont v. Postmaster General (1965)**, **Bernstein v. State Dept (1996)**, **Junger v. Daley (2000)**, **Sorrell v. IMS Health (2011)**, **McIntyre v. Ohio Elections Commission (1995)** — arguing that a law forcing platforms to collect **personally identifying information from anyone uploading or downloading designated foreign-origin models and their derivatives** is a First Amendment problem, since \"the First Amendment should not depend on the format in which knowledge is communicated.\" Explicitly concedes that safety and misuse need addressing, and asks Congress to target conduct rather than access. The signature count and the org's backer list are what to watch; this is the open-weights side finally getting a structured legal argument rather than a complaint. —",
+  "urls": [
+   "https://openintelligence.foundation/protect-open-models/"
+  ],
+  "hn": "1",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
+ },
+ {
+  "date": "2026-12-17",
+  "section": "reported",
+  "index": 10,
+  "headline": "openpilot 1.0: steering, gas and brake from one end-to-end model trained on 10 million minutes of driving (comma.ai, 15 Dec 19:14 UTC, HN 1,095/430)",
+  "company": null,
+  "summary": "Ten years after openpilot 0.1 alpha: **one driving model for steering, acceleration and braking**, learned end-to-end from **10 million minutes of human driving** with no hand-written rules for red lights or lane keeping.",
+  "body": "Ten years after openpilot 0.1 alpha: **one driving model for steering, acceleration and braking**, learned end-to-end from **10 million minutes of human driving** with no hand-written rules for red lights or lane keeping. By the numbers: **102 releases, 335 supported cars from 26 brands** (Toyota, Hyundai, Ford, Rivian), **64k GitHub stars, 420M+ miles driven**. New **sleep detection** runs always, even when openpilot is not engaged. comma claims **state-of-the-art on NVIDIA's own closed-loop driving benchmark (AlpaSim)** against NVIDIA Alpamayo and Qwen-Drive. The reason this lands in an AI digest: it is an existence proof that an **all-in-one end-to-end policy** can ship to consumer hardware for a decade-run program — the counter-argument to modular autonomy stacks, plus the plug-in-hardware business model (comma four, 5-minute install). —",
+  "urls": [
+   "https://blog.comma.ai/openpilot1.0/"
+  ],
+  "hn": "1",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
+ },
+ {
+  "date": "2026-12-17",
+  "section": "reported",
+  "index": 11,
+  "headline": "10 years after \"stop training radiologists\": AI writes full CT reports and fails 81–93% of them (RadAIBench, 9-16 Dec, HN 559/335)",
+  "company": "RadAIBench",
+  "summary": "A blinded benchmark of **8 frontier and medical models across 356 scans** (X-ray, CT, MRI) plus real radiologist dictation.",
+  "body": "A blinded benchmark of **8 frontier and medical models across 356 scans** (X-ray, CT, MRI) plus real radiologist dictation. On narrow tasks the models look great — top models catch **~90% of limb X-ray fractures**, and on a 6-item chest CT checklist **GPT-6.3 Astra scores 0.860 AUC**. But asked to write a **normal full clinical CT report** for **70 paired Chest/Abdominal CTs** (48 axial slices in 12 contact sheets, High reasoning effort, zero access to the original report; **NV-Reason-CT** run natively on the 3D volumes), graded by a clinical judge (Claude Opus 5.5) on missed actionable findings, fabrications and wrong locations: only **18.6%** of GPT-6.3 Astra reports had **no major clinical error**, **11.4%** for Claude Fable 5.2 — i.e. **81–93% fail**. The checklist-vs-report gap is the finding worth reusing in any eval design: AUC on a fixed checklist is not the same construct as a free-form report against a radiologist's own dictation. —",
+  "urls": [
+   "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+  ],
+  "hn": "559/335",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
+ },
+ {
+  "date": "2026-12-17",
+  "section": "reported",
+  "index": 12,
+  "headline": "\"AI undermines decades of research on effective problem solving\" (fast.ai / Jeremy Howard, NeurIPS Education Track keynote, 9-16 Dec, HN 339/153)",
+  "company": "NeurIPS Education Track keynote",
+  "summary": "The essay that spent the day at the top of HN's comment pile.",
+  "body": "The essay that spent the day at the top of HN's comment pile. The literature it collects: **Getzels & Csikszentmihalyi (1960s)** art students — the half who spent up to **50 of 60 minutes** re-arranging objects, switching materials and starting over produced more original, more aesthetically compelling work, had more successful art careers five years out, and were far less likely to have left the field entirely than the students who picked objects and drew immediately. Replicated in molecular biology (Dunbar 1993: \"searching for evidence\" vs \"searching for a hypothesis\"), and in industrial design as **co-evolution of problem and solution spaces** (Maher & Poon 1994). The critique: today's models are trained to take a well-defined problem with clear constraints and output a solution — i.e. the **easy** half — so they \"may be optimizing confidently in a subspace that does not contain what we most need to find, while filtering out exploratory work from which unexpected solutions have historically emerged.\" Diogo Almeida's **\"bitterest lesson\"** line: what good is progress if you're not doing the right task? Part 2 on human happiness is [here]( —",
+  "urls": [
+   "https://www.fast.ai/posts/2026-12-15-ai-miserable/)",
+   "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+  ],
+  "hn": "339/153",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
  }
 ]
