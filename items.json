@@ -10452,5 +10452,170 @@
   "hn": "339/153",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-10 through 2026-12-16; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1765929600, points>50, plus a wider 36h pass), r.jina.ai for blog.google / dev.meta.ai / anthropic.com / openai.com / krebsonsecurity.com / radaibench.org / annas-archive.gl / blog.comma.ai / openintelligence.foundation / fast.ai / blog.voyageai.com / requesty.ai / github.com / app.techspot.com, simonwillison.net archive, Apple newsroom, ipd.uw.edu, deepcybo-physai.github.io. Reuters headline/summary and the HN item API (50921426) used for the FTC story since reuters.com renders as CAPTCHA to jina. Blocked this cycle: reuters.com (CAPTCHA), theverge.com / arstechnica.com / guardian.co.uk (404 on guessed slugs), techcrunch.com (404 on guessed slug), bing.com/news, ftc.gov press release (404 on guessed slug), reddit.com (403), docs.apnews.com (does not resolve), meta.ai blog (country gate). HN item-level scoring for some lower items verified via `search` on title."
+ },
+ {
+  "date": "2026-12-18",
+  "section": "reported",
+  "index": 1,
+  "headline": "Mistral 5 Nano and Flash: 95B (7B active) and 422B (24B active) open weights, trained with NVIDIA's Nemotron Coalition, AA Intelligence Index 40.4 (Mistral, 17 Dec 12:00 UTC, HN 849/228)",
+  "company": "Mistral",
+  "summary": "The \"NemoChonks\" preview family, billed as the best open models per parameter: **Flash at 422B total / 24B active scores 40.4 on AA Intelligence Index v5.0.2**, taking 2 of the top 5 open-weight spots; **Nano is 95B / 7B active and runs on a single Hopper GPU**.",
+  "body": "The \"NemoChonks\" preview family, billed as the best open models per parameter: **Flash at 422B total / 24B active scores 40.4 on AA Intelligence Index v5.0.2**, taking 2 of the top 5 open-weight spots; **Nano is 95B / 7B active and runs on a single Hopper GPU**. Pricing in preview: **Flash $0.21/M in, $0.025/M cached, $0.60/M out; Nano $0.105/M in, $0.0125/M cached, $0.30/M out**. Released under the new Mistral Ecosystem Open-Weight 5 license (modified MIT: free unless you're making a lot of money hosting/being a big company). Their own held-out eval: 200 merged monorepo PRs turned into verifiable coding tasks — solve rate went **6% (Devstral 2) → 60% (Mistral Large 4, Oct) → 77% (Mistral 5 Flash)**, and weekly internal contributions grew 5× in November; shipped **10 weeks after Mistral Large 4**. Surge AI blind win rates 68% vs Kimi K3.1, 64% vs DeepSeek-Flash-4.1-1214. Defensive-cyber pitch: Nano ties the best open AA Cyber Index score at **1/28th the size**, KYC-gated Cyber Program for offensive-security partners. —",
+  "urls": [
+   "https://mistral.ai/news/mistral-5/"
+  ],
+  "hn": "849/228",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 11 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-11 through 2026-12-17; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1797379200, points>40 plus a wider points>60 pass), r.jina.ai for mistral.ai / anthropic.com / blogs, simonwillison.net daily archive, github.com advisories, hn.algolia.com item API. Blocked this cycle: 1password.com/blog (403 via jina), terrastruct.com (wrong site served — terra.security's own domain is correct), reuters/verge-style slugs (404), r.jina.ai hung on one HN item fetch (killed, retried via item API)."
+ },
+ {
+  "date": "2026-12-18",
+  "section": "reported",
+  "index": 2,
+  "headline": "Claude Conjectures: several hundred agent-discovered biology leads",
+  "company": null,
+  "summary": "new genetic codes read 8 and even 16 letters at a time — plus up to $100M in grants** (Anthropic, 17 Dec 17:05 UTC, HN 440/253) — Teams of thousands of Claude agents ran across public genomics data for two months and surfaced tens of thousands of candidates; Anthropic is publishing **several hundred as \"Claude Conjectures\"** (strong evidence, not yet experiment-confirmed) and a **grant program of up to $100M** for scientists to test them.",
+  "body": "new genetic codes read 8 and even 16 letters at a time — plus up to $100M in grants** (Anthropic, 17 Dec 17:05 UTC, HN 440/253) — Teams of thousands of Claude agents ran across public genomics data for two months and surfaced tens of thousands of candidates; Anthropic is publishing **several hundred as \"Claude Conjectures\"** (strong evidence, not yet experiment-confirmed) and a **grant program of up to $100M** for scientists to test them. Highlights: viral codes using **new DNA letters**, codes read **4, 8 or 16 letters at a time** instead of 3, a **previously overlooked gene active in the human brain**, a **new family of shark olfactory receptors** (often thousands of copies per species), hummingbirds possibly lacking killer T cells, and ~60 \"nature's gene editors\" candidates incl. a bacterium that looks like natural base editing. Method: \"genome gazing\" — feeding raw DNA windows of **up to 64,000 letters** with no specialist software. They also released **VIA-align** (protein shape comparison, open source), a public **mgdb** connector for Claude, and a technical paper claiming preliminary laboratory support for 4 conjectures, including a new family of RNA-guided DNA-cutting enzymes they named **FRIDGE** —",
+  "urls": [
+   "https://www.anthropic.com/conjectures"
+  ],
+  "hn": "440/253",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 11 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-11 through 2026-12-17; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1797379200, points>40 plus a wider points>60 pass), r.jina.ai for mistral.ai / anthropic.com / blogs, simonwillison.net daily archive, github.com advisories, hn.algolia.com item API. Blocked this cycle: 1password.com/blog (403 via jina), terrastruct.com (wrong site served — terra.security's own domain is correct), reuters/verge-style slugs (404), r.jina.ai hung on one HN item fetch (killed, retried via item API)."
+ },
+ {
+  "date": "2026-12-18",
+  "section": "reported",
+  "index": 3,
+  "headline": "Tell HN: Opus 5.5's safety classifier flags Huawei Atlas GPU questions as \"frontier_llm\" (Hacker News, 17 Dec 09:18 UTC, HN 692/322)",
+  "company": "Hacker News",
+  "summary": "Multiple independent users report Opus 5.5 refusing or diverting otherwise mundane engineering prompts about Huawei **Atlas 300i / 350** cards for local inference (192GB VRAM setups, Linux drivers, achievable speeds).",
+  "body": "Multiple independent users report Opus 5.5 refusing or diverting otherwise mundane engineering prompts about Huawei **Atlas 300i / 350** cards for local inference (192GB VRAM setups, Linux drivers, achievable speeds). Reported labels: **\"Frontier AI\"** / **frontier_llm**; one user says merely asking the *price* of an Atlas 300i tripped the classifier. The thread's sharpest detail is **non-determinism**: the same prompt passed clean in incognito and failed on a logged-in account, and a lightly reworded prompt (\"availability oof Atlas300i for purchase\") also passed — suggesting account state, region (users report Europe) or classifier drift rather than a hard policy line. Relevant if you rely on hosted models for hardware research: the failure mode is a silent false-positive refusal, not a useful error. —",
+  "urls": [
+   "https://news.ycombinator.com/item?id=50933107"
+  ],
+  "hn": "692/322",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 11 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-11 through 2026-12-17; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1797379200, points>40 plus a wider points>60 pass), r.jina.ai for mistral.ai / anthropic.com / blogs, simonwillison.net daily archive, github.com advisories, hn.algolia.com item API. Blocked this cycle: 1password.com/blog (403 via jina), terrastruct.com (wrong site served — terra.security's own domain is correct), reuters/verge-style slugs (404), r.jina.ai hung on one HN item fetch (killed, retried via item API)."
+ },
+ {
+  "date": "2026-12-18",
+  "section": "reported",
+  "index": 4,
+  "headline": "Google suspended a customer's entire GCP project overnight on a suspected Gemini terms violation",
+  "company": null,
+  "summary": "Cloud Run, Firestore, Firebase Auth, Vertex AI, Secret Manager all dead** (Canarics, 17 Dec 16:45 UTC, HN 386/182) — A Latvian agent-builder for vehicle gates got **CONSUMER_SUSPENDED** across every API between **01:57 and 08:12**, no warning, no export window.",
+  "body": "Cloud Run, Firestore, Firebase Auth, Vertex AI, Secret Manager all dead** (Canarics, 17 Dec 16:45 UTC, HN 386/182) — A Latvian agent-builder for vehicle gates got **CONSUMER_SUSPENDED** across every API between **01:57 and 08:12**, no warning, no export window. Their reading of the cited terms: **section 17** (no using Google AI services or output to build a competing product or model, no reverse engineering) — \"Google suspects two people in Riga of building a competitor to Gemini.\" Recovery: backend moved to Azure in **72 minutes**, database run on the **Firestore emulator in production** (snapshotted to blob storage every 60s, \"not proud of it\"), access lists rebuilt from an old Excel file plus import scripts excavated from **the AI coding assistant's stored session logs** — \"a disaster recovery tool.\" Gone: months of call history, contacts, calendar integration, and Firebase Auth identities (customer logins can't be exported). Lesson that applies to anyone on a single cloud: **a backup in the same account protects you from yourself, not from your provider**, and a second cloud helps only if it carries real traffic. Update: Google restored access after the post. —",
+  "urls": [
+   "https://canarics.com/blog/google-suspended-our-gcp-project"
+  ],
+  "hn": "386/182",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 11 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-11 through 2026-12-17; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1797379200, points>40 plus a wider points>60 pass), r.jina.ai for mistral.ai / anthropic.com / blogs, simonwillison.net daily archive, github.com advisories, hn.algolia.com item API. Blocked this cycle: 1password.com/blog (403 via jina), terrastruct.com (wrong site served — terra.security's own domain is correct), reuters/verge-style slugs (404), r.jina.ai hung on one HN item fetch (killed, retried via item API)."
+ },
+ {
+  "date": "2026-12-18",
+  "section": "reported",
+  "index": 5,
+  "headline": "\"Condemn Alpöge and Anthropic's anti-scientific behavior\": math community split over the 14.5M-line Lean dump for the ABC proof (Proofs and Prompts, 16 Dec 14:13 UTC, posted 17 Dec, HN 310/332)",
+  "company": "Proofs and Prompts",
+  "summary": "Álvaro Lozano-Robledo (Univ. of Connecticut) leads a co-signed letter asking mathematicians to stop collaborating with Levent Alpöge and to refuse to process the **14.5M lines of Lean files** released for the Claude-found proofs of ABC, Vojta, ERH and friends — arguing the code is **obfuscated** and that tweet-form announcements make the results unverifiable.",
+  "body": "Álvaro Lozano-Robledo (Univ. of Connecticut) leads a co-signed letter asking mathematicians to stop collaborating with Levent Alpöge and to refuse to process the **14.5M lines of Lean files** released for the Claude-found proofs of ABC, Vojta, ERH and friends — arguing the code is **obfuscated** and that tweet-form announcements make the results unverifiable. This is the community-reaction layer on the same math cluster that produced the 41-theorem drop; Anthropic/OpenAI both take fire in the letter. —",
+  "urls": [
+   "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/"
+  ],
+  "hn": "310/332",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 11 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-11 through 2026-12-17; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1797379200, points>40 plus a wider points>60 pass), r.jina.ai for mistral.ai / anthropic.com / blogs, simonwillison.net daily archive, github.com advisories, hn.algolia.com item API. Blocked this cycle: 1password.com/blog (403 via jina), terrastruct.com (wrong site served — terra.security's own domain is correct), reuters/verge-style slugs (404), r.jina.ai hung on one HN item fetch (killed, retried via item API)."
+ },
+ {
+  "date": "2026-12-18",
+  "section": "reported",
+  "index": 6,
+  "headline": "1leak: 1Password's autofill menu leaked name, email and first/last four card digits to any web page",
+  "company": null,
+  "summary": "brute-forced through a closed shadow root via menu height** (Terra Security, 17 Dec, HN 277/141) — The page can't see the menu contents (closed shadow root holds), but it **measures the menu's rendered height** with `elementFromPoint`, types a guess into its own input, and uses the fact that the menu shrinks when nothing matches to brute-force one character per frame.",
+  "body": "brute-forced through a closed shadow root via menu height** (Terra Security, 17 Dec, HN 277/141) — The page can't see the menu contents (closed shadow root holds), but it **measures the menu's rendered height** with `elementFromPoint`, types a guess into its own input, and uses the fact that the menu shrinks when nothing matches to brute-force one character per frame. On Terra's own vault: **~15 seconds for the first/last 4 digits of 3 saved cards, under 30s more for a full email address**; names fall the same way, with the field and menu hidden. Fixed: card digits in **8.12.48.25**, names in **8.12.50.20** — **emails still leak on default settings**, so turn off \"Show emails and usernames in autofill suggestions.\" A clean example of a side channel that costs nothing to exploit and that the vendor's own privacy boundary didn't cover. —",
+  "urls": [
+   "https://www.terra.security/blog/1leak-1password-autofill-leak"
+  ],
+  "hn": "277/141",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 11 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-11 through 2026-12-17; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1797379200, points>40 plus a wider points>60 pass), r.jina.ai for mistral.ai / anthropic.com / blogs, simonwillison.net daily archive, github.com advisories, hn.algolia.com item API. Blocked this cycle: 1password.com/blog (403 via jina), terrastruct.com (wrong site served — terra.security's own domain is correct), reuters/verge-style slugs (404), r.jina.ai hung on one HN item fetch (killed, retried via item API)."
+ },
+ {
+  "date": "2026-12-18",
+  "section": "reported",
+  "index": 7,
+  "headline": "\"Goodbye Electron\": OpenCode v2.6.0 rewrites its desktop app on Rune, a native Rust UI stack (OpenCode, 17 Dec 15:01 UTC, HN 771/442)",
+  "company": "OpenCode",
+  "summary": "Larger in the thread than the changelog: the world's most-used CLI coding agent's **desktop client leaves Electron** for a native webview/runtime (Rune), shipping v2.6.0 with per-server state isolation, 20-second keepalives on idle terminal WebSockets, and an 11.5-second shutdown deadline in `@opencode/client`.",
+  "body": "Larger in the thread than the changelog: the world's most-used CLI coding agent's **desktop client leaves Electron** for a native webview/runtime (Rune), shipping v2.6.0 with per-server state isolation, 20-second keepalives on idle terminal WebSockets, and an 11.5-second shutdown deadline in `@opencode/client`. The React/Electron tax question is back on the table for agent clients specifically, where the UI has to stay responsive while a local model or tool call churns. —",
+  "urls": [
+   "https://opencode.ai/changelog/v2.6.0"
+  ],
+  "hn": "771/442",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 11 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-11 through 2026-12-17; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1797379200, points>40 plus a wider points>60 pass), r.jina.ai for mistral.ai / anthropic.com / blogs, simonwillison.net daily archive, github.com advisories, hn.algolia.com item API. Blocked this cycle: 1password.com/blog (403 via jina), terrastruct.com (wrong site served — terra.security's own domain is correct), reuters/verge-style slugs (404), r.jina.ai hung on one HN item fetch (killed, retried via item API)."
+ },
+ {
+  "date": "2026-12-18",
+  "section": "reported",
+  "index": 8,
+  "headline": "PHP shell-escaping bypass with legacy charsets → command injection (CVE-2026-128988), fixed in 8.6.1 / 8.5.14 / 8.4.29 / 8.3.38 / 8.2.37 (PHP, 17 Dec 14:22 UTC, HN 215/86)",
+  "company": "PHP",
+  "summary": "php_escape_shell_cmd()` uses `php_mblen()` and the process `LC_CTYPE` to decide how long a \"character\" is — so in e.g.",
+  "body": "php_escape_shell_cmd()` uses `php_mblen()` and the process `LC_CTYPE` to decide how long a \"character\" is — so in e.g. **zh_CN.gbk**, the bytes `0xB5 0x7C` are one multibyte character and the `0x7C` **pipe byte gets copied out unescaped**: a POSIX shell tokenising by byte sees a pipeline. Reachable via **`mail()`'s fifth argument** (appended unquoted to `sendmail_path`) and via `escapeshellcmd()`; Windows and cross-encoding variants (GBK, GB18030, Big5, Shift_JIS, EUC-TW vs a UTF-8 `LC_CTYPE`) flip it the other way. Worth a patch prompt today if you run old PHP with request-controlled data anywhere near a shell. —",
+  "urls": [
+   "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+  ],
+  "hn": "215/86",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 11 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-11 through 2026-12-17; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1797379200, points>40 plus a wider points>60 pass), r.jina.ai for mistral.ai / anthropic.com / blogs, simonwillison.net daily archive, github.com advisories, hn.algolia.com item API. Blocked this cycle: 1password.com/blog (403 via jina), terrastruct.com (wrong site served — terra.security's own domain is correct), reuters/verge-style slugs (404), r.jina.ai hung on one HN item fetch (killed, retried via item API)."
+ },
+ {
+  "date": "2026-12-18",
+  "section": "reported",
+  "index": 9,
+  "headline": "Magnolia: Geomys launches a free, European post-quantum CA built on Merkle Tree Certificates (Geomys, 17 Dec 19:30 UTC, HN 104/43)",
+  "company": "Geomys",
+  "summary": "The post-cryptanalysis migration gets its first concrete Web PKI organ: a public CA operated from Europe, issuing **MTCs over ACME with no separate sign-up, free forever**, aiming to be a built-in option in mainstream ACME clients.",
+  "body": "The post-cryptanalysis migration gets its first concrete Web PKI organ: a public CA operated from Europe, issuing **MTCs over ACME with no separate sign-up, free forever**, aiming to be a built-in option in mainstream ACME clients. The arithmetic behind MTCs: a traditional **ML-DSA-44 chain with CT is ~13.3 kB; an equivalent Merkle Tree Certificate can be as small as 2,300 bytes** — the difference between \"ship PQ signatures and eat the bandwidth/storage bill\" and \"make it practical.\" Experimental endpoints are live for ACME-client and TLS-stack developers, testable against Chrome Canary's testing root store. —",
+  "urls": [
+   "https://blog.magnolia-ca.eu/hello/"
+  ],
+  "hn": "104/43",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 11 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-11 through 2026-12-17; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1797379200, points>40 plus a wider points>60 pass), r.jina.ai for mistral.ai / anthropic.com / blogs, simonwillison.net daily archive, github.com advisories, hn.algolia.com item API. Blocked this cycle: 1password.com/blog (403 via jina), terrastruct.com (wrong site served — terra.security's own domain is correct), reuters/verge-style slugs (404), r.jina.ai hung on one HN item fetch (killed, retried via item API)."
+ },
+ {
+  "date": "2026-12-18",
+  "section": "reported",
+  "index": 10,
+  "headline": "\"The Shrinking Half-Life of an Inference Advantage\": an agent matched SGLang's 54 days of hand-tuning in about a day (Edwin Gao, 12 Dec, HN 48/5)",
+  "company": "Edwin Gao",
+  "summary": "Starting from a working DeepSeek-V4.1-Flash runtime on Blackwell, **an autonomous agent roughly doubled batch-size-1 decode speed in a day for a few hundred dollars of API calls**, landing level with SGLang's specialised path after **54 days of public hand-tuning**.",
+  "body": "Starting from a working DeepSeek-V4.1-Flash runtime on Blackwell, **an autonomous agent roughly doubled batch-size-1 decode speed in a day for a few hundred dollars of API calls**, landing level with SGLang's specialised path after **54 days of public hand-tuning**. The economics: on a $100k/day serving bill, a 10% optimization first shipped 2 months early is worth **~$600k**; if agents let everyone else reproduce it in two weeks, the head start is worth **~$140k** — under a quarter. Inference optimization is near-ideal for agents (huge search space, testable correctness, speedup visible in minutes), which means **every kernel optimization now has an expiration date** and only traffic-specific tuning holds value. —",
+  "urls": [
+   "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage"
+  ],
+  "hn": "48/5",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 11 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-11 through 2026-12-17; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1797379200, points>40 plus a wider points>60 pass), r.jina.ai for mistral.ai / anthropic.com / blogs, simonwillison.net daily archive, github.com advisories, hn.algolia.com item API. Blocked this cycle: 1password.com/blog (403 via jina), terrastruct.com (wrong site served — terra.security's own domain is correct), reuters/verge-style slugs (404), r.jina.ai hung on one HN item fetch (killed, retried via item API)."
+ },
+ {
+  "date": "2026-12-18",
+  "section": "reported",
+  "index": 11,
+  "headline": "Google Search now walls page 4 behind a sign-in",
+  "company": null,
+  "summary": "signed-out scraping stops at 30 results** (Search Engine Roundtable, 16 Dec 20:48 UTC, HN 324/187) — Since **16 December**, signed-out searchers opening results page 4 or later get \"Sign in to verify you're a human and see more results.\" Pages 1–3 still load, so tools reading Google signed-out now see **the top 30 and nothing past them**.",
+  "body": "signed-out scraping stops at 30 results** (Search Engine Roundtable, 16 Dec 20:48 UTC, HN 324/187) — Since **16 December**, signed-out searchers opening results page 4 or later get \"Sign in to verify you're a human and see more results.\" Pages 1–3 still load, so tools reading Google signed-out now see **the top 30 and nothing past them**. AccuRanker: ranks 31–100 are now **copied in from the last full fetch and get older each day**; DataforSEO told integrations to review SERP depth; Semrush says paid plans still collect top 100 via their own paths. Matters to anyone building LLM-visible search or rank monitoring on free SERP access. —",
+  "urls": [
+   "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+  ],
+  "hn": "324/187",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 11 also-noted. Dedupe check against prior files done before writing (headline lists read from 2026-12-11 through 2026-12-17; nothing below repeats a reported item). Sources that worked: HN Algolia `search_by_date` (numericFilters created_at_i>1797379200, points>40 plus a wider points>60 pass), r.jina.ai for mistral.ai / anthropic.com / blogs, simonwillison.net daily archive, github.com advisories, hn.algolia.com item API. Blocked this cycle: 1password.com/blog (403 via jina), terrastruct.com (wrong site served — terra.security's own domain is correct), reuters/verge-style slugs (404), r.jina.ai hung on one HN item fetch (killed, retried via item API)."
  }
 ]
