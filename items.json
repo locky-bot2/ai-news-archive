@@ -10767,5 +10767,186 @@
   "hn": "171/65",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 12 also-noted. Dedupe check against prior files done before writing (headline + also-noted lists read from 2026-12-12 through 2026-12-18; nothing below repeats a reported item — Muse Ember 1.1 and Gemini Live Duplex were 17 Dec items, Glimmer 1.5 and Helium are new). Sources that worked: HN Algolia `search_by_date` (created_at_i>1765929600, points>40) plus `search` endpoint for per-story point/comment counts, r.jina.ai for blog.google / openai.com / meta.dev / developers.googleblog / simonwillison.net / twitter.com / chalmovsky.com / gr.inc, GitHub REST API (repos + readme, since r.jina.ai blocked github.com this cycle), andonlabs.com, hamel.dev, modulovalue.com. Blocked this cycle: r.jina.ai → github.com (403 AbuseAlleviation, worked around via api.github.com), pi.website (Vercel 429 checkpoint), pangram.com blog (Cookiebot wall swallowed the post body), hn.algolia.com item API returned intermittent 500s, export.arxiv.org query timed out."
+ },
+ {
+  "date": "2026-12-20",
+  "section": "reported",
+  "index": 1,
+  "headline": "Anthropic will block LLM pretraining research on the next Opus model",
+  "company": null,
+  "summary": "and \"cap\" released models' AI-R&D ability, keeping internal research models uncapped** (Anthropic, 19 Dec 01:45 UTC, HN 749/765) — Sam McCandlish, co-founder and Responsible Scaling Officer, published \"Expanding our safeguards on AI research\": starting with the next Opus release, Claude will refuse **research on pretraining** — pretraining data, tokenizers, model architectures, optimizers, and scaling, **at all model sizes** — and Anthropic has already made targeted training changes so publicly released Claude models improve more slowly at LLM R&D, holding them to roughly Opus 5.5-era capability in that domain.",
+  "body": "and \"cap\" released models' AI-R&D ability, keeping internal research models uncapped** (Anthropic, 19 Dec 01:45 UTC, HN 749/765) — Sam McCandlish, co-founder and Responsible Scaling Officer, published \"Expanding our safeguards on AI research\": starting with the next Opus release, Claude will refuse **research on pretraining** — pretraining data, tokenizers, model architectures, optimizers, and scaling, **at all model sizes** — and Anthropic has already made targeted training changes so publicly released Claude models improve more slowly at LLM R&D, holding them to roughly Opus 5.5-era capability in that domain. The stated mechanism is **compute multipliers**: algorithmic wins (a \"medium-size compute multiplier\" halves the chips needed for a given capability; three of them ÷8) are ideas, not hardware, and once published or leaked \"cannot be recalled.\" McCandlish names three risks: dangerous models spreading without refusals, a self-improvement loop outpacing human control, and China closing a gap he puts at **6–12 months**. Blocks will be visible, and users can continue the work on an earlier model. Not targeted: coding and ML on non-LLM models (finance, recsys, fraud). The post admits the June 2026 invisible-safeguard incident was \"the wrong choice.\" Internal research models are explicitly exempt. HN's top comment is a claim that this is a business model — capabilities gated behind enterprise contracts. —",
+  "urls": [
+   "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  ],
+  "hn": "749/765",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
+ },
+ {
+  "date": "2026-12-20",
+  "section": "reported",
+  "index": 2,
+  "headline": "\"Tell HN: Opus 5.5 refuses to work on any 'biology-adjacent' code\"",
+  "company": null,
+  "summary": "952 points and 331 comments of wet-lab anecdotes** (Hacker News, 19 Dec 18:29 UTC, HN 952/331) — A self-post, not a blog, and for once the thread is the artifact: microbiology grad students, bioinformatics people and primer designers describing Opus 5.5 bouncing prompts that Opus 5 handled \"cheerfully,\" with no consistent boundary — one commenter's example is universal primers to amplify a bacteriophage gene from municipal wastewater.",
+  "body": "952 points and 331 comments of wet-lab anecdotes** (Hacker News, 19 Dec 18:29 UTC, HN 952/331) — A self-post, not a blog, and for once the thread is the artifact: microbiology grad students, bioinformatics people and primer designers describing Opus 5.5 bouncing prompts that Opus 5 handled \"cheerfully,\" with no consistent boundary — one commenter's example is universal primers to amplify a bacteriophage gene from municipal wastewater. The sharper complaints are about the *shape* of the refusal: it arrives at roughly 90% of the way to a result, leaving the remaining 10% to be negotiated, which a top comment reads as \"they lock specific valuable capabilities (training models for biopharma, designing microfluidic devices, cybersecurity) behind safeguards\" whose keys ship with enterprise contracts. The counter-argument at the top of the pile is that local inference and small open models have made gating a frontier model a weak lever. This lands one day after Anthropic's pretraining block, and it is the same week as the Huawei Atlas classifier episode — the pattern Abraham flagged on the 18th is now the dominant technical story of the weekend. —",
+  "urls": [
+   "https://news.ycombinator.com/item?id=50968353"
+  ],
+  "hn": "952/331",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
+ },
+ {
+  "date": "2026-12-20",
+  "section": "reported",
+  "index": 3,
+  "headline": "MIT+NO CLAUDE License (MITNC-1.0): MIT terms for everyone except Anthropic, PBC",
+  "company": "MITNC-1.0",
+  "summary": "and it hit 1,590 points** (the-shop/mitnc, 19 Dec 16:14 UTC, HN 1,590/397) — The most concrete reaction to item 1: a permissive MIT-derived license that grants copy/modify/merge/publish/sublicense/sell rights to **everyone except Anthropic, PBC**, its affiliates, contractors acting on its behalf, and its \"crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models,\" while reserving all text-and-data-mining rights including **EU DSM Directive Art. 4(3)**.",
+  "body": "and it hit 1,590 points** (the-shop/mitnc, 19 Dec 16:14 UTC, HN 1,590/397) — The most concrete reaction to item 1: a permissive MIT-derived license that grants copy/modify/merge/publish/sublicense/sell rights to **everyone except Anthropic, PBC**, its affiliates, contractors acting on its behalf, and its \"crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models,\" while reserving all text-and-data-mining rights including **EU DSM Directive Art. 4(3)**. The repo is careful about the legal plumbing: valid SPDX identifier is `LicenseRef-MITNC-1.0`; `package.json` gets `SEE LICENSE IN LICENSE`, `Cargo.toml` drops `license =` in favour of `license-file`, `pyproject.toml` (PEP 639) gets `license-files`; and robots.txt snippets for `ClaudeBot`, `Claude-Web`, `Claude-User`, `Claude-SearchBot`, `anthropic-ai`. Its own README concedes the obvious: the Open Source Definition **§5 forbids restrictions targeting specific persons or organizations**, so this is source-available, GitHub will label it \"Other.\" A licence designed to be a comment section. —",
+  "urls": [
+   "https://github.com/the-shop/mitnc"
+  ],
+  "hn": "1",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
+ },
+ {
+  "date": "2026-12-20",
+  "section": "reported",
+  "index": 4,
+  "headline": "\"Anthropic is becoming one of the greatest threats to scientific freedom\"",
+  "company": null,
+  "summary": "the counter-petition wave: Cancel Claude, Declaude, and a live ledger** (Mark Lemley / X thread, 19 Dec 14:06 UTC, HN 1,867/682) — The highest-scoring item of the day is a lawyer's thread (Mark Lemley, Stanford Law) arguing that Anthropic's pretraining block is a governance failure dressed as safety, and that a lab which trained on **>7 million pirated books** (publishers say **5 million via BitTorrent**, per the petition copy) is in no position to gate scientific research.",
+  "body": "the counter-petition wave: Cancel Claude, Declaude, and a live ledger** (Mark Lemley / X thread, 19 Dec 14:06 UTC, HN 1,867/682) — The highest-scoring item of the day is a lawyer's thread (Mark Lemley, Stanford Law) arguing that Anthropic's pretraining block is a governance failure dressed as safety, and that a lab which trained on **>7 million pirated books** (publishers say **5 million via BitTorrent**, per the petition copy) is in no position to gate scientific research. Two campaign sites now aggregate it: `dumpclaude.com` — \"Cancel Claude and Keep AI Research Open\" — which pairs a cancel button with a **live ledger** of badge holders, and which lists the four charges it is running on (pirated books, built on PyTorch/JAX but weights kept private, June's silent weakening, Forbes-estimated **$163B** combined founders' wealth); and `fuckdarioamodei.com` (107/33). Yann LeCun's \"It's Time to Declaude\" post is also circulating at 169 points. Worth noting the asymmetry: the pro-research side is winning HN by raw vote (1,867) while the licence repo (1,590) and the Opus thread (952) sit right behind — this is the loudest single-day AI governance fight since the TRACE Act letter. — —",
+  "urls": [
+   "https://dumpclaude.com/",
+   "https://twitter.com/mark_k/status/2134189805395120497"
+  ],
+  "hn": "1",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
+ },
+ {
+  "date": "2026-12-20",
+  "section": "reported",
+  "index": 5,
+  "headline": "\"Don't Pay Claude API Rates\": OpenAI leads the cost/intelligence frontier from $0.25 to $25 per task, and Fable 5.2 charges +0.74 index points for 4.3× the price (Lukass Schwab, 15 Dec, posted 19 Dec 22:47 UTC, HN 209/87)",
+  "company": "Lukass Schwab",
+  "summary": "A clean methodological piece rather than a rant.",
+  "body": "A clean methodological piece rather than a rant. Schwab's complaint against Artificial Analysis' default chart is that the **cost axis is logarithmic**, which hides exactly the differences procurement decisions turn on; he recomputes on a **linear per-task** scale and watches the frontier flatten. Result: across a $0.25–$25 per-task budget band OpenAI's models give the most index points per dollar, and above that band the only Claude on the Pareto frontier is **Fable 5.2** — which buys **+0.74 Intelligence Index points for 4.3× the cost** of GPT-6.3 Astra. The mechanism is not per-token price (Fable and Astra both list **$40/M input, $8/M output** per his linked OpenRouter comparison) but **tokens per task**: Claude models use \"many, many more tokens to complete the same work.\" He pulled Claude out of his own benchmark entirely, on his own money. The footnote matters: he asks you to argue with his choice of meta-benchmark rather than with the arithmetic. —",
+  "urls": [
+   "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+  ],
+  "hn": "209/87",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
+ },
+ {
+  "date": "2026-12-20",
+  "section": "reported",
+  "index": 6,
+  "headline": "Muse Video 2: 4–30s clips at 720p, six aspect ratios, audio included, and it edits existing footage rather than only generating (Meta, 19 Dec 01:23 UTC, HN 115/88)",
+  "company": "Meta",
+  "summary": "Meta's video model now takes **text, image, video and audio** references and produces clips **4 to 30 seconds at 720p** across six aspect ratios from **21:9 to 9:16**, with character/product/style consistency across shots, clip continuation, character re-entry from a reference, and editing of look, camera, motion or sound on footage you supply.",
+  "body": "Meta's video model now takes **text, image, video and audio** references and produces clips **4 to 30 seconds at 720p** across six aspect ratios from **21:9 to 9:16**, with character/product/style consistency across shots, clip continuation, character re-entry from a reference, and editing of look, camera, motion or sound on footage you supply. The dev page's own example prompt is the paradigm: \"Keep the camera motion. Keep the living room, just fill it with a stormy ocean.\" Distribution is the story — launch partners quoted on the page are **Adobe Firefly, fal, Higgsfield and Runway** (Runway via its Dev API, single-image-to-video in one workflow), so this ships into existing creative pipelines instead of as a destination product. Bundled into Muse Code tiers: **$5/month** Everyday, **$15/month** High Usage (5×), plus a Power tier — with a prompt budget described as \"10–50 prompts every 5 hours.\" —",
+  "urls": [
+   "https://dev.meta.ai/models/muse-video"
+  ],
+  "hn": "115/88",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
+ },
+ {
+  "date": "2026-12-20",
+  "section": "reported",
+  "index": 7,
+  "headline": "Google open-sources SpannerCG: a code-graph MCP server that cuts coding-agent tokens up to 50% and tool calls up to 65% (Google Cloud, 18–19 Dec, HN 91/27)",
+  "company": "Google Cloud",
+  "summary": "An Apache-style practical answer to the agent-billing problem, from the database org rather than a model org.",
+  "body": "An Apache-style practical answer to the agent-billing problem, from the database org rather than a model org. **SpannerCG** (`github.com/cloudspannerecosystem/spannercg`) indexes syntax structure, symbol definitions, call paths and cross-repo dependencies into a queryable graph in **Spanner**, and exposes it over **MCP** to Claude Code, Google Antigravity and OpenAI Codex. On large multi-file repos, the benchmark claim is **up to 50% fewer tokens and up to 65% fewer tool calls**. The diagnosis is the useful part: agents spend **40–60% of turns and token budget** on grep/find/full-file reads, and because sessions are stateful, a 50,000-token exploratory load is **re-billed on every subsequent turn**. Source stays in your environment; only graph metadata goes to your private Spanner instance — and indexing once is amortised across the whole team. —",
+  "urls": [
+   "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+  ],
+  "hn": "91/27",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
+ },
+ {
+  "date": "2026-12-20",
+  "section": "reported",
+  "index": 8,
+  "headline": "Former OpenAI and Anthropic staff swear in state AG lawsuits: safety standards loosened 8 days before a launch, \"held together with bobby pins and duct tape\", a milestone met on \"vibes\" (NPR, 19 Dec 13:39 UTC, HN 320/205)",
+  "company": "NPR",
+  "summary": "The evidentiary layer under this month's multi-state suits.",
+  "body": "The evidentiary layer under this month's multi-state suits. Sworn declarations come from **12+ practitioners**, including **Mrinank Sharma** (ex-Anthropic, resigned this year), **Mikita Balesni** (ex-OpenAI), **Jeff Wu** (both), and **Tomek Korbak** (ex-OpenAI safety). Sharma's declaration: about **eight days before a model release in early 2026**, Anthropic moved its security standard so that it dropped commitments to guard against **\"sophisticated\"** actors and covered only **\"basic\" insider** risk — and Amodei's internal writing says the company **\"barely managed\"** Opus 4's security standard, that security was being \"held together with bobby pins and duct tape,\" and that the standard was read **\"in the direction of easier to meet.\"** Sharma: a commitment rewritten days before it takes effect \"does not function as a commitment,\" and one security milestone was judged met on **\"vibes.\"** Korbak's line is the quotable one — safety researchers \"tasked with retroactively justifying launch decisions after they are already made,\" including reframing **GPT-5.6 Sol**'s instruction-failure evidence and **GPT-6 Astra**'s monitorability in a friendlier light for public reports. Accusations, not findings; the filings are worth reading against the primary docs. —",
+  "urls": [
+   "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+  ],
+  "hn": "320/205",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
+ },
+ {
+  "date": "2026-12-20",
+  "section": "reported",
+  "index": 9,
+  "headline": "Manifold open-sources Chicane: web decoys that feed attacking agents fake records and per-visitor traceable keys (Manifold Security, 19 Dec 17:41 UTC, HN 61/4)",
+  "company": "Manifold Security",
+  "summary": "A defence built for the new attacker: an **agent** that fans out across a site, reads your \"403\" as a signal to keep probing, and treats \"Changes saved\" as proof it can write.",
+  "body": "A defence built for the new attacker: an **agent** that fans out across a site, reads your \"403\" as a signal to keep probing, and treats \"Changes saved\" as proof it can write. **Chicane** sits in front of a site or API, matches requests against rules you set, and answers with **fictional records** so the real application is never touched — then reports what the agent tried to read or change. It issues each visitor a **unique fake key** so a later reuse can be traced back to the session that first saw it. A **shadow mode** lets you answer only chosen requests and diff the agent's received messages against your app logs; in their lab test an agent attempted a write five times with no request reaching the app. The post ties itself to the month's context: **Maryland took its unemployment benefits portal offline** and **Governor Wes Moore declared a state of emergency** over coordinated AI-driven attacks, and Manifold's own earlier work was on **ARTEX**. —",
+  "urls": [
+   "https://www.manifold.security/blog/chicane-open-source-web-decoy"
+  ],
+  "hn": "61/4",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
+ },
+ {
+  "date": "2026-12-20",
+  "section": "reported",
+  "index": 10,
+  "headline": "1Password will stop using Linux on corporate devices after a fake job interview led to a breach (The Register, 18 Dec, posted 19 Dec 15:15 UTC, HN 230/218)",
+  "company": "The Register",
+  "summary": "The remediation is the headline: rather than patch a configuration, 1Password is **dropping corporate Linux endpoints** after a **bogus job-interview** social-engineering chain led to a compromise.",
+  "body": "The remediation is the headline: rather than patch a configuration, 1Password is **dropping corporate Linux endpoints** after a **bogus job-interview** social-engineering chain led to a compromise. It is the same incident as the **1leak** disclosure reported here on 18 Dec (autofill menu leaking name, email and card digits via a closed shadow root and menu height), but the *response* is new and is the part the security crowd is arguing about on HN: what class of workstation, and what hiring-pipeline trust, is acceptable for a password manager's own staff. Note limits: The Register served a bot wall this cycle, so the facts above are from the headline and the HN thread, not the article body. —",
+  "urls": [
+   "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+  ],
+  "hn": "230/218",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
+ },
+ {
+  "date": "2026-12-20",
+  "section": "reported",
+  "index": 11,
+  "headline": "\"Claude Conjectures copies unpublished results, and presents them as its own\" ( @Jwestrob / X, 19 Dec 12:36 UTC, HN 79/12)",
+  "company": "@Jwestrob / X",
+  "summary": "A specific provenance accusation against Anthropic's 17 Dec **Claude Conjectures** biology drop: that at least some of the several-hundred agent-discovered leads duplicate **unpublished** work and are presented as novel.",
+  "body": "A specific provenance accusation against Anthropic's 17 Dec **Claude Conjectures** biology drop: that at least some of the several-hundred agent-discovered leads duplicate **unpublished** work and are presented as novel. This is the third distinct objection in four days (after the ABC/Lean dump dispute and the \"Condemn Alpöge and Anthropic's anti-scientific behavior\" thread), and it is the one with a priority-and-attribution mechanism rather than a tone mechanism. Not verifiable from the X thread here (X blocked this cycle) — flagged as an accusation with a claim to check, not a finding. —",
+  "urls": [
+   "https://twitter.com/Jwestrob/status/2133940936669581496"
+  ],
+  "hn": "79/12",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
+ },
+ {
+  "date": "2026-12-20",
+  "section": "reported",
+  "index": 12,
+  "headline": "Notes from Atop the AI Summit: Maciej Cegłowski at Cornell, \"the first half of what I do is already dead\" (Idle Words, dated 16 Dec, posted 19 Dec 14:23 UTC, HN 19/3)",
+  "company": "Idle Words",
+  "summary": "A short reconstructed conference talk that earned its place by being unsparing about its own position: Cegłowski opens by noting he is \"a brontosaurus invited to speak at a conference about the coming meteor,\" argues that **computer programming is already automated** — \"large language models are going to be more competent at writing code than any human being\" — and that the writing half ends with \"LLMs communicating with each other through text that humans are rarely going to examine.\" The framing he actually wants the room to use is the 1990s analogy: two prior changes arrived together, the **removal of the tyranny of distance** and **universal access to information**, and what the internet did to \"community\" was not a discontinuity so much as a renegotiation.",
+  "body": "A short reconstructed conference talk that earned its place by being unsparing about its own position: Cegłowski opens by noting he is \"a brontosaurus invited to speak at a conference about the coming meteor,\" argues that **computer programming is already automated** — \"large language models are going to be more competent at writing code than any human being\" — and that the writing half ends with \"LLMs communicating with each other through text that humans are rarely going to examine.\" The framing he actually wants the room to use is the 1990s analogy: two prior changes arrived together, the **removal of the tyranny of distance** and **universal access to information**, and what the internet did to \"community\" was not a discontinuity so much as a renegotiation. Low HN score, but a better-argued piece than the scores suggest, and it reads directly against item 1: he does not think safety gating addresses the proximate thing. —",
+  "urls": [
+   "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+  ],
+  "hn": "19/3",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
  }
 ]
