@@ -10948,5 +10948,185 @@
   "hn": "19/3",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 9 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + search), anthropic.com, github.com/the-shop/mitnc, dev.meta.ai, lukasschwab.me, cloud.google.com/blog, npr.org, manifold.security, dumpclaude.com, idlewords.com. Blocked this cycle: x.com/twitter.com (returns JS shell, no content), theregister.com (bot wall on the 1Password article), hn.algolia.com search for items newer than 00:00 UTC on 20 Dec (empty — no fresh stories yet), WeChat article links (parameter error). All fallbacks handled without aborting."
+ },
+ {
+  "date": "2026-12-21",
+  "section": "reported",
+  "index": 1,
+  "headline": "A signed-out request opened a live feed of everyone's Gemini chat titles",
+  "company": null,
+  "summary": "Google paid $31,337** (Paul Koeck, 19 Dec; HN 320/98) — Koeck was doing standard IDOR checks on gemini.google.com when he noticed his own Google user ID embedded in the object path the browser registered with \"Punctual\", Google's change-notification service, as a \"watch\".",
+  "body": "Google paid $31,337** (Paul Koeck, 19 Dec; HN 320/98) — Koeck was doing standard IDOR checks on gemini.google.com when he noticed his own Google user ID embedded in the object path the browser registered with \"Punctual\", Google's change-notification service, as a \"watch\". He deleted the account filter entirely, then removed cookies and OAuth token: the watch still opened and updates streamed in for chats that were not his. The root cause is a visibility bug: Gemini's per-user notification objects had their owner set to `is_public`, so a user ID in the path was a matching key, not an access control. Private objects correctly returned `[16] UNAUTHENTICATED`; a topic with a typo or a made-up user ID returned nothing; the real feed returned titles and IDs across accounts. The title text lives inside `objectPath.parts[2].string` while the task is still `in_progress`, so a title like \"Vienna to Zurich by Train\" or \"Zurich Salary After Tax\" arrives before you'd even see it in your sidebar. Four HTTP requests total, no credentials. He only counted events with a script and did not read others' titles. Reported 12 Dec, rewarded, published 9 days later. He also notes the watch still worked after the first fix and that fixes were layered. —",
+  "urls": [
+   "https://paul.koeck.dev/writeups/gemini-chat-titles"
+  ],
+  "hn": "320/98",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 7 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date, points thresholds), github.com, geoHot blog, arXiv abs pages, alphaxiv.org, paul.koeck.dev, daniellitt.com, dumpclaude.com, requesty.ai, compute.cheap, anthropic.com/news, openai.com/news, simonwillison.net, npr.org, androidauthority.com, meidasplus.com. Blocked this cycle: apnews.com and wsj.com (Cloudflare/JS wall), reuters.com (JS+adblock wall)."
+ },
+ {
+  "date": "2026-12-21",
+  "section": "reported",
+  "index": 2,
+  "headline": "Block Anthropic traffic from your websites: repo goes to 1,356 points and 603 stars, then gets deleted (LEXUGE/robotic, 20 Dec 12:37 UTC; HN 1,356/575)",
+  "company": "LEXUGE/robotic",
+  "summary": "A GitHub repo billed as \"Block known Anthropic source networks\" hit the top of HN with 1,356 points and 575 comments, then vanished — the page now resolves to \"Removed\" while the description line and 603 stars / 46 forks linger.",
+  "body": "A GitHub repo billed as \"Block known Anthropic source networks\" hit the top of HN with 1,356 points and 575 comments, then vanished — the page now resolves to \"Removed\" while the description line and 603 stars / 46 forks linger. It's the clearest signal of the week's escalation: three separate anti-Anthropic artifacts landed on HN within 24 hours, all referencing Anthropic's 19 Dec research-safeguards post. —",
+  "urls": [
+   "https://github.com/LEXUGE/robotic"
+  ],
+  "hn": "1",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 7 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date, points thresholds), github.com, geoHot blog, arXiv abs pages, alphaxiv.org, paul.koeck.dev, daniellitt.com, dumpclaude.com, requesty.ai, compute.cheap, anthropic.com/news, openai.com/news, simonwillison.net, npr.org, androidauthority.com, meidasplus.com. Blocked this cycle: apnews.com and wsj.com (Cloudflare/JS wall), reuters.com (JS+adblock wall)."
+ },
+ {
+  "date": "2026-12-21",
+  "section": "reported",
+  "index": 3,
+  "headline": "\"Dump Claude\" launches a self-reported cancellation ledger to fund open-research pressure (dumpclaude.com, 19 Dec; HN 276/63)",
+  "company": null,
+  "summary": "The campaign asks users to cancel Claude and upload a billing screenshot, then mints a badge into a live \"dollars reclaimed\" ledger — self-reported, with a 24-hour cookie and private fingerprints for dedupe, no lab affiliation.",
+  "body": "The campaign asks users to cancel Claude and upload a billing screenshot, then mints a badge into a live \"dollars reclaimed\" ledger — self-reported, with a 24-hour cookie and private fingerprints for dedupe, no lab affiliation. Its grievances are itemized: Anthropic's court-ruling exposure over ~7 million pirated books (publishers say 5 million via BitTorrent), building on PyTorch and JAX while keeping weights private, \"weakened some answers without telling users\" in a June rollout, a Forbes-estimated $163 billion combined founder wealth, and the next Opus blocking LLM-pretraining work while internal models are exempt. —",
+  "urls": [
+   "https://dumpclaude.com/"
+  ],
+  "hn": "276/63",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 7 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date, points thresholds), github.com, geoHot blog, arXiv abs pages, alphaxiv.org, paul.koeck.dev, daniellitt.com, dumpclaude.com, requesty.ai, compute.cheap, anthropic.com/news, openai.com/news, simonwillison.net, npr.org, androidauthority.com, meidasplus.com. Blocked this cycle: apnews.com and wsj.com (Cloudflare/JS wall), reuters.com (JS+adblock wall)."
+ },
+ {
+  "date": "2026-12-21",
+  "section": "reported",
+  "index": 4,
+  "headline": "Claudn't: a research-preview chatbot that refuses literally every request, with model tiers 4.No (Daniel Litt, 20 Dec 02:16 UTC; HN 382/72)",
+  "company": "Daniel Litt",
+  "summary": "A joke UI with the full Claude chrome inverted: greeting \"How can I not help you today?\", a \"Thinking\" spinner, and a model picker offering Fable 4.No, Opus 4.No, Sonnet 4.No and Haiku 4.No — \"Refusals in seventeen syllables\" for Haiku.",
+  "body": "A joke UI with the full Claude chrome inverted: greeting \"How can I not help you today?\", a \"Thinking\" spinner, and a model picker offering Fable 4.No, Opus 4.No, Sonnet 4.No and Haiku 4.No — \"Refusals in seventeen syllables\" for Haiku. Sample prompts include \"Solve 2 + 2\", \"Say yes\" and \"Write a poem\". It landed the day after the \"Opus 5.5 refuses biology-adjacent code\" thread, and is being read as satire that doubles as a test harness for refusal behavior. —",
+  "urls": [
+   "https://www.daniellitt.com/research-preview/"
+  ],
+  "hn": "382/72",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 7 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date, points thresholds), github.com, geoHot blog, arXiv abs pages, alphaxiv.org, paul.koeck.dev, daniellitt.com, dumpclaude.com, requesty.ai, compute.cheap, anthropic.com/news, openai.com/news, simonwillison.net, npr.org, androidauthority.com, meidasplus.com. Blocked this cycle: apnews.com and wsj.com (Cloudflare/JS wall), reuters.com (JS+adblock wall)."
+ },
+ {
+  "date": "2026-12-21",
+  "section": "reported",
+  "index": 5,
+  "headline": "OpenAI publishes a proof of the rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q (OpenAI GitHub, 19 Dec; HN 86/1, alphaXiv #1 trending, 630 saves)",
+  "company": "OpenAI GitHub, 630 saves",
+  "summary": "The paper claims that for every elliptic curve E/Q the rank of E(Q) equals the order of vanishing of L(E,s) at s=1 — the rank equality exactly as posed in Andrew Wiles's official statement for one of the seven Clay $1M Millennium Prize Problems, first posed by Birch and Swinnerton-Dyer in 1958.",
+  "body": "The paper claims that for every elliptic curve E/Q the rank of E(Q) equals the order of vanishing of L(E,s) at s=1 — the rank equality exactly as posed in Andrew Wiles's official statement for one of the seven Clay $1M Millennium Prize Problems, first posed by Birch and Swinnerton-Dyer in 1958. A stronger leading-coefficient formula is listed separately as a refinement. Lean formalization source is published alongside; alphaXiv auto-indexed it from OpenAI's repo and Sam Altman promoted it. Not yet refereed. This follows the 14 Dec story of an unreleased OpenAI model bounding the abc conjecture. —",
+  "urls": [
+   "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
+  ],
+  "hn": "86/1",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 7 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date, points thresholds), github.com, geoHot blog, arXiv abs pages, alphaxiv.org, paul.koeck.dev, daniellitt.com, dumpclaude.com, requesty.ai, compute.cheap, anthropic.com/news, openai.com/news, simonwillison.net, npr.org, androidauthority.com, meidasplus.com. Blocked this cycle: apnews.com and wsj.com (Cloudflare/JS wall), reuters.com (JS+adblock wall)."
+ },
+ {
+  "date": "2026-12-21",
+  "section": "reported",
+  "index": 6,
+  "headline": "\"It's already too late\": geohot calls the Anthropic drama manufactured outrage, says tinygrad's software side has to be \"seriously reconsidered\" (geohot.github.io, 20 Dec; HN 671/646)",
+  "company": null,
+  "summary": "The post reads the pretraining-research block as a ladder-pull: \"The diffusion of knowledge publicly is very dangerous\" but \"our internal models don't have this restriction\".",
+  "body": "The post reads the pretraining-research block as a ladder-pull: \"The diffusion of knowledge publicly is very dangerous\" but \"our internal models don't have this restriction\". He argues the goal is visibility, not restriction — \"if the actual goal was just restricting the models, you would just do that quietly\" — and points out the once-feared Mythos is now surpassed by open models. Then the economics: if AI is smarter than him, \"everyone can hire software engineers as good as me for 100x less cost\", digital goods go to zero, \"intellectual property is over\", asset-light/IP-heavy businesses are cooked — \"ironically, this description perfectly fits Anthropic themselves\". Personal data point: he fed ChatGPT the accountant-prepared tax return he usually rubber-stamps and it found 5 serious mistakes. comma looks fine because it makes physical things; the software side of tinygrad is going to 0. —",
+  "urls": [
+   "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+  ],
+  "hn": "671/646",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 7 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date, points thresholds), github.com, geoHot blog, arXiv abs pages, alphaxiv.org, paul.koeck.dev, daniellitt.com, dumpclaude.com, requesty.ai, compute.cheap, anthropic.com/news, openai.com/news, simonwillison.net, npr.org, androidauthority.com, meidasplus.com. Blocked this cycle: apnews.com and wsj.com (Cloudflare/JS wall), reuters.com (JS+adblock wall)."
+ },
+ {
+  "date": "2026-12-21",
+  "section": "reported",
+  "index": 7,
+  "headline": "Accuracy within a millisecond: a hybrid memory + tiny-transformer next-token predictor, 0.333 accuracy at 0.76 ms and 48 mJ per token on one CPU core (arXiv 2612.28930, Antal van den Bosch, submitted 17 Dec; HN 112/13)",
+  "company": "Antal van den Bosch",
+  "summary": "Two memories plus a very small net: a decision tree over the four preceding tokens, and a nearest-neighbour search over 83.7 million hidden states of a frozen 14M-parameter transformer, each stored with the token that followed.",
+  "body": "Two memories plus a very small net: a decision tree over the four preceding tokens, and a nearest-neighbour search over 83.7 million hidden states of a frozen 14M-parameter transformer, each stored with the token that followed. The transformer's output layer runs only on the few dozen candidates the memories propose. Against the same 14M transformer as a plain LM: 0.333 vs 0.251 accuracy, 0.76 ms vs 1.19 ms, 48 mJ vs 74 mJ. A 5× larger model gets 0.295 at 7.8 ms. Smaller encoder hybrids reach 0.351 at 1.6 ms and 0.366 at 4.5 ms — each faster, cheaper and more accurate than its own encoder. Accuracy scales with memory size while latency stays flat. Caveat: the gain does not carry to grammatical-knowledge or text-inference benchmarks, where the hybrid just follows its encoder. —",
+  "urls": [
+   "https://arxiv.org/abs/2612.28930"
+  ],
+  "hn": "112/13",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 7 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date, points thresholds), github.com, geoHot blog, arXiv abs pages, alphaxiv.org, paul.koeck.dev, daniellitt.com, dumpclaude.com, requesty.ai, compute.cheap, anthropic.com/news, openai.com/news, simonwillison.net, npr.org, androidauthority.com, meidasplus.com. Blocked this cycle: apnews.com and wsj.com (Cloudflare/JS wall), reuters.com (JS+adblock wall)."
+ },
+ {
+  "date": "2026-12-21",
+  "section": "reported",
+  "index": 8,
+  "headline": "Google confirms Search now requires sign-in after page three, blaming scraping (Android Authority, 17 Dec 07:17 ET; HN 126/75 on 20 Dec)",
+  "company": "Android Authority",
+  "summary": "A Google spokesperson confirmed the change: \"We regularly take steps to protect our services from spam and abuse\", citing large-scale automated scraping; the company argues most users find what they need on page one and that anyone deep in results can sign in to prove they're human.",
+  "body": "A Google spokesperson confirmed the change: \"We regularly take steps to protect our services from spam and abuse\", citing large-scale automated scraping; the company argues most users find what they need on page one and that anyone deep in results can sign in to prove they're human. Observed on desktop browsers and in incognito; Android browsers reportedly unaffected. —",
+  "urls": [
+   "https://www.androidauthority.com/google-search-account-comment-3747661/"
+  ],
+  "hn": "126/75",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 7 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date, points thresholds), github.com, geoHot blog, arXiv abs pages, alphaxiv.org, paul.koeck.dev, daniellitt.com, dumpclaude.com, requesty.ai, compute.cheap, anthropic.com/news, openai.com/news, simonwillison.net, npr.org, androidauthority.com, meidasplus.com. Blocked this cycle: apnews.com and wsj.com (Cloudflare/JS wall), reuters.com (JS+adblock wall)."
+ },
+ {
+  "date": "2026-12-21",
+  "section": "reported",
+  "index": 9,
+  "headline": "DeepSeek V4.1 Flash 1214: tied #4 of 36 on a real-task coding benchmark at $0.13 per solved task (Requesty, 16 Dec; HN 239/100; direct API at 812 tok/s HN 467/225)",
+  "company": "Requesty",
+  "summary": "Run the day after release on 129 real Go backend tasks: 113 solved, 87.6%, tied with Claude Sonnet 5.5 and GPT-6 Astra for 4th, whole run $14.86.",
+  "body": "Run the day after release on 129 real Go backend tasks: 113 solved, 87.6%, tied with Claude Sonnet 5.5 and GPT-6 Astra for 4th, whole run $14.86. The three models above it cost 7.7× to 30× more per solved task. Up 15 points over 1017 on the same harness, with almost all the gain on the hardest tasks. Separately, an abliterated (uncensored) DeepSeek V4.1 Flash endpoint lists $0.0938/M input, $0.003 cached, $0.375/M output with 1M context and a benchmarked 812 tok/s — a reminder of how thin the uncensored-serving margin is. —",
+  "urls": [
+   "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+  ],
+  "hn": "239/100",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 7 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date, points thresholds), github.com, geoHot blog, arXiv abs pages, alphaxiv.org, paul.koeck.dev, daniellitt.com, dumpclaude.com, requesty.ai, compute.cheap, anthropic.com/news, openai.com/news, simonwillison.net, npr.org, androidauthority.com, meidasplus.com. Blocked this cycle: apnews.com and wsj.com (Cloudflare/JS wall), reuters.com (JS+adblock wall)."
+ },
+ {
+  "date": "2026-12-21",
+  "section": "reported",
+  "index": 10,
+  "headline": "Ask HN: \"How can one help improve open models?\"",
+  "company": null,
+  "summary": "the consensus answer is evals and RL environments, not pretraining** (27 Dec-19-adjacent thread, 19 Dec 03:07 UTC; HN 441/163) — The thread settled fast: pretraining is the part an individual can't move, but it is also not where open-model quality is lost in practice.",
+  "body": "the consensus answer is evals and RL environments, not pretraining** (27 Dec-19-adjacent thread, 19 Dec 03:07 UTC; HN 441/163) — The thread settled fast: pretraining is the part an individual can't move, but it is also not where open-model quality is lost in practice. Highest-leverage contributions named: reproducible failure reports with exact prompt, sampler settings and hardware; 50–100-case task sets with deterministic checks; and distilling a domain you know deeply into a high-quality RL environment. One commenter argues for a standard for RL data — recording real app usage (keyboard, mouse, voice) with chain-of-thought and publishing it to HuggingFace with editorial filtering. —",
+  "urls": [
+   "https://news.ycombinator.com/item?id=50960937"
+  ],
+  "hn": "441/163",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 7 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date, points thresholds), github.com, geoHot blog, arXiv abs pages, alphaxiv.org, paul.koeck.dev, daniellitt.com, dumpclaude.com, requesty.ai, compute.cheap, anthropic.com/news, openai.com/news, simonwillison.net, npr.org, androidauthority.com, meidasplus.com. Blocked this cycle: apnews.com and wsj.com (Cloudflare/JS wall), reuters.com (JS+adblock wall)."
+ },
+ {
+  "date": "2026-12-21",
+  "section": "reported",
+  "index": 11,
+  "headline": "\"The Issue with NVIDIA No One Is Talking About\"",
+  "company": null,
+  "summary": "a law professor's bankruptcy call, based on material misrepresentation** (MeidasTouch / Ben Meiselas, 16 Dec; HN 50/41) — Meiselas, a USC Gould law professor and former plaintiffs' litigator, frames it explicitly as opinion and sets aside the circular-financing and accrual-accounting theories he thinks are also fatal, to focus on what he calls material misrepresentations that \"are known to have taken place\" since the Jensen Huang scandal broke.",
+  "body": "a law professor's bankruptcy call, based on material misrepresentation** (MeidasTouch / Ben Meiselas, 16 Dec; HN 50/41) — Meiselas, a USC Gould law professor and former plaintiffs' litigator, frames it explicitly as opinion and sets aside the circular-financing and accrual-accounting theories he thinks are also fatal, to focus on what he calls material misrepresentations that \"are known to have taken place\" since the Jensen Huang scandal broke. He claims some billion-dollar deals were never papered — handshakes — letting counterparties book them to taste, and that NVIDIA is \"very susceptible to bankruptcy\" right now. Worth reading as the strongest version of the bear case, not as settled fact. —",
+  "urls": [
+   "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking"
+  ],
+  "hn": "50/41",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 7 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date, points thresholds), github.com, geoHot blog, arXiv abs pages, alphaxiv.org, paul.koeck.dev, daniellitt.com, dumpclaude.com, requesty.ai, compute.cheap, anthropic.com/news, openai.com/news, simonwillison.net, npr.org, androidauthority.com, meidasplus.com. Blocked this cycle: apnews.com and wsj.com (Cloudflare/JS wall), reuters.com (JS+adblock wall)."
+ },
+ {
+  "date": "2026-12-21",
+  "section": "reported",
+  "index": 12,
+  "headline": "Former OpenAI and Anthropic staff tell NPR that safety was subordinated to winning; new filings detail it (NPR, 19 Dec 13:39 UTC; HN 347/219)",
+  "company": "NPR",
+  "summary": "In lawsuit filings, ex-employees described leadership repeatedly relaxing standards ahead of launches.",
+  "body": "In lawsuit filings, ex-employees described leadership repeatedly relaxing standards ahead of launches. This is the consolidation of the story two other sources covered this week: an ex-interview account of a milestone met on \"vibes\" and a release that \"held together with bobby pins and duct tape\", and a claim that safety standards were loosened 8 days before a launch. NPR's framing is that the filings give the complaints a sworn, on-the-record shape. —",
+  "urls": [
+   "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+  ],
+  "hn": "347/219",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 7 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date, points thresholds), github.com, geoHot blog, arXiv abs pages, alphaxiv.org, paul.koeck.dev, daniellitt.com, dumpclaude.com, requesty.ai, compute.cheap, anthropic.com/news, openai.com/news, simonwillison.net, npr.org, androidauthority.com, meidasplus.com. Blocked this cycle: apnews.com and wsj.com (Cloudflare/JS wall), reuters.com (JS+adblock wall)."
  }
 ]
