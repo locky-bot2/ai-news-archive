@@ -11311,5 +11311,185 @@
   "hn": "856/446",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + item threads), anthropic.com, openai.com (index + safety-alignment), antigravity.google, pi.dev, commontraces.org, research.jfrog.com, micjm.com, verne.sh, simmsreeve.com, jonat.li, danclark.org, petervijeh.com, quantamagazine.org, frontiermodelforum.org, datasette/simonwillison.net. Blocked this cycle: reuters.com (JS/ad-block wall), schneier.com (JS challenge), terrytao.wordpress.com (JS challenge), x.com/twitter.com (unreachable directly; nitter mirror only), ey.com newsroom body (nav-only render), theregister.com article body."
+ },
+ {
+  "date": "2026-12-23",
+  "section": "reported",
+  "index": 1,
+  "headline": "Mistral Discovery: a Bell-Labs-style science team, and the claim that Mistral 5 Flash matched Claude Fable 5's perfect IMO 2026 score for under $1 vs $51 (Mistral, 22 Dec 12:00 UTC, HN 1,221/249)",
+  "company": "Mistral",
+  "summary": "A new research team inside Mistral, already running for a few months, \"a dozen scientists\" and growing, explicitly modelled on Bell Labs: domain scientists + AI researchers + engineers, with CNRS, INRIA, École Polytechnique and CERN named as partners.",
+  "body": "A new research team inside Mistral, already running for a few months, \"a dozen scientists\" and growing, explicitly modelled on Bell Labs: domain scientists + AI researchers + engineers, with CNRS, INRIA, École Polytechnique and CERN named as partners. Two missions: do fundamental research with outside scientists, and let the hardest science problems shape the next open models. The concrete numbers are the pitch: **Mistral 5 Flash and Claude Fable 5 both scored a perfect 42/42 at IMO 2026, for under $1 of Flash inference vs $51 for Claude**; **Mistral 5 Nano cleared the gold-medal threshold (29 points) for about $2**; both models solved **11 of 12 Putnam problems (minor errors on Nano C2 and Flash D3)**; and **Nano produced four solutions to Erdős problems on a student laptop for under $3** (release repo published at `mistral/mistral-5-discovery-release-20261222`). Mistral now claims to lead the open-weight field on **CritPt v2, Riemann-bench v1.1, BrokenArXiv and MathArena**, and to be ahead of **Claude Fable 5.1** on CritPt and RiemannBench. Also: two physics preprints with École Polytechnique (arXiv:2612.08449, arXiv:2612.15105) on neural-network architectures for quantum matter; an open mathematical dataset being built with CNRS and INRIA; and a \"vibe-cli\" anecdote where a statistical-physics PhD student turned a paper plus a CUDA kernel into a working simulation. All benchmark trials were sandboxed, no web, no tools, independently judged, with contamination controls. —",
+  "urls": [
+   "https://mistral.ai/news/mistral-discovery/"
+  ],
+  "hn": "1",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-19 through 2026-12-22 read; the Anthropic trust/refusal row, Opus 5.6 launch itself, EIM1, LeaderboardCoup, and Mistral/Meta items from those days are excluded or pushed to also-noted). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, plus item endpoint), mistral.ai, kimi.ai, claude.com/changelog, openrouter.ai, garygitton.com, blog.google, arxiv.org, github.com/api, anthropics.com/news, w3.org, humanparadox.org, vals.ai, gradiated.com, commentr.com, yaleclimateconnections/skepticalscience, openai.com/news RSS. Blocked this cycle: techcrunch.com (r.jina.ai AbuseAlleviation 403), huggingface.co (429 rate-limit without token), x.com/twitter.com (JS shell), reuters.com (paywall/JS), simonwillison.net/2026/Dec/22/ (404; Dec 21 post readable), r.jina.ai on some GitHub pages (read via api.github.com instead)."
+ },
+ {
+  "date": "2026-12-23",
+  "section": "reported",
+  "index": 2,
+  "headline": "Kimi K3.2 Flash: 1M context, image and video input, $0.30/$1.20 per M tokens with $0.006 cached input",
+  "company": null,
+  "summary": "and weights promised \"in the coming weeks\"** (Moonshot AI, 22 Dec, HN 886/173) — Moonshot's first Flash-tier model, positioned for \"everyday work\" rather than frontier: **1M-token context, native image and video inputs**, and a price card of **$0.30/M input, $1.20/M output, $0.006/M cached input (98% off uncached), $0.30/M 5-minute cache writes, $0.60/M 1-hour cache writes**.",
+  "body": "and weights promised \"in the coming weeks\"** (Moonshot AI, 22 Dec, HN 886/173) — Moonshot's first Flash-tier model, positioned for \"everyday work\" rather than frontier: **1M-token context, native image and video inputs**, and a price card of **$0.30/M input, $1.20/M output, $0.006/M cached input (98% off uncached), $0.30/M 5-minute cache writes, $0.60/M 1-hour cache writes**. Available immediately in Kimi Work, Kimi Code, Kimi.ai and the mobile apps, with **API access and open weights \"in the coming weeks.\"** Moonshot is unusually candid about limits: **K3.1 Pro is still stronger on demanding tasks and \"a performance gap remains between K3.2 Flash and other frontier models\"**; the model **over-explains**, **over-thinks at Max reasoning effort** (they recommend Low or High for daily use), and **may explore files outside the task scope** (they recommend AGENTS.md boundaries plus sandboxing and approval controls). Also notable: it was **adapted and optimized for Huawei Ascend 950DT and T-Head Zhenwu M890** silicon, claimed to run \"without any loss in model quality.\" Recommended pattern is K3.1 Pro as orchestrator with K3.2 Flash subagents in parallel. —",
+  "urls": [
+   "https://www.kimi.ai/blog/kimi-k3-2-flash"
+  ],
+  "hn": "886/173",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-19 through 2026-12-22 read; the Anthropic trust/refusal row, Opus 5.6 launch itself, EIM1, LeaderboardCoup, and Mistral/Meta items from those days are excluded or pushed to also-noted). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, plus item endpoint), mistral.ai, kimi.ai, claude.com/changelog, openrouter.ai, garygitton.com, blog.google, arxiv.org, github.com/api, anthropics.com/news, w3.org, humanparadox.org, vals.ai, gradiated.com, commentr.com, yaleclimateconnections/skepticalscience, openai.com/news RSS. Blocked this cycle: techcrunch.com (r.jina.ai AbuseAlleviation 403), huggingface.co (429 rate-limit without token), x.com/twitter.com (JS shell), reuters.com (paywall/JS), simonwillison.net/2026/Dec/22/ (404; Dec 21 post readable), r.jina.ai on some GitHub pages (read via api.github.com instead)."
+ },
+ {
+  "date": "2026-12-23",
+  "section": "reported",
+  "index": 3,
+  "headline": "Claude Opus 5.6 requires data retention by default",
+  "company": null,
+  "summary": "30 days for self-serve API users, with ZDR only through Enterprise Frontier Safeguards or cloud partners** (Anthropic, 21 Dec, updated 22 Dec, HN 613/266) — The changelog that became the most-complained-about post of the Opus 5.6 launch.",
+  "body": "30 days for self-serve API users, with ZDR only through Enterprise Frontier Safeguards or cloud partners** (Anthropic, 21 Dec, updated 22 Dec, HN 613/266) — The changelog that became the most-complained-about post of the Opus 5.6 launch. On the Claude Platform, **self-serve customers get Opus 5.6 only with data retention: inputs and outputs stored 30 days by Anthropic or the cloud provider, then deleted \"except in limited cases.\"** ZDR is available for enterprise customers on the Claude Platform or via cloud platforms with a relationship with Anthropic — otherwise the route is **Enterprise Frontier Safeguards (EFS)**, where the customer encrypts and stores their own data and Anthropic's automated systems monitor it for abuse, with neither Anthropic nor cloud-provider personnel able to read inputs and outputs. Anthropic's stated reason is safety: **retention is what lets them \"identify and interrupt sophisticated attacks that are often spread across multiple sessions\"** where each request looks harmless alone. The page explicitly says **nothing changes for Free, Pro, Max or Ultra plans, including Claude Code** — but the API default is the change, and companies without an account team must apply for ZDR through a Verification Portal. —",
+  "urls": [
+   "https://claude.com/changelog/claude-opus-5-6-data-retention"
+  ],
+  "hn": "613/266",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-19 through 2026-12-22 read; the Anthropic trust/refusal row, Opus 5.6 launch itself, EIM1, LeaderboardCoup, and Mistral/Meta items from those days are excluded or pushed to also-noted). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, plus item endpoint), mistral.ai, kimi.ai, claude.com/changelog, openrouter.ai, garygitton.com, blog.google, arxiv.org, github.com/api, anthropics.com/news, w3.org, humanparadox.org, vals.ai, gradiated.com, commentr.com, yaleclimateconnections/skepticalscience, openai.com/news RSS. Blocked this cycle: techcrunch.com (r.jina.ai AbuseAlleviation 403), huggingface.co (429 rate-limit without token), x.com/twitter.com (JS shell), reuters.com (paywall/JS), simonwillison.net/2026/Dec/22/ (404; Dec 21 post readable), r.jina.ai on some GitHub pages (read via api.github.com instead)."
+ },
+ {
+  "date": "2026-12-23",
+  "section": "reported",
+  "index": 4,
+  "headline": "OpenRouter launches Verified ZDR: quarterly independent audits, 127 models on day one, Modal first audited provider, Google Vertex / Amazon Bedrock / OpenAI qualifying via Stripe's vendor assessment (OpenRouter, 21 Dec, HN 299/116)",
+  "company": "OpenRouter",
+  "summary": "A new tier above OpenRouter's existing Zero Data Retention contract label, because \"agreements matter, but they only tell you what a provider promised, not what systems do.\" Requirements: **quarterly independent audit against OpenRouter's published ZDR definition** (source-code review of the full inference path plus infra and live cloud config), from a short list of approved security firms, with **providers paying the auditor directly and OpenRouter collecting no listing fee** — \"you cannot buy Verified status from us\" — the auditor sends OpenRouter the full unedited report, and auditors must disclose any other paid relationship with the provider in the past 24 months.",
+  "body": "A new tier above OpenRouter's existing Zero Data Retention contract label, because \"agreements matter, but they only tell you what a provider promised, not what systems do.\" Requirements: **quarterly independent audit against OpenRouter's published ZDR definition** (source-code review of the full inference path plus infra and live cloud config), from a short list of approved security firms, with **providers paying the auditor directly and OpenRouter collecting no listing fee** — \"you cannot buy Verified status from us\" — the auditor sends OpenRouter the full unedited report, and auditors must disclose any other paid relationship with the provider in the past 24 months. **Modal is the first audited provider**; **Google Vertex, Amazon Bedrock and OpenAI qualify by passing Stripe's vendor security assessment** instead. Every Verified provider also runs continuous canary and fingerprinting tests and publishes security details on its providers page. The ZDR definition itself is worth reading: no persistent storage incl. disk/databases/warehouses/backups, **no content in logs, traces, metrics, error reports, crash dumps or third-party observability**, in-memory caches only as long as needed to serve the request, no training/eval/fine-tuning/human review, no undisclosed third parties, and any legally required abuse retention must be listed with its retention period on the endpoint. —",
+  "urls": [
+   "https://openrouter.ai/blog/announcements/verified-zdr/"
+  ],
+  "hn": "299/116",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-19 through 2026-12-22 read; the Anthropic trust/refusal row, Opus 5.6 launch itself, EIM1, LeaderboardCoup, and Mistral/Meta items from those days are excluded or pushed to also-noted). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, plus item endpoint), mistral.ai, kimi.ai, claude.com/changelog, openrouter.ai, garygitton.com, blog.google, arxiv.org, github.com/api, anthropics.com/news, w3.org, humanparadox.org, vals.ai, gradiated.com, commentr.com, yaleclimateconnections/skepticalscience, openai.com/news RSS. Blocked this cycle: techcrunch.com (r.jina.ai AbuseAlleviation 403), huggingface.co (429 rate-limit without token), x.com/twitter.com (JS shell), reuters.com (paywall/JS), simonwillison.net/2026/Dec/22/ (404; Dec 21 post readable), r.jina.ai on some GitHub pages (read via api.github.com instead)."
+ },
+ {
+  "date": "2026-12-23",
+  "section": "reported",
+  "index": 5,
+  "headline": "Google: \"How we got Gemini back to the frontier\"",
+  "company": null,
+  "summary": "100,000 engineers on an agent-first workflow, and Neon cut under-service 43% and overreach 13%** (Google DeepMind / blog.google, 22 Dec 19:20 UTC, HN 191/67) — A Q&A with **Melvin Johnson**, VP leading Gemini post-training, and the most specific account yet of how the Gemini 4 run happened.",
+  "body": "100,000 engineers on an agent-first workflow, and Neon cut under-service 43% and overreach 13%** (Google DeepMind / blog.google, 22 Dec 19:20 UTC, HN 191/67) — A Q&A with **Melvin Johnson**, VP leading Gemini post-training, and the most specific account yet of how the Gemini 4 run happened. Candid admission up front: \"a year ago, Gemini 3 was strong, but when agentic coding took off, we had real gaps,\" so they rebuilt **coding and agentic data, the post-training recipe, and the evaluation pipelines from the ground up**, iterating on **Flash 3.5 through 3.8** while running \"our most ambitious pre-training run yet\" in parallel. Behavior is treated as an engineering discipline, measured across **intent, execution, interaction and delivery** against two failure modes: **under-service** (quitting too early) and **overreach** (doing more than asked) — and in the published Gemini 4 Neon safety report, **Neon cut under-service by 43% and overreach by 13% vs Gemini Carbon**. Internal dogfooding: **more than 100,000 Google engineers moved onto an agent-first workflow**, with daily blind tests feeding tomorrow's training tasks, and **paid Google AI Ultra subscriptions more than doubled since Gemini Argon** started shipping. On Helium he restates the number from last week's launch: at default thinking **it matches Hydrogen's top intelligence score while using >40% fewer output tokens**, and **20–30% lower estimated cost at medium thinking** in live internal coding tests. —",
+  "urls": [
+   "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+  ],
+  "hn": "191/67",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-19 through 2026-12-22 read; the Anthropic trust/refusal row, Opus 5.6 launch itself, EIM1, LeaderboardCoup, and Mistral/Meta items from those days are excluded or pushed to also-noted). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, plus item endpoint), mistral.ai, kimi.ai, claude.com/changelog, openrouter.ai, garygitton.com, blog.google, arxiv.org, github.com/api, anthropics.com/news, w3.org, humanparadox.org, vals.ai, gradiated.com, commentr.com, yaleclimateconnections/skepticalscience, openai.com/news RSS. Blocked this cycle: techcrunch.com (r.jina.ai AbuseAlleviation 403), huggingface.co (429 rate-limit without token), x.com/twitter.com (JS shell), reuters.com (paywall/JS), simonwillison.net/2026/Dec/22/ (404; Dec 21 post readable), r.jina.ai on some GitHub pages (read via api.github.com instead)."
+ },
+ {
+  "date": "2026-12-23",
+  "section": "reported",
+  "index": 6,
+  "headline": "Anthropic's crypto-notes: 223 folders of rough cryptography research published under MIT/CC0",
+  "company": null,
+  "summary": "threshold ML-DSA, PKE from three XORs, KEM from constant-noise LPN** (Anthropic, repo created 3 Dec, pushed 22 Dec 19:17 UTC, HN 134/52) — A repo of \"rough notes and working ideas\" in cryptography, **dual-licensed MIT or CC0 1.0**, with **pull requests and issues explicitly not accepted** (\"unless otherwise specified, these notes are presented 'as is', without warranty\").",
+  "body": "threshold ML-DSA, PKE from three XORs, KEM from constant-noise LPN** (Anthropic, repo created 3 Dec, pushed 22 Dec 19:17 UTC, HN 134/52) — A repo of \"rough notes and working ideas\" in cryptography, **dual-licensed MIT or CC0 1.0**, with **pull requests and issues explicitly not accepted** (\"unless otherwise specified, these notes are presented 'as is', without warranty\"). It is bigger than a blog post: **223 numbered note folders** at fetch time, from `000001-threshold-ml-dsa` through threshold-MPC-in-the-head, hash-based PPSS, a PQ VRF, a PQ Zcash note, a Bitcoin upgrade note, standards, a processor model, and a long tail of theory directions — `pke-from-three-xors`, `pke-from-shallow-ciphers`, `pke-from-small-obfuscator`, `kem-from-constant-noise-lpn`, `fhe-from-sparse-lpn`, `ekex-from-code-equivalence`, `sparse-lpn-search-to-decision`, `goldreich-from-sparse-lpn`, `pke-from-circular-shallow-cipher`, etc. Each folder is substantial: the first note alone ships README (40 KB), REQUIREMENTS, SOUNDNESS, `check.sh`, mutants, specs, proofs, lean, benchmarks and a 164 KB `map.md`. **550 stars, 129 forks** at fetch. Read alongside Anthropic's 5 Dec joint statement with OpenAI on cryptography findings, this is the research surface behind that. —",
+  "urls": [
+   "https://github.com/anthropics/crypto-notes"
+  ],
+  "hn": "134/52",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-19 through 2026-12-22 read; the Anthropic trust/refusal row, Opus 5.6 launch itself, EIM1, LeaderboardCoup, and Mistral/Meta items from those days are excluded or pushed to also-noted). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, plus item endpoint), mistral.ai, kimi.ai, claude.com/changelog, openrouter.ai, garygitton.com, blog.google, arxiv.org, github.com/api, anthropics.com/news, w3.org, humanparadox.org, vals.ai, gradiated.com, commentr.com, yaleclimateconnections/skepticalscience, openai.com/news RSS. Blocked this cycle: techcrunch.com (r.jina.ai AbuseAlleviation 403), huggingface.co (429 rate-limit without token), x.com/twitter.com (JS shell), reuters.com (paywall/JS), simonwillison.net/2026/Dec/22/ (404; Dec 21 post readable), r.jina.ai on some GitHub pages (read via api.github.com instead)."
+ },
+ {
+  "date": "2026-12-23",
+  "section": "reported",
+  "index": 7,
+  "headline": "Rattle lineage audit: 70.3% of the 13.28M-line repo is ported or re-implemented open source, ~773k lines are net-new compiler architecture, and 0.003% literal overlap from copy-paste (Gary Gitton, 21 Dec, updated 22 Dec, HN 230/93)",
+  "company": "Gary Gitton",
+  "summary": "The numbers nobody had because they were hard to get: the **13,280,630 lines across 57,870 files** are mostly in custom extensions (`1.05M SLOC` `.rs` proof-checker crates, `1.07M SLOC` `.rt` compiler and stdlib), and **9.56M lines of AnTT formal proofs** live across 40,533 files — of which **5.92M lines are translated from Lean 4's Mathlib4**.",
+  "body": "The numbers nobody had because they were hard to get: the **13,280,630 lines across 57,870 files** are mostly in custom extensions (`1.05M SLOC` `.rs` proof-checker crates, `1.07M SLOC` `.rt` compiler and stdlib), and **9.56M lines of AnTT formal proofs** live across 40,533 files — of which **5.92M lines are translated from Lean 4's Mathlib4**. Audit against **68 upstream repositories**: **70.3% of the repo ports or re-implements open-source code and formal specs**, split into **52.0% translated/ported (6.90M) + 18.3% re-implementation/Coq/x86 (2.43M)**, with **29.7% newly generated Rattle proofs and tests** (of which **20.4% AI AnTT proofs, 9.3% tests/docs**); excluding Mathlib4 leaves a **6.67M-line core with ~773k lines (~5.8%) of net-new compiler architecture**. Licensing verdict is **clean**: **zero GPL or AGPL files copied**, permissive ports sit in `third_party/` with license files, and `rattle/NOTICE` runs 1,725 lines crediting upstream designs and bugs. Mechanics are the interesting part: AI models translated 70+ libraries and Coq/Lean proofs directly into `.rt` and `.antt`, and because an unpublished internal predecessor had written some modules without upstream headers, **Anthropic ran a 72-hour LLM attribution pass before launch** — which still missed one **668-entry table in `powers.rt` where 653 constants (97.8%) match C++ fast_float character for character**. —",
+  "urls": [
+   "https://www.garygitton.com/notes/rattle-lineage-audit"
+  ],
+  "hn": "230/93",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-19 through 2026-12-22 read; the Anthropic trust/refusal row, Opus 5.6 launch itself, EIM1, LeaderboardCoup, and Mistral/Meta items from those days are excluded or pushed to also-noted). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, plus item endpoint), mistral.ai, kimi.ai, claude.com/changelog, openrouter.ai, garygitton.com, blog.google, arxiv.org, github.com/api, anthropics.com/news, w3.org, humanparadox.org, vals.ai, gradiated.com, commentr.com, yaleclimateconnections/skepticalscience, openai.com/news RSS. Blocked this cycle: techcrunch.com (r.jina.ai AbuseAlleviation 403), huggingface.co (429 rate-limit without token), x.com/twitter.com (JS shell), reuters.com (paywall/JS), simonwillison.net/2026/Dec/22/ (404; Dec 21 post readable), r.jina.ai on some GitHub pages (read via api.github.com instead)."
+ },
+ {
+  "date": "2026-12-23",
+  "section": "reported",
+  "index": 8,
+  "headline": "\"They had to construct a language model by hand\": 100 agents, no gradient descent, 1,024 layers",
+  "company": null,
+  "summary": "1.54 bits per byte on enwik8, beating PPMd and roughly halfway to gzip** (Vals.ai, 21 Dec, HN 94/33) — A deliberately strange experiment: **no PyTorch installed, no gradients, no fitting to examples, no n-gram counts from any corpus, no copying trained weights** — every weight has to be derivable and explainable, with a max budget of 100M parameters.",
+  "body": "1.54 bits per byte on enwik8, beating PPMd and roughly halfway to gzip** (Vals.ai, 21 Dec, HN 94/33) — A deliberately strange experiment: **no PyTorch installed, no gradients, no fitting to examples, no n-gram counts from any corpus, no copying trained weights** — every weight has to be derivable and explainable, with a max budget of 100M parameters. A team of **100 agents** ran for **73 hours** and produced \"Loch Ericht\": **1.54 bits per byte on the final 5 MB of enwik8**, where **gzip is 2.82, bzip2 2.25, xz 2.17 and PPMd (7-Zip, order 16) 1.85** — about 17% fewer bits than PPMd and half of gzip, though well behind the smallest GPT-2's **1.16** and a 2013 LSTM's 1.67. Other scores: **100% on 400 arithmetic problems (up to 120 digits), 94.3% on BIG-Bench Hard with 40/40 on 18 of 27 tasks, 39.2% MBPP, 39.0% HumanEval, 28.4% GSM8K, 27.6% MATH-500**. Architecture is genuinely novel: **1,024 layers deep and only 463 channels wide**, **96.4% of parameters are zeros**, one layer holds **27.3% of the 3.56M non-zero weights**, no positional embeddings or normalization, weights spanning 10⁻³⁸ to 10³⁸ with ~a fifth exact powers of two. Two techniques worth stealing: memory erasure by **adding 2¹²⁴ to flush a 32-bit float cell and then subtracting it back out** (the original value is rounded away); and **\"silent mode\" — 464 special internal tokens that never appear in text**, including a variant that computes answers modulo 16 small primes and reconstructs by CRT. —",
+  "urls": [
+   "https://www.vals.ai/research/hand-built-language-model"
+  ],
+  "hn": "94/33",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-19 through 2026-12-22 read; the Anthropic trust/refusal row, Opus 5.6 launch itself, EIM1, LeaderboardCoup, and Mistral/Meta items from those days are excluded or pushed to also-noted). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, plus item endpoint), mistral.ai, kimi.ai, claude.com/changelog, openrouter.ai, garygitton.com, blog.google, arxiv.org, github.com/api, anthropics.com/news, w3.org, humanparadox.org, vals.ai, gradiated.com, commentr.com, yaleclimateconnections/skepticalscience, openai.com/news RSS. Blocked this cycle: techcrunch.com (r.jina.ai AbuseAlleviation 403), huggingface.co (429 rate-limit without token), x.com/twitter.com (JS shell), reuters.com (paywall/JS), simonwillison.net/2026/Dec/22/ (404; Dec 21 post readable), r.jina.ai on some GitHub pages (read via api.github.com instead)."
+ },
+ {
+  "date": "2026-12-23",
+  "section": "reported",
+  "index": 9,
+  "headline": "\"You probably want to train your own decision model\": a one-day fine-tune of Gemma 4 31B beats Jev, and decision models are now 21% of all OpenRouter requests (Gradiated, 21 Dec, HN 150/35)",
+  "company": "Gradiated",
+  "summary": "The counter-argument to the \"decision model\" category being a vendor product: it is an evolution of traditional classifiers, and you can own yours.",
+  "body": "The counter-argument to the \"decision model\" category being a vendor product: it is an evolution of traditional classifiers, and you can own yours. Framing data point: **decision models were introduced 13 weeks ago (Jev/System One) and already account for 21% of all OpenRouter requests**. Their **linden-1** is a **Gemma 4 31B** fine-tune, trained in **one day**, and the headline is that it **outperforms Jev**; the widely used open-weight alternative (**pplx-decider-v1.3**) is built on **Qwen 3.8 27B**. The technical meat is the output layer: linden-1 returns a **choices array with per-option probabilities**, a `confidence`, and **zero output tokens** (`input_tokens: 209, output_tokens: 0`), against plain Gemma 4 31B emitting **171 output tokens** of prose for the same \"Uber for dogs?\" question. The argument for small task-specific models is throughput and latency: in workflows where the work doesn't change (content moderation, security checks), \"small well-trained models are the fastest and most accurate models you can get.\" Includes a walkthrough for adapting a chat model and training a specialized decision model on top. —",
+  "urls": [
+   "https://www.gradiated.com/library/train-your-own-decision-model/"
+  ],
+  "hn": "150/35",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-19 through 2026-12-22 read; the Anthropic trust/refusal row, Opus 5.6 launch itself, EIM1, LeaderboardCoup, and Mistral/Meta items from those days are excluded or pushed to also-noted). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, plus item endpoint), mistral.ai, kimi.ai, claude.com/changelog, openrouter.ai, garygitton.com, blog.google, arxiv.org, github.com/api, anthropics.com/news, w3.org, humanparadox.org, vals.ai, gradiated.com, commentr.com, yaleclimateconnections/skepticalscience, openai.com/news RSS. Blocked this cycle: techcrunch.com (r.jina.ai AbuseAlleviation 403), huggingface.co (429 rate-limit without token), x.com/twitter.com (JS shell), reuters.com (paywall/JS), simonwillison.net/2026/Dec/22/ (404; Dec 21 post readable), r.jina.ai on some GitHub pages (read via api.github.com instead)."
+ },
+ {
+  "date": "2026-12-23",
+  "section": "reported",
+  "index": 10,
+  "headline": "\"Not cool Claude, I'm just trying to audit the security of my own website\"",
+  "company": null,
+  "summary": "1,670 points for an XSS audit that stalled on \"Defense Access\"** (comentr, 21 Dec, HN 1,670/508) — The highest-scoring AI item of the day, and the incident version of the week's refusal complaints.",
+  "body": "1,670 points for an XSS audit that stalled on \"Defense Access\"** (comentr, 21 Dec, HN 1,670/508) — The highest-scoring AI item of the day, and the incident version of the week's refusal complaints. A developer running a test-driven security audit of their own site — write an adversarial test to prove the bug, fix the bug, re-run the test — gets stopped by Claude and told the work needs **\"Defense Access.\"** The thread's practical workarounds, from the comments: it **can still tell you which code paths are vulnerable if you don't ask for exploit scripts**, and **having the source checked out locally seemed to reassure it that you own the site**. The OP's own theory is that the **TDD framing read as adversarial** (\"I ask it to prove the bug with code, then fix the bug\") — a side effect of asking for a proof of exploitability. Advice in-thread: apply for the access and state the honest reason. This is the clearest worked example so far of the usability cost of capability gating: a legitimate audit of your own code, blocked mid-task. —",
+  "urls": [
+   "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+  ],
+  "hn": "1",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-19 through 2026-12-22 read; the Anthropic trust/refusal row, Opus 5.6 launch itself, EIM1, LeaderboardCoup, and Mistral/Meta items from those days are excluded or pushed to also-noted). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, plus item endpoint), mistral.ai, kimi.ai, claude.com/changelog, openrouter.ai, garygitton.com, blog.google, arxiv.org, github.com/api, anthropics.com/news, w3.org, humanparadox.org, vals.ai, gradiated.com, commentr.com, yaleclimateconnections/skepticalscience, openai.com/news RSS. Blocked this cycle: techcrunch.com (r.jina.ai AbuseAlleviation 403), huggingface.co (429 rate-limit without token), x.com/twitter.com (JS shell), reuters.com (paywall/JS), simonwillison.net/2026/Dec/22/ (404; Dec 21 post readable), r.jina.ai on some GitHub pages (read via api.github.com instead)."
+ },
+ {
+  "date": "2026-12-23",
+  "section": "reported",
+  "index": 11,
+  "headline": "Blood: a Rust-influenced systems language that compiled itself in 10 days of agent work",
+  "company": null,
+  "summary": "0.2-second incremental checks on 3.6M lines, no lifetime parameters, and Wasm 25–27% smaller than Rust** (anomalyco/blood, 22 Dec 20:37 UTC, HN 258/124) — A new MIT-licensed systems language, **created 12 Dec and already at 3,707 stars**, compiled to native code and WebAssembly.",
+  "body": "0.2-second incremental checks on 3.6M lines, no lifetime parameters, and Wasm 25–27% smaller than Rust** (anomalyco/blood, 22 Dec 20:37 UTC, HN 258/124) — A new MIT-licensed systems language, **created 12 Dec and already at 3,707 stars**, compiled to native code and WebAssembly. The design positions: **compile-time ownership checking with no garbage collector and no lifetime parameters**, incremental `blood check` that reuses earlier results and `blood test` that skips unaffected tests — in **Blood's own 3.6 million lines, checking a one-line change to a compiler function took about 0.2 seconds**; a built-in **`verify` library for model checking** (testing a condition in every reachable state of a finite model); batteries included (native UI, SQL, HTTP); and a **benchmark Wasm module 25–27% smaller than the Rust version after gzip**. Honest caveat at the top: **\"early pre-alpha… no backward compatibility before 1.0,\" the ownership checker has documented gaps, and the cryptography and TLS are unaudited.** Supported targets are Linux x86-64 and arm64 (glibc 2.27+, Clang 16+, Haswell/Zen or Graviton2/Pi 5), with Windows 10/11 experimental. Worth reading alongside Rattle: two attempts this month at the language for agent-written code, arriving from opposite directions. —",
+  "urls": [
+   "https://github.com/anomalyco/blood"
+  ],
+  "hn": "258/124",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-19 through 2026-12-22 read; the Anthropic trust/refusal row, Opus 5.6 launch itself, EIM1, LeaderboardCoup, and Mistral/Meta items from those days are excluded or pushed to also-noted). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, plus item endpoint), mistral.ai, kimi.ai, claude.com/changelog, openrouter.ai, garygitton.com, blog.google, arxiv.org, github.com/api, anthropics.com/news, w3.org, humanparadox.org, vals.ai, gradiated.com, commentr.com, yaleclimateconnections/skepticalscience, openai.com/news RSS. Blocked this cycle: techcrunch.com (r.jina.ai AbuseAlleviation 403), huggingface.co (429 rate-limit without token), x.com/twitter.com (JS shell), reuters.com (paywall/JS), simonwillison.net/2026/Dec/22/ (404; Dec 21 post readable), r.jina.ai on some GitHub pages (read via api.github.com instead)."
+ },
+ {
+  "date": "2026-12-23",
+  "section": "reported",
+  "index": 12,
+  "headline": "\"AI is worse for the climate than previously known\": a Nature Climate Change paper puts AI at up to 11% extra global emissions by 2040, plus 59 US data centres planning off-grid gas (Yale Climate Connections / Skeptical Science, 21 Dec, HN 208/127)",
+  "company": "Yale Climate Connections / Skeptical Science",
+  "summary": "The indirect-reasoning paper is the news: a **new Nature Climate Change paper (Beath et al.)** finds **AI could increase global climate pollution by as much as 11% over the next 15 years** if governments fail to align AI development with climate goals — worst case, an amount **equivalent to adding another United States' worth of emissions each year**.",
+  "body": "The indirect-reasoning paper is the news: a **new Nature Climate Change paper (Beath et al.)** finds **AI could increase global climate pollution by as much as 11% over the next 15 years** if governments fail to align AI development with climate goals — worst case, an amount **equivalent to adding another United States' worth of emissions each year**. Two indirect channels the piece stresses: **oil and gas companies using custom AI tools** to make extraction faster and cheaper, and the **economic and consumption growth** AI may unlock. Local context it assembles: **59 US data-centre developers have announced plans to install off-grid gas power**, which if built could **increase US power-sector climate pollution by more than 10%**; planned projects in **Texas, Wyoming and Ohio** may each require **10+ GW, as much as New York City** consumes on an extreme summer day; and turbine makers **can't keep up with demand**, so developers are repurposing smaller, less efficient gas units. Voting context: Americans voted to **limit or block data centres in 40 of 41 ballot initiatives** last month. —",
+  "urls": [
+   "https://skepticalscience.com/ai-worse-for-climate.html"
+  ],
+  "hn": "208/127",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-19 through 2026-12-22 read; the Anthropic trust/refusal row, Opus 5.6 launch itself, EIM1, LeaderboardCoup, and Mistral/Meta items from those days are excluded or pushed to also-noted). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, plus item endpoint), mistral.ai, kimi.ai, claude.com/changelog, openrouter.ai, garygitton.com, blog.google, arxiv.org, github.com/api, anthropics.com/news, w3.org, humanparadox.org, vals.ai, gradiated.com, commentr.com, yaleclimateconnections/skepticalscience, openai.com/news RSS. Blocked this cycle: techcrunch.com (r.jina.ai AbuseAlleviation 403), huggingface.co (429 rate-limit without token), x.com/twitter.com (JS shell), reuters.com (paywall/JS), simonwillison.net/2026/Dec/22/ (404; Dec 21 post readable), r.jina.ai on some GitHub pages (read via api.github.com instead)."
  }
 ]
