@@ -225,7 +225,8 @@ main{max-width:860px;margin:0 auto;padding:18px 20px 80px}
     <nav class="tabs" role="tablist">
       <button class="tab" role="tab" id="tab-news" data-tab="news" aria-selected="true">AI News</button>
       <button class="tab" role="tab" id="tab-papers" data-tab="papers" aria-selected="false">arXiv Papers</button>
-      <button class="tab" role="tab" id="tab-cli" data-tab="cli" aria-selected="false">CLI Releases</button>
+      <button class="tab" role="tab" id="tab-claude" data-tab="claude" aria-selected="false">Claude Code</button>
+      <button class="tab" role="tab" id="tab-opencode" data-tab="opencode" aria-selected="false">OpenCode</button>
     </nav>
     <span class="count" id="count"></span>
     <div class="search">
@@ -256,7 +257,7 @@ const NOTES = __NOTES__;
 const PAPERS = __PAPERS__;
 const CLI = __CLI__;
 
-const state = { q:"", month:"all", company:"", tab:"news", pweek:"all", cliTool:"all" };
+const state = { q:"", month:"all", company:"", tab:"news", pweek:"all" };
 
 function esc(s){
   return String(s==null?"":s)
@@ -482,51 +483,45 @@ function cliCardHTML(r){
     + (hl ? '<div class="summary">'+hl+'</div>' : '')
     + notes + links + '</article>';
 }
-function renderCLI(){
+function renderTool(toolKey){
   const main = document.getElementById('main');
   const tools = CLI.tools || {};
-  const order = ['claude-code','opencode'];
-  const names = Object.keys(tools).sort((a,b)=>order.indexOf(a)-order.indexOf(b));
-  if(!names.length){
-    main.innerHTML = '<div class="empty"><strong>No CLI release data yet.</strong><br><br>Run <code>python3 fetch_cli_releases.py</code> to populate it — the 08:30 daily job does this automatically.</div>';
+  const t = tools[toolKey];
+  if(!t){
+    main.innerHTML = '<div class="empty"><strong>No '+esc(toolKey)+' release data yet.</strong><br><br>Run <code>python3 fetch_cli_releases.py</code> to populate it — the 08:30 daily job does this automatically.</div>';
+    document.getElementById('count').textContent = '0 releases';
     return;
   }
-  // latest strip
-  let h = '<div class="card" style="margin-bottom:18px"><div class="row1"><span class="hl">Latest versions</span>'
-    + '<span class="pill">checked '+esc((CLI.updated||'').slice(0,16).replace('T',' '))+' UTC</span></div>';
-  names.forEach(n=>{
-    const t = tools[n];
-    h += '<div class="summary"><strong>'+esc(t.name||n)+'</strong> — <span class="pill co">'+esc(t.latest||'?')+'</span>'
-      + (t.latest_published ? ' <span class="pill">'+esc(fmtDate(t.latest_published))+'</span>' : '')
-      + (t.previous ? ' <span class="pill">prev '+esc(t.previous)+'</span>' : '')
-      + (t.install ? ' <code>'+esc(t.install)+'</code>' : '')
-      + (t.url ? ' <a class="lbtn" href="'+esc(t.url)+'" target="_blank" rel="noopener noreferrer">repo ↗</a>' : '')
-      + '</div>';
-  });
-  h += '</div>';
+  // header: the current release, at a glance
+  let h = '<div class="card" style="margin-bottom:18px"><div class="row1"><span class="hl">Latest</span>'
+    + '<span class="pill co">'+esc(t.latest||'?')+'</span>'
+    + (t.latest_published ? '<span class="pill">'+esc(fmtDate(t.latest_published))+'</span>' : '')
+    + (t.previous ? '<span class="pill">prev '+esc(t.previous)+'</span>' : '')
+    + '<span class="pill">checked '+esc((CLI.updated||'').slice(0,16).replace('T',' '))+' UTC</span></div>'
+    + '<div class="summary">'+(t.install ? '<code>'+esc(t.install)+'</code> ' : '')
+    + (t.url ? ' · <a class="lbtn" href="'+esc(t.url)+'" target="_blank" rel="noopener noreferrer">repo ↗</a>' : '')
+    + (t.changelog_url ? ' · <a class="lbtn" href="'+esc(t.changelog_url)+'" target="_blank" rel="noopener noreferrer">changelog ↗</a>' : '')
+    + '</div></div>';
 
-  let shown = 0, total = 0;
-  names.forEach(n=>{
-    const t = tools[n];
-    if(state.cliTool!=='all' && state.cliTool!==n) return;
-    let rels = (t.releases||[]).slice();
-    if(state.q){
-      const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
-      rels = rels.filter(r=>{
-        const hay = ((r.version||'')+' '+(r.notes||'')+' '+((r.highlights||[]).join(' '))).toLowerCase();
-        return words.every(w=>hay.includes(w));
-      });
-    }
-    total += (t.releases||[]).length;
-    shown += rels.length;
-    if(!rels.length) return;
-    h += '<section class="day"><h2 class="day-head">'+esc(t.name||n)
-      + '<span class="dc">— latest '+esc(t.latest||'?')+', '+rels.length+' release'+(rels.length!==1?'s':'')+'</span></h2>';
-    rels.forEach(r=>{ h += cliCardHTML(r); });
-    h += '</section>';
-  });
-  document.getElementById('count').textContent = shown + ' / ' + total + ' releases';
-  main.innerHTML = h || '<div class="empty">No releases match your filters.</div>';
+  let rels = (t.releases||[]).slice();
+  const total = rels.length;
+  if(state.q){
+    const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    rels = rels.filter(r=>{
+      const hay = ((r.version||'')+' '+(r.notes||'')+' '+((r.highlights||[]).join(' '))).toLowerCase();
+      return words.every(w=>hay.includes(w));
+    });
+  }
+  document.getElementById('count').textContent = rels.length + ' / ' + total + ' releases';
+  if(!rels.length){
+    main.innerHTML = h + '<div class="empty">No releases match your search.</div>';
+    return;
+  }
+  h += '<section class="day"><h2 class="day-head">'+esc(t.name||toolKey)
+    + '<span class="dc">— '+rels.length+' release'+(rels.length!==1?'s':'')+'</span></h2>';
+  rels.forEach(r=>{ h += cliCardHTML(r); });
+  h += '</section>';
+  main.innerHTML = h;
 }
 
 let rafPending=false;
@@ -539,7 +534,8 @@ function render(){
   });
 }
 function doRender(){
-  if(state.tab==='cli'){ renderCLI(); return; }
+  if(state.tab==='claude'){ renderTool('claude-code'); return; }
+  if(state.tab==='opencode'){ renderTool('opencode'); return; }
   if(state.tab==='papers'){ renderPapers(); return; }
   const vis = ITEMS.filter(match);
   document.getElementById("count").textContent = vis.length + " / " + ITEMS.length + " items";
