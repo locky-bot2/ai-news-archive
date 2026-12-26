@@ -56,6 +56,14 @@ PAPERS = load_papers()
 DATA = json.dumps(items, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 NOTES = json.dumps({k: v for k, v in day_notes.items() if v}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
+# --- CLI releases (cli-releases.json, written by fetch_cli_releases.py) -----
+cli_path = os.path.join(HERE, "cli-releases.json")
+try:
+    CLI = json.load(open(cli_path, encoding="utf-8"))
+except Exception:
+    CLI = {"updated": None, "tools": {}, "history": []}
+CLI_JSON = json.dumps(CLI, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
 HTML = """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -217,6 +225,7 @@ main{max-width:860px;margin:0 auto;padding:18px 20px 80px}
     <nav class="tabs" role="tablist">
       <button class="tab" role="tab" id="tab-news" data-tab="news" aria-selected="true">AI News</button>
       <button class="tab" role="tab" id="tab-papers" data-tab="papers" aria-selected="false">arXiv Papers</button>
+      <button class="tab" role="tab" id="tab-cli" data-tab="cli" aria-selected="false">CLI Releases</button>
     </nav>
     <span class="count" id="count"></span>
     <div class="search">
@@ -245,8 +254,9 @@ main{max-width:860px;margin:0 auto;padding:18px 20px 80px}
 const ITEMS = __ITEMS__;
 const NOTES = __NOTES__;
 const PAPERS = __PAPERS__;
+const CLI = __CLI__;
 
-const state = { q:"", month:"all", company:"", tab:"news", pweek:"all" };
+const state = { q:"", month:"all", company:"", tab:"news", pweek:"all", cliTool:"all" };
 
 function esc(s){
   return String(s==null?"":s)
@@ -294,7 +304,9 @@ function paintSummary(curEl, parts){
       document.getElementById('news-fbar').closest('nav').hidden = (state.tab!=='news');
       document.getElementById('paper-filters').hidden = (state.tab!=='papers');
       document.getElementById('q').placeholder = state.tab==='news'
-        ? 'Search headlines, body, company…' : 'Search papers, arXiv ID, summary…';
+        ? 'Search headlines, body, company…'
+        : (state.tab==='papers' ? 'Search papers, arXiv ID, summary…'
+                                : 'Search CLI version, release notes…');
       render();
     });
   });
@@ -448,6 +460,75 @@ function renderPapers(){
   main.innerHTML = h;
 }
 
+function fmtDate(s){
+  if(!s) return '';
+  const d = String(s).slice(0,10);
+  return d;
+}
+function cliCardHTML(r){
+  const pills = [];
+  pills.push('<span class="pill co">'+esc(r.version)+'</span>');
+  if(r.published) pills.push('<span class="pill">'+esc(fmtDate(r.published))+'</span>');
+  if(r.current) pills.push('<span class="pill hn">latest</span>');
+  let hl = '';
+  (r.highlights||[]).forEach(x=>{ hl += '<div>• '+esc(x)+'</div>'; });
+  const notes = r.notes && r.notes.trim()
+    ? '<details><summary>Full release notes</summary><div class="body">'+esc(r.notes)+'</div></details>'
+    : '';
+  const links = r.url
+    ? '<div class="links"><a class="lbtn primary" href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">release notes ↗</a></div>'
+    : '';
+  return '<article class="card"><div class="row1"><span class="hl">'+esc(r.version)+'</span>'+pills.join('')+'</div>'
+    + (hl ? '<div class="summary">'+hl+'</div>' : '')
+    + notes + links + '</article>';
+}
+function renderCLI(){
+  const main = document.getElementById('main');
+  const tools = CLI.tools || {};
+  const order = ['claude-code','opencode'];
+  const names = Object.keys(tools).sort((a,b)=>order.indexOf(a)-order.indexOf(b));
+  if(!names.length){
+    main.innerHTML = '<div class="empty"><strong>No CLI release data yet.</strong><br><br>Run <code>python3 fetch_cli_releases.py</code> to populate it — the 08:30 daily job does this automatically.</div>';
+    return;
+  }
+  // latest strip
+  let h = '<div class="card" style="margin-bottom:18px"><div class="row1"><span class="hl">Latest versions</span>'
+    + '<span class="pill">checked '+esc((CLI.updated||'').slice(0,16).replace('T',' '))+' UTC</span></div>';
+  names.forEach(n=>{
+    const t = tools[n];
+    h += '<div class="summary"><strong>'+esc(t.name||n)+'</strong> — <span class="pill co">'+esc(t.latest||'?')+'</span>'
+      + (t.latest_published ? ' <span class="pill">'+esc(fmtDate(t.latest_published))+'</span>' : '')
+      + (t.previous ? ' <span class="pill">prev '+esc(t.previous)+'</span>' : '')
+      + (t.install ? ' <code>'+esc(t.install)+'</code>' : '')
+      + (t.url ? ' <a class="lbtn" href="'+esc(t.url)+'" target="_blank" rel="noopener noreferrer">repo ↗</a>' : '')
+      + '</div>';
+  });
+  h += '</div>';
+
+  let shown = 0, total = 0;
+  names.forEach(n=>{
+    const t = tools[n];
+    if(state.cliTool!=='all' && state.cliTool!==n) return;
+    let rels = (t.releases||[]).slice();
+    if(state.q){
+      const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+      rels = rels.filter(r=>{
+        const hay = ((r.version||'')+' '+(r.notes||'')+' '+((r.highlights||[]).join(' '))).toLowerCase();
+        return words.every(w=>hay.includes(w));
+      });
+    }
+    total += (t.releases||[]).length;
+    shown += rels.length;
+    if(!rels.length) return;
+    h += '<section class="day"><h2 class="day-head">'+esc(t.name||n)
+      + '<span class="dc">— latest '+esc(t.latest||'?')+', '+rels.length+' release'+(rels.length!==1?'s':'')+'</span></h2>';
+    rels.forEach(r=>{ h += cliCardHTML(r); });
+    h += '</section>';
+  });
+  document.getElementById('count').textContent = shown + ' / ' + total + ' releases';
+  main.innerHTML = h || '<div class="empty">No releases match your filters.</div>';
+}
+
 let rafPending=false;
 function render(){
   if(rafPending) return;
@@ -458,6 +539,7 @@ function render(){
   });
 }
 function doRender(){
+  if(state.tab==='cli'){ renderCLI(); return; }
   if(state.tab==='papers'){ renderPapers(); return; }
   const vis = ITEMS.filter(match);
   document.getElementById("count").textContent = vis.length + " / " + ITEMS.length + " items";
@@ -503,7 +585,7 @@ render();
 </html>
 """
 
-out = HTML.replace("__ITEMS__", DATA).replace("__NOTES__", NOTES).replace("__PAPERS__", json.dumps(PAPERS, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
+out = HTML.replace("__ITEMS__", DATA).replace("__NOTES__", NOTES).replace("__CLI__", CLI_JSON).replace("__PAPERS__", json.dumps(PAPERS, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
 path = os.path.join(HERE, "index.html")
 open(path, "w", encoding="utf-8").write(out)
 print("wrote", path, len(out.encode("utf-8")), "bytes,", len(items), "items,", len(PAPERS), "papers")
