@@ -12123,5 +12123,155 @@
   "hn": "97/19",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 7 also-noted. Dedupe check against prior files done before writing (2026-12-20 through 2026-12-26 read; EIM1 \"daughter\" story, Opus 5.6 launch, Jev 1.16, Freenet 1.0, Semafor coalition, Calif AirDrop, Neutrino-2, Dutch Meta glasses ruling, and the Opus 5.6 data-stripping thread are excluded or treated explicitly as follow-ups with new information). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, item endpoint), epoch.ai, futurism.com, openai.com, surgehq.ai, aaronfeller.substack.com, lesswrong.com, github.com, theguardian.com, stepsecurity.io, e2b.dev, ralfj.de, simonwillison.net, anthropic.com/news, securityweek-style vendor pages. Blocked this cycle: science.org (403 Cloudflare — the LLM-medical-advice paper was read via the HN thread only), reddit.com (403 direct; read through HN comment mirror), bbc.com (403), perplexity.ai/hub (403 Cloudflare), x.com / twitter.com."
+ },
+ {
+  "date": "2026-12-28",
+  "section": "reported",
+  "index": 1,
+  "headline": "Google puts dedicated cryptanalysis guardrails on Gemini Carbon and Neon and rewrites its Prohibited Use Policy to forbid attacking \"widely used cryptography\" (Google DeepMind, 27 Dec, HN 166/188)",
+  "company": "Google DeepMind",
+  "summary": "The blog post is explicit about the trigger: \"recent progress in cryptanalysis… shows that some widespread cryptographic schemes are not as secure as previously thought against an attacker using AI or a quantum computer,\" and it cites the **2 December joint advisory from NSA, CISA and the Office of the National Cyber Director** urging an accelerated move to post-quantum encryption.",
+  "body": "The blog post is explicit about the trigger: \"recent progress in cryptanalysis… shows that some widespread cryptographic schemes are not as secure as previously thought against an attacker using AI or a quantum computer,\" and it cites the **2 December joint advisory from NSA, CISA and the Office of the National Cyber Director** urging an accelerated move to post-quantum encryption. Google says it joined **seven other AI labs and internet companies** in pledging support for that migration. The policy change makes it explicit that using the models \"to reduce the security of widely used cryptography is prohibited,\" and the guardrails target three behaviours specifically: breaking widely used schemes, **weakening the hardness assumptions underlying cryptography**, and **reducing the gap between computational complexity classes in ways that impact cryptography** — the last one aimed at the complexity-theory work that will not look like an attack until it is. Google says it deliberately kept the guardrails narrow: defenders can still port code to post-quantum crypto, reviewers can still do security reviews and rewrites, academic study of cryptanalysis algorithms is still supported, and \"Gemini will continue assisting with generating and checking mathematical proofs, such as our work formally verifying the Signal protocol with AlphaProof Code.\" It concedes dual-use guardrails \"can occasionally result in unnecessary refusals.\" Read this against the 29 Nov thread about Anthropic's theoretical cryptanalysis result and the December refusal complaints (24 Dec digest) — this is the first lab saying out loud that it is fencing off an entire mathematical research direction. —",
+  "urls": [
+   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+  ],
+  "hn": "166/188",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (2026-12-21 through 2026-12-27 read; the 19 Dec rank-conjecture B/S-D proof, the 29 Nov Anthropic cryptanalysis breakthrough, the 20 Dec \"too late\" ladder-pull commentary, Superintelligence 1, Amazon Ergo, and the OECD adoption story are excluded or explicitly framed as follow-ups with new information). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, search, item threads via news.ycombinator.com), deepmind.google/blog (curl --compressed), epoch.ai, apollo.com, joshstrange.com, arnoldkling.substack.com, blog.colelabs.dev, chunkofcoal.com, keyspace.blog, github.com/openai/math, simonwillison.net, lucumr.pocoo.org. Blocked this cycle: ft.com (CG000 / 403 security verification — AI debt-insurance item reported from the HN thread and headline only), intel.com newsroom (Akamai \"Access Denied\"), openai.com/math and /research index (Next.js shell, no extractable list), x.com / twitter.com, arxiv listing pages timed out."
+ },
+ {
+  "date": "2026-12-28",
+  "section": "reported",
+  "index": 2,
+  "headline": "Nvidia's AI chips now absorb 6–9% of global EUV lithography capacity, up from ~1% in 2023",
+  "company": null,
+  "summary": "and most of the growth is HBM, not logic** (Epoch AI, data insight 22 Dec, HN 337/265) — Epoch counts a unit of capacity as one wafer passing one EUV machine for one layer, and models Nvidia's quarterly draw.",
+  "body": "and most of the growth is HBM, not logic** (Epoch AI, data insight 22 Dec, HN 337/265) — Epoch counts a unit of capacity as one wafer passing one EUV machine for one layer, and models Nvidia's quarterly draw. **Q4 2026 forecast: 7.85% total (90% CI 6.17–9.99), of which logic dies 3.28% and high-bandwidth memory 4.57%**; Q2 2026 is 6.84% part-estimate. The history: Q1 2023 **0.54%**, Q4 2023 1.16%, Q4 2024 3.83%, Q4 2025 6.16%. The structural point is the split — in Q1 2023 HBM was **0.01%** of capacity and logic was 0.53%; by Q4 2026 HBM alone needs 4.57%, i.e. **HBM is now the single largest EUV consumer in the stack**. ASML is the only supplier of EUV tools, so the whole AI hardware build-out is now bounded by how fast one company can grow EUV capacity: **7.98% forecast for Q1 2027 with a 10.44% upper bound**. —",
+  "urls": [
+   "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+  ],
+  "hn": "337/265",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (2026-12-21 through 2026-12-27 read; the 19 Dec rank-conjecture B/S-D proof, the 29 Nov Anthropic cryptanalysis breakthrough, the 20 Dec \"too late\" ladder-pull commentary, Superintelligence 1, Amazon Ergo, and the OECD adoption story are excluded or explicitly framed as follow-ups with new information). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, search, item threads via news.ycombinator.com), deepmind.google/blog (curl --compressed), epoch.ai, apollo.com, joshstrange.com, arnoldkling.substack.com, blog.colelabs.dev, chunkofcoal.com, keyspace.blog, github.com/openai/math, simonwillison.net, lucumr.pocoo.org. Blocked this cycle: ft.com (CG000 / 403 security verification — AI debt-insurance item reported from the HN thread and headline only), intel.com newsroom (Akamai \"Access Denied\"), openai.com/math and /research index (Next.js shell, no extractable list), x.com / twitter.com, arxiv listing pages timed out."
+ },
+ {
+  "date": "2026-12-28",
+  "section": "reported",
+  "index": 3,
+  "headline": "Apollo: US AI compute capacity to more than quintuple by 2028 (Apollo / Torsten Slok's Daily Spark, 27 Dec, HN 53/45)",
+  "company": "Apollo / Torsten Slok's Daily Spark",
+  "summary": "The macro-side counterpart to the EUV number above.",
+  "body": "The macro-side counterpart to the EUV number above. Slok's Daily Spark puts US AI compute growing by more than 5× between now and 2028, which is the demand-side assumption underneath the 2027 capex plans, the debt issuance, and the CDS spread move in item 4. Slok's framing is that AI is one of two things that will dominate the 2027 macro outlook alongside higher-for-longer rates. Worth keeping as the baseline forecast that every \"is the build-out overbuilt?\" argument is actually arguing with. —",
+  "urls": [
+   "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"
+  ],
+  "hn": "53/45",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (2026-12-21 through 2026-12-27 read; the 19 Dec rank-conjecture B/S-D proof, the 29 Nov Anthropic cryptanalysis breakthrough, the 20 Dec \"too late\" ladder-pull commentary, Superintelligence 1, Amazon Ergo, and the OECD adoption story are excluded or explicitly framed as follow-ups with new information). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, search, item threads via news.ycombinator.com), deepmind.google/blog (curl --compressed), epoch.ai, apollo.com, joshstrange.com, arnoldkling.substack.com, blog.colelabs.dev, chunkofcoal.com, keyspace.blog, github.com/openai/math, simonwillison.net, lucumr.pocoo.org. Blocked this cycle: ft.com (CG000 / 403 security verification — AI debt-insurance item reported from the HN thread and headline only), intel.com newsroom (Akamai \"Access Denied\"), openai.com/math and /research index (Next.js shell, no extractable list), x.com / twitter.com, arxiv listing pages timed out."
+ },
+ {
+  "date": "2026-12-28",
+  "section": "reported",
+  "index": 4,
+  "headline": "AI debt insurance cost surges to a record",
+  "company": null,
+  "summary": "credit default swaps on AI-related borrowers now priced above the 2008 bank-CDS peak** (Financial Times, 27 Dec, HN 148/81) — The FT story is paywalled to us this cycle (CG000 / 403), so treat the specifics as unverified beyond the headline and the thread: the claim is that **CDS spreads on AI-related debt hit a record high**.",
+  "body": "credit default swaps on AI-related borrowers now priced above the 2008 bank-CDS peak** (Financial Times, 27 Dec, HN 148/81) — The FT story is paywalled to us this cycle (CG000 / 403), so treat the specifics as unverified beyond the headline and the thread: the claim is that **CDS spreads on AI-related debt hit a record high**. The HN thread's most useful contributions are the two corrections worth flagging: the comparison chart people are reaching for is **3-month bank CDS**, while this is a **5-year** tenor, so the \"worse than 2008\" framing overreaches; and the dot-com/2008 comparison misses that this is a different instrument, industry and policy backdrop. Also noted in the thread: with the hyperscalers now making up trillions of market value, \"it would probably require government intervention\" is doing a lot of work in the bull case. The real signal is the direction: credit markets are now pricing AI capex risk directly, which is new. —",
+  "urls": [
+   "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+  ],
+  "hn": "148/81",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (2026-12-21 through 2026-12-27 read; the 19 Dec rank-conjecture B/S-D proof, the 29 Nov Anthropic cryptanalysis breakthrough, the 20 Dec \"too late\" ladder-pull commentary, Superintelligence 1, Amazon Ergo, and the OECD adoption story are excluded or explicitly framed as follow-ups with new information). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, search, item threads via news.ycombinator.com), deepmind.google/blog (curl --compressed), epoch.ai, apollo.com, joshstrange.com, arnoldkling.substack.com, blog.colelabs.dev, chunkofcoal.com, keyspace.blog, github.com/openai/math, simonwillison.net, lucumr.pocoo.org. Blocked this cycle: ft.com (CG000 / 403 security verification — AI debt-insurance item reported from the HN thread and headline only), intel.com newsroom (Akamai \"Access Denied\"), openai.com/math and /research index (Next.js shell, no extractable list), x.com / twitter.com, arxiv listing pages timed out."
+ },
+ {
+  "date": "2026-12-28",
+  "section": "reported",
+  "index": 5,
+  "headline": "OpenAI publishes the \"strong\" Birch and Swinnerton-Dyer conjecture",
+  "company": null,
+  "summary": "the full conjecture, not just the rank equality proved on 19 December** (OpenAI / openai/math, 25 Dec, HN 103/28) — The follow-up to last week's rank-conjecture proof: a second preprint, dated **25 December 2026**, now claims the **strong BSD conjecture** for elliptic curves over Q, which adds the leading-coefficient formula on top of the rank equality.",
+  "body": "the full conjecture, not just the rank equality proved on 19 December** (OpenAI / openai/math, 25 Dec, HN 103/28) — The follow-up to last week's rank-conjecture proof: a second preprint, dated **25 December 2026**, now claims the **strong BSD conjecture** for elliptic curves over Q, which adds the leading-coefficient formula on top of the rank equality. That is the harder half — the exact value of the first derivative of the L-series at s=1 is the thing that actually predicts the size of the Sha group. The repo path is published alongside the statement, same as last time (no referee, no independent verification). Context: this is the second Clay-adjacent claim in nine days and the third in a fortnight counting the abc bound of 14 December; nobody has replicated any of them yet. —",
+  "urls": [
+   "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026"
+  ],
+  "hn": "103/28",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (2026-12-21 through 2026-12-27 read; the 19 Dec rank-conjecture B/S-D proof, the 29 Nov Anthropic cryptanalysis breakthrough, the 20 Dec \"too late\" ladder-pull commentary, Superintelligence 1, Amazon Ergo, and the OECD adoption story are excluded or explicitly framed as follow-ups with new information). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, search, item threads via news.ycombinator.com), deepmind.google/blog (curl --compressed), epoch.ai, apollo.com, joshstrange.com, arnoldkling.substack.com, blog.colelabs.dev, chunkofcoal.com, keyspace.blog, github.com/openai/math, simonwillison.net, lucumr.pocoo.org. Blocked this cycle: ft.com (CG000 / 403 security verification — AI debt-insurance item reported from the HN thread and headline only), intel.com newsroom (Akamai \"Access Denied\"), openai.com/math and /research index (Next.js shell, no extractable list), x.com / twitter.com, arxiv listing pages timed out."
+ },
+ {
+  "date": "2026-12-28",
+  "section": "reported",
+  "index": 6,
+  "headline": "\"Pulling up the ladder, locking down the future\": 871 points for the argument that the labs are fencing off the ability to build competitors (Josh Strange, 27 Dec, HN 871/400)",
+  "company": "Josh Strange",
+  "summary": "The most-read AI post of the cycle, and it is about *permissions* rather than capabilities.",
+  "body": "The most-read AI post of the cycle, and it is about *permissions* rather than capabilities. Strange's argument, stated plainly: technology has always been an equaliser because \"the CPUs their engineers were using and the CPUs I was using weren't all that different,\" and coding agents were supposed to widen that; instead the labs now decide what models may be used for. His evidence list is concrete and drawn from this month: **Anthropic blocking agent access to Amazon with no explanation or acknowledgment**; a model that **won't help you create an LLM or anything related to creating one**; and \"the infuriating 'safeguards' that prevent you from finding or even fixing bugs in your own code.\" He calls out the asymmetry explicitly: **both labs run special programs that grant access to the less-safeguarded versions of the same models**, so the safety argument is not \"this capability is dangerous\" — it is \"this capability is dangerous for you.\" His analogy: Intel detecting someone designing a chip and shutting down the CPU. The 400-comment thread is mostly people arguing about whether the safety concerns are real, with the sharper subthread being the one on whether the labs' own cyber-defense tiers function as a de facto moat. This is the same complaint as the 23–24 Dec \"Tell HN: Claude is stopping my everything\" (1,575/704) and geohot's 20 Dec post, but Stranger's version is the clean statement of the thesis. —",
+  "urls": [
+   "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+  ],
+  "hn": "871/400",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (2026-12-21 through 2026-12-27 read; the 19 Dec rank-conjecture B/S-D proof, the 29 Nov Anthropic cryptanalysis breakthrough, the 20 Dec \"too late\" ladder-pull commentary, Superintelligence 1, Amazon Ergo, and the OECD adoption story are excluded or explicitly framed as follow-ups with new information). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, search, item threads via news.ycombinator.com), deepmind.google/blog (curl --compressed), epoch.ai, apollo.com, joshstrange.com, arnoldkling.substack.com, blog.colelabs.dev, chunkofcoal.com, keyspace.blog, github.com/openai/math, simonwillison.net, lucumr.pocoo.org. Blocked this cycle: ft.com (CG000 / 403 security verification — AI debt-insurance item reported from the HN thread and headline only), intel.com newsroom (Akamai \"Access Denied\"), openai.com/math and /research index (Next.js shell, no extractable list), x.com / twitter.com, arxiv listing pages timed out."
+ },
+ {
+  "date": "2026-12-28",
+  "section": "reported",
+  "index": 7,
+  "headline": "\"JSON Huang\": parsing JSON entirely on the GPU, and the algorithm that makes the apparently sequential parts parallel (chunkofcoal.com, 27 Dec, HN 424/83)",
+  "company": null,
+  "summary": "Part 1 of a series, and the interesting part is the problem framing rather than the benchmark.",
+  "body": "Part 1 of a series, and the interesting part is the problem framing rather than the benchmark. Take `[\"hello, world\", 28]` — there are two commas and only one separates values, so two GPU threads given one comma each see an identical byte and still have to know whether they are inside a string. The post reduces JSON parsing to a handful of parallel primitives (maps, monoids, prefix scans), which is why the title is a very good pun. Implementation is in the author's Rust GPU library **pleasant**, which aims to bring Rust iterator ergonomics to GPU programming, and profiling goes through `graph.profile()` per computation stage. The author pre-empts the obvious question: **no simdjson comparison yet** — a benchmarks post is promised later, with the claim of beating simdjson on both throughput and energy efficiency still to be demonstrated. Nice piece of \"humblingly parallel\" (Raph Levien's term) engineering. —",
+  "urls": [
+   "http://chunkofcoal.com/posts/gpu-json/"
+  ],
+  "hn": "424/83",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (2026-12-21 through 2026-12-27 read; the 19 Dec rank-conjecture B/S-D proof, the 29 Nov Anthropic cryptanalysis breakthrough, the 20 Dec \"too late\" ladder-pull commentary, Superintelligence 1, Amazon Ergo, and the OECD adoption story are excluded or explicitly framed as follow-ups with new information). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, search, item threads via news.ycombinator.com), deepmind.google/blog (curl --compressed), epoch.ai, apollo.com, joshstrange.com, arnoldkling.substack.com, blog.colelabs.dev, chunkofcoal.com, keyspace.blog, github.com/openai/math, simonwillison.net, lucumr.pocoo.org. Blocked this cycle: ft.com (CG000 / 403 security verification — AI debt-insurance item reported from the HN thread and headline only), intel.com newsroom (Akamai \"Access Denied\"), openai.com/math and /research index (Next.js shell, no extractable list), x.com / twitter.com, arxiv listing pages timed out."
+ },
+ {
+  "date": "2026-12-28",
+  "section": "reported",
+  "index": 8,
+  "headline": "\"Can AI do my taxes? Not quite yet\": the best benchmark in the world gets 89.8%, and that is unusable (Andrew Cole / colelabs, 23 Dec, HN 33/73)",
+  "company": "Andrew Cole / colelabs",
+  "summary": "TaxCalcBench has **50 mid-complexity returns**, and the **best model on the leaderboard gets 89.8% of them correct**.",
+  "body": "TaxCalcBench has **50 mid-complexity returns**, and the **best model on the leaderboard gets 89.8% of them correct**. Cole's argument for why that is a hard stop rather than a progress bar: a tax return has to be **100% correct to be usable**, and 89.8% gives you no way to know whether you are in the other 10.2%. The reasons are structural, not model-quality: **the tax code is logically inconsistent** — it has errors, overlapping rules and genuine ambiguity, so \"prepare a return\" always requires someone to make a judgment call, which means the system must **show which decisions it made** and where the ambiguity was; the inputs are varied and inconsistent (W2s, 1099s, client answers); and there is no clean formal check because the statute is not consistent enough to verify against. The human comparison is the sharpest bit: CPAs rely on input documents, client answers, and **decisions in the face of overlapping regulations** — and the first two collapse nicely into a prompt, while the third is the actual product. Posted the same week OpenAI published an unrefereed Clay-adjacent proof, which is the contrast the author wants you to notice. —",
+  "urls": [
+   "https://blog.colelabs.dev/posts/irs-solving-part1/"
+  ],
+  "hn": "33/73",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (2026-12-21 through 2026-12-27 read; the 19 Dec rank-conjecture B/S-D proof, the 29 Nov Anthropic cryptanalysis breakthrough, the 20 Dec \"too late\" ladder-pull commentary, Superintelligence 1, Amazon Ergo, and the OECD adoption story are excluded or explicitly framed as follow-ups with new information). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, search, item threads via news.ycombinator.com), deepmind.google/blog (curl --compressed), epoch.ai, apollo.com, joshstrange.com, arnoldkling.substack.com, blog.colelabs.dev, chunkofcoal.com, keyspace.blog, github.com/openai/math, simonwillison.net, lucumr.pocoo.org. Blocked this cycle: ft.com (CG000 / 403 security verification — AI debt-insurance item reported from the HN thread and headline only), intel.com newsroom (Akamai \"Access Denied\"), openai.com/math and /research index (Next.js shell, no extractable list), x.com / twitter.com, arxiv listing pages timed out."
+ },
+ {
+  "date": "2026-12-28",
+  "section": "reported",
+  "index": 9,
+  "headline": "\"25 things AI won't do in 2027\"",
+  "company": null,
+  "summary": "Arnold Kling's bet that no more than two of them get proven wrong** (In My Tribe, 26 Dec, HN 96/92) — The list is the least handwave-y prediction post of the week because the entries are all physically checkable.",
+  "body": "Arnold Kling's bet that no more than two of them get proven wrong** (In My Tribe, 26 Dec, HN 96/92) — The list is the least handwave-y prediction post of the week because the entries are all physically checkable. Robot tasks: **tie a string to a pole, bait a hook, take a rowboat onto a stream and catch a fish**; sit at a bridge table, deal four hands, pick up and sort its own cards; **care for a patient who cannot feed or get to the bathroom**; finger-pick a guitar along with Arlo Guthrie on \"Alice's Restaurant.\" Supervision tasks: cater a wedding for **150 guests**; dig up and replant the bushes in front of a house; remodel a bathroom. Research tasks: settle the industrial revolution, the Great Depression, the Great Awokening; find a treatment with **≥50% chance of curing more than 5% of cases** of Crohn's, schizophrenia or Parkinson's. Services: **$1,000/month consulting for 12 months** that is worth it, to an ice cream shop, a nail salon, a used book store, a dog groomer, a food truck, a martial arts studio. Politics: entitlements, immigration, abortion. His stated bar: \"I am willing to bet that not more than two of these predictions is proven wrong in 2027,\" and the line the thread quotes back at him is \"the singularity is not close\" plus \"wake up and smell the baloney sandwich.\" The best critical reply on the post, from a commenter: \"Humans can't do most of the stuff on that list either… perceptions of the time thought necessary to accomplish the seemingly impossible are routinely misjudged.\" —",
+  "urls": [
+   "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027"
+  ],
+  "hn": "96/92",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (2026-12-21 through 2026-12-27 read; the 19 Dec rank-conjecture B/S-D proof, the 29 Nov Anthropic cryptanalysis breakthrough, the 20 Dec \"too late\" ladder-pull commentary, Superintelligence 1, Amazon Ergo, and the OECD adoption story are excluded or explicitly framed as follow-ups with new information). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, search, item threads via news.ycombinator.com), deepmind.google/blog (curl --compressed), epoch.ai, apollo.com, joshstrange.com, arnoldkling.substack.com, blog.colelabs.dev, chunkofcoal.com, keyspace.blog, github.com/openai/math, simonwillison.net, lucumr.pocoo.org. Blocked this cycle: ft.com (CG000 / 403 security verification — AI debt-insurance item reported from the HN thread and headline only), intel.com newsroom (Akamai \"Access Denied\"), openai.com/math and /research index (Next.js shell, no extractable list), x.com / twitter.com, arxiv listing pages timed out."
+ },
+ {
+  "date": "2026-12-28",
+  "section": "reported",
+  "index": 10,
+  "headline": "Anubis, the anime-girl proof-of-work gate: a CAPTCHA alternative that costs the scraper CPU instead of costing you an image-labelling click (keyspace.blog, 24 Dec, HN 102/112)",
+  "company": null,
+  "summary": "An explainer on the program now in front of git.kernel.org and a large slice of the AI-adjacent web.",
+  "body": "An explainer on the program now in front of git.kernel.org and a large slice of the AI-adjacent web. The premise: **reCAPTCHA v2's model is a puzzle plus browser fingerprinting**, which is a good puzzle for a human and a solved problem for a bot; Anubis instead issues a **proof-of-work challenge** so that every request costs the scraper real compute, which is the only cost that scales linearly with crawling. The thread's counter-argument is that parallelised proof-of-work is cheap at scale and that the real effect is on privacy-preserving clients — and a separate HN post (\"Everything wrong with Anubis's default configuration,\" 38/9) collects the deployers' complaints about defaults, which is the practical complaint: most sites running it have not tuned it. The deeper point is where this sits: the web is starting to route around agent traffic with computational tariffs, which is exactly the friction the 4 Dec \"anime girl protecting websites\" wave predicted, and the default-config debacle is what that looks like in production. —",
+  "urls": [
+   "https://www.keyspace.blog/p/the-anime-girl-protecting-websites"
+  ],
+  "hn": "102/112",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (2026-12-21 through 2026-12-27 read; the 19 Dec rank-conjecture B/S-D proof, the 29 Nov Anthropic cryptanalysis breakthrough, the 20 Dec \"too late\" ladder-pull commentary, Superintelligence 1, Amazon Ergo, and the OECD adoption story are excluded or explicitly framed as follow-ups with new information). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, search, item threads via news.ycombinator.com), deepmind.google/blog (curl --compressed), epoch.ai, apollo.com, joshstrange.com, arnoldkling.substack.com, blog.colelabs.dev, chunkofcoal.com, keyspace.blog, github.com/openai/math, simonwillison.net, lucumr.pocoo.org. Blocked this cycle: ft.com (CG000 / 403 security verification — AI debt-insurance item reported from the HN thread and headline only), intel.com newsroom (Akamai \"Access Denied\"), openai.com/math and /research index (Next.js shell, no extractable list), x.com / twitter.com, arxiv listing pages timed out."
  }
 ]
