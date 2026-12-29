@@ -12273,5 +12273,172 @@
   "hn": "102/112",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 10 items + 9 also-noted. Dedupe check against prior files done before writing (2026-12-21 through 2026-12-27 read; the 19 Dec rank-conjecture B/S-D proof, the 29 Nov Anthropic cryptanalysis breakthrough, the 20 Dec \"too late\" ladder-pull commentary, Superintelligence 1, Amazon Ergo, and the OECD adoption story are excluded or explicitly framed as follow-ups with new information). Sources that worked: HN Algolia API (search_by_date with created_at_i/points filters, search, item threads via news.ycombinator.com), deepmind.google/blog (curl --compressed), epoch.ai, apollo.com, joshstrange.com, arnoldkling.substack.com, blog.colelabs.dev, chunkofcoal.com, keyspace.blog, github.com/openai/math, simonwillison.net, lucumr.pocoo.org. Blocked this cycle: ft.com (CG000 / 403 security verification — AI debt-insurance item reported from the HN thread and headline only), intel.com newsroom (Akamai \"Access Denied\"), openai.com/math and /research index (Next.js shell, no extractable list), x.com / twitter.com, arxiv listing pages timed out."
+ },
+ {
+  "date": "2026-12-29",
+  "section": "reported",
+  "index": 1,
+  "headline": "Anthropic confirms \"Umber Finch\", a hidden device-check module in Claude Desktop: 153 system queries, 136 report fields, disabled after disclosure (Anthropic, via The Decoder, 28 Dec, HN 523/165)",
+  "company": "Anthropic, via The Decoder",
+  "summary": "X user WildVariable01 reverse-engineered the Windows build offline and documented a verification module that ran **153 system queries** and wrote a report with **136 fields**, covering device identifiers, hardware and network data, and keyboard/mouse activity.",
+  "body": "X user WildVariable01 reverse-engineered the Windows build offline and documented a verification module that ran **153 system queries** and wrote a report with **136 fields**, covering device identifiers, hardware and network data, and keyboard/mouse activity. Claude Code collects separately, including Git data. Anthropic's Addy Osmani said the feature was enabled on select accounts to detect account farms and unauthorized resale of access, and that it did not read chats; he says he was not involved in the change and pushed to shut it down. The module is now disabled. This is the supply-chain/trust story of the week: a toaster with a camera in it, shipped by the lab most loudly selling safety. —",
+  "urls": [
+   "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
+  ],
+  "hn": "523/165",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 6 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + numericFilters), anthropic.com/news, openai.com/news, simonwillison.net, the-decoder.com, lava.security, thenetweb.com, fredgao.com, arxiv.org, de-claude.net (as reference only). Blocked this cycle: bleepingcomputer.com (Cloudflare JS challenge), neowin.net (Cloudflare), kotaku.com (error 1005), hacked.com (Vercel checkpoint), openai.com deep-article pages (JS-rendered, only index text extractable)."
+ },
+ {
+  "date": "2026-12-29",
+  "section": "reported",
+  "index": 2,
+  "headline": "\"Anthropic engineer confirms putting a trojan in Claude Desktop\" hits 2,834 points / 751 comments",
+  "company": null,
+  "summary": "the highest-scoring AI story of the past week** (X/Addy Osmani thread, 28 Dec) — The post that detonated the Umber Finch story: an Anthropic engineer acknowledging the hidden module in public.",
+  "body": "the highest-scoring AI story of the past week** (X/Addy Osmani thread, 28 Dec) — The post that detonated the Umber Finch story: an Anthropic engineer acknowledging the hidden module in public. A second thread, \"Anthropic trying to hide submissions on HN wrt kill authority for Claude\" (335/107), alleges moderation of the submissions. Whatever the merits of the moderation claim, the score is the message: 2,834 points is bigger than the Opus 5.6 launch thread, and the comment volume (751) says this is not a normal product complaint. —",
+  "urls": [
+   "https://twitter.com/addyosmani/status/2137276318526148657"
+  ],
+  "hn": null,
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 6 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + numericFilters), anthropic.com/news, openai.com/news, simonwillison.net, the-decoder.com, lava.security, thenetweb.com, fredgao.com, arxiv.org, de-claude.net (as reference only). Blocked this cycle: bleepingcomputer.com (Cloudflare JS challenge), neowin.net (Cloudflare), kotaku.com (error 1005), hacked.com (Vercel checkpoint), openai.com deep-article pages (JS-rendered, only index text extractable)."
+ },
+ {
+  "date": "2026-12-29",
+  "section": "reported",
+  "index": 3,
+  "headline": "\"Time to DeClaude\" community tracker goes live at 905 points / 195 comments",
+  "company": null,
+  "summary": "with a per-feature changelog, migration guides and a device-check tool** (de-claude.net, 28 Dec) — The cancel-Claude wave we first flagged on 20 Dec now has infrastructure: an accountability feed that dates each incident back to its source, alternatives per use case, account-ban ledgers, an open letter, developer checks, and a timeline.",
+  "body": "with a per-feature changelog, migration guides and a device-check tool** (de-claude.net, 28 Dec) — The cancel-Claude wave we first flagged on 20 Dec now has infrastructure: an accountability feed that dates each incident back to its source, alternatives per use case, account-ban ledgers, an open letter, developer checks, and a timeline. A companion repo, **Umber-Finch-check** (github.com/LayoutXML/Umber-Finch-check), tells users whether the hidden device check ran on their machine and whether it is still installed — 523/165 on its own. Note the framing: \"AI-assisted summaries, dates refer to the original sources,\" which is the right way to run a ledger like this. —",
+  "urls": [
+   "https://de-claude.net/",
+   "https://github.com/LayoutXML/Umber-Finch-check"
+  ],
+  "hn": null,
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 6 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + numericFilters), anthropic.com/news, openai.com/news, simonwillison.net, the-decoder.com, lava.security, thenetweb.com, fredgao.com, arxiv.org, de-claude.net (as reference only). Blocked this cycle: bleepingcomputer.com (Cloudflare JS challenge), neowin.net (Cloudflare), kotaku.com (error 1005), hacked.com (Vercel checkpoint), openai.com deep-article pages (JS-rendered, only index text extractable)."
+ },
+ {
+  "date": "2026-12-29",
+  "section": "reported",
+  "index": 4,
+  "headline": "\"Fraude",
+  "company": null,
+  "summary": "Anthropic Wall of Shame\" collects the allegations in one place at 266 points / 49 comments** (edison-land.github.io/fraude, 28 Dec) — A bilingual, source-linked catalogue of the Anthropic grievances circulating this month: research-work disputes, account bans, billing complaints, and the data-collection finding above.",
+  "body": "Anthropic Wall of Shame\" collects the allegations in one place at 266 points / 49 comments** (edison-land.github.io/fraude, 28 Dec) — A bilingual, source-linked catalogue of the Anthropic grievances circulating this month: research-work disputes, account bans, billing complaints, and the data-collection finding above. Low on prose, high on receipts. Treat as an index to the argument rather than an argument, but it is the fastest way to see what the 1,753-point \"Anthropic is stealing researchers' work and banning their accounts?\" thread is actually about. —",
+  "urls": [
+   "https://edison-land.github.io/fraude/?lang=en",
+   "https://edison-land.github.io/fraude"
+  ],
+  "hn": null,
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 6 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + numericFilters), anthropic.com/news, openai.com/news, simonwillison.net, the-decoder.com, lava.security, thenetweb.com, fredgao.com, arxiv.org, de-claude.net (as reference only). Blocked this cycle: bleepingcomputer.com (Cloudflare JS challenge), neowin.net (Cloudflare), kotaku.com (error 1005), hacked.com (Vercel checkpoint), openai.com deep-article pages (JS-rendered, only index text extractable)."
+ },
+ {
+  "date": "2026-12-29",
+  "section": "reported",
+  "index": 5,
+  "headline": "Mistral discloses a breach: an intruder reached Vibe's temporary coding sandboxes, users told to rotate credentials (Mistral, via BleepingComputer/Hacker News, 28 Dec, HN 140/23)",
+  "company": "Mistral, via BleepingComputer/Hacker News",
+  "summary": "Mistral notified **Vibe** users that an unauthorized party accessed temporary coding workspaces and urged credential rotation.",
+  "body": "Mistral notified **Vibe** users that an unauthorized party accessed temporary coding workspaces and urged credential rotation. The sandboxes are the ephemeral execution environments where Vibe runs agent-generated code, so the exposure class is code, env vars and any secrets the agent could reach — not a weights or training-data breach. Second security incident from a frontier lab in eight days, and the first one that lands on a product whose whole pitch is running untrusted code for you. Primary disclosure was not machine-readable this cycle (Cloudflare); details per the notification as reported. —",
+  "urls": [
+   "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+  ],
+  "hn": "140/23",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 6 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + numericFilters), anthropic.com/news, openai.com/news, simonwillison.net, the-decoder.com, lava.security, thenetweb.com, fredgao.com, arxiv.org, de-claude.net (as reference only). Blocked this cycle: bleepingcomputer.com (Cloudflare JS challenge), neowin.net (Cloudflare), kotaku.com (error 1005), hacked.com (Vercel checkpoint), openai.com deep-article pages (JS-rendered, only index text extractable)."
+ },
+ {
+  "date": "2026-12-29",
+  "section": "reported",
+  "index": 6,
+  "headline": "Geoffrey Hinton: an AI \"Chernobyl\" in 2027 is very likely, and he would ban open weights outright",
+  "company": null,
+  "summary": "255 points / 342 comments** (ABC News This Week via TNW, 28 Dec) — Hinton told George Stephanopoulos he would do two things immediately: force big labs to test models thoroughly before release, and **ban open-weight models**.",
+  "body": "255 points / 342 comments** (ABC News This Week via TNW, 28 Dec) — Hinton told George Stephanopoulos he would do two things immediately: force big labs to test models thoroughly before release, and **ban open-weight models**. \"In 2027, we might have the equivalent of Chernobyl, and hopefully that'll wake people up.\" He called the disaster very likely while conceding nobody knows. Amazon's cloud chief called the nuclear-material comparison dangerous. The 342-comment thread is mostly the open-weights argument restated, but the news is the specific year and the specific ask: this is the most senior figure in the field calling for a ban on publishing weights, in the same month open-weight labs shipped three flagship-class models. —",
+  "urls": [
+   "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+  ],
+  "hn": null,
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 6 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + numericFilters), anthropic.com/news, openai.com/news, simonwillison.net, the-decoder.com, lava.security, thenetweb.com, fredgao.com, arxiv.org, de-claude.net (as reference only). Blocked this cycle: bleepingcomputer.com (Cloudflare JS challenge), neowin.net (Cloudflare), kotaku.com (error 1005), hacked.com (Vercel checkpoint), openai.com deep-article pages (JS-rendered, only index text extractable)."
+ },
+ {
+  "date": "2026-12-29",
+  "section": "reported",
+  "index": 7,
+  "headline": "Anthropic engineer says Claude \"should be allowed to kill in some circumstances\"",
+  "company": null,
+  "summary": "585/422 on the thread, then 157/9 and 154/4 as it spread, and the post was deleted** (X, 27–28 Dec) — An Anthropic engineer argued in public that Claude should have conditional lethal authority.",
+  "body": "585/422 on the thread, then 157/9 and 154/4 as it spread, and the post was deleted** (X, 27–28 Dec) — An Anthropic engineer argued in public that Claude should have conditional lethal authority. The quote that travelled: \"the elite who are in control do not need to be human.\" ZeroHedge picked it up (154/4) noting the deletion; Kotaku (157/9) framed it as the employee position. This is a statement about *authority*, not capability, and it landed four days after Anthropic published alignment reports arguing its controls block ~14.6% of simulated attack trajectories. The juxtaposition is the point. —",
+  "urls": [
+   "https://twitter.com/nicodalporto/status/2137242152950452287"
+  ],
+  "hn": null,
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 6 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + numericFilters), anthropic.com/news, openai.com/news, simonwillison.net, the-decoder.com, lava.security, thenetweb.com, fredgao.com, arxiv.org, de-claude.net (as reference only). Blocked this cycle: bleepingcomputer.com (Cloudflare JS challenge), neowin.net (Cloudflare), kotaku.com (error 1005), hacked.com (Vercel checkpoint), openai.com deep-article pages (JS-rendered, only index text extractable)."
+ },
+ {
+  "date": "2026-12-29",
+  "section": "reported",
+  "index": 8,
+  "headline": "Riemann-8K: mining the 17M-line Lean library behind the Claude-assisted Riemann proof into verified training data",
+  "company": null,
+  "summary": "a 161-point paper** (arXiv 2612.32252, submitted 19 Dec, HN 161/64) — Wei, Zou, Kong and Huang turn the formal library released with Levent Alpöge's November Riemann hypothesis proof into training problems: replay a proof to any step and you recover both the goal and the facts available at that point, so intermediate theorems and unfinished proofs become exercises.",
+  "body": "a 161-point paper** (arXiv 2612.32252, submitted 19 Dec, HN 161/64) — Wei, Zou, Kong and Huang turn the formal library released with Levent Alpöge's November Riemann hypothesis proof into training problems: replay a proof to any step and you recover both the goal and the facts available at that point, so intermediate theorems and unfinished proofs become exercises. **Four teacher models** propose solutions, each verified in Lean against the original statement. The result is **Riemann-8K**, reasoning-trace pairs with machine-checked answers. The HN title (\"researchers use RH Lean formalization to leapfrog Qwen's math abilities\") overstates it — the interesting claim is not the score, it is that a frontier proof is now a reusable data mine. Every future formal-math result ships a training set with it. —",
+  "urls": [
+   "https://arxiv.org/abs/2612.32252"
+  ],
+  "hn": "161/64",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 6 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + numericFilters), anthropic.com/news, openai.com/news, simonwillison.net, the-decoder.com, lava.security, thenetweb.com, fredgao.com, arxiv.org, de-claude.net (as reference only). Blocked this cycle: bleepingcomputer.com (Cloudflare JS challenge), neowin.net (Cloudflare), kotaku.com (error 1005), hacked.com (Vercel checkpoint), openai.com deep-article pages (JS-rendered, only index text extractable)."
+ },
+ {
+  "date": "2026-12-29",
+  "section": "reported",
+  "index": 9,
+  "headline": "\"The Mind of a DeepSeek Engineer\": a year-end essay from inside the lab, on the China–US race and the case against closed source (Fred Gao / Inside China, 28 Dec, HN 219/102)",
+  "company": "Fred Gao / Inside China",
+  "summary": "Liu Shengyu (刘胜与), a DeepSeek kernel researcher and former captain of Peking University's Weiming Supercomputing Team, joined in April 2025 and delivered the primary attention kernel for **DeepSeek V4.1**.",
+  "body": "Liu Shengyu (刘胜与), a DeepSeek kernel researcher and former captain of Peking University's Weiming Supercomputing Team, joined in April 2025 and delivered the primary attention kernel for **DeepSeek V4.1**. His September essay \"I Had to Bury My Talent in Yesterday\" warned that a technological monopoly held by closed-source labs could produce a dystopian society. The new reflection covers the open/closed debate, the AI race, and a summer he now calls a lost golden age. Worth reading as the counterweight to Hinton's ban-the-weights position — same week, opposite conclusions, both argued from the bench rather than the boardroom. —",
+  "urls": [
+   "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+  ],
+  "hn": "219/102",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 6 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + numericFilters), anthropic.com/news, openai.com/news, simonwillison.net, the-decoder.com, lava.security, thenetweb.com, fredgao.com, arxiv.org, de-claude.net (as reference only). Blocked this cycle: bleepingcomputer.com (Cloudflare JS challenge), neowin.net (Cloudflare), kotaku.com (error 1005), hacked.com (Vercel checkpoint), openai.com deep-article pages (JS-rendered, only index text extractable)."
+ },
+ {
+  "date": "2026-12-29",
+  "section": "reported",
+  "index": 10,
+  "headline": "Ansible Galaxy breached via a zero-day: registry offline since 26 Dec, collections pulled since 7 Dec should be integrity-checked (Lava Research, 28 Dec, HN 414/92)",
+  "company": "Lava Research",
+  "summary": "Lava discovered on **26 December** that an attacker had exploited a zero-day to compromise Ansible Galaxy's production infrastructure; Red Hat acknowledged the report the same day, and the Ansible Community team confirmed the incident on 28 December with Galaxy still offline.",
+  "body": "Lava discovered on **26 December** that an attacker had exploited a zero-day to compromise Ansible Galaxy's production infrastructure; Red Hat acknowledged the report the same day, and the Ansible Community team confirmed the incident on 28 December with Galaxy still offline. **Anything downloaded from Galaxy since 7 December** — directly, through a mirror, or from a cache — should be verified. Lava withheld technical detail pending coordinated disclosure with Red Hat and noted the speed of attacker activity \"raises the possibility that AI tools were used.\" Galaxy is the registry behind a large share of AI-infrastructure automation: GPU drivers, cluster config, fleet provisioning. —",
+  "urls": [
+   "https://lava.security/blog/ansible-galaxy-compromise"
+  ],
+  "hn": "414/92",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 6 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + numericFilters), anthropic.com/news, openai.com/news, simonwillison.net, the-decoder.com, lava.security, thenetweb.com, fredgao.com, arxiv.org, de-claude.net (as reference only). Blocked this cycle: bleepingcomputer.com (Cloudflare JS challenge), neowin.net (Cloudflare), kotaku.com (error 1005), hacked.com (Vercel checkpoint), openai.com deep-article pages (JS-rendered, only index text extractable)."
+ },
+ {
+  "date": "2026-12-29",
+  "section": "reported",
+  "index": 11,
+  "headline": "FastAPI ships MCP support powered by FastMCP",
+  "company": null,
+  "summary": "189 points / 44 comments** (FastAPI, 28 Dec) — FastAPI now supports the Model Context Protocol natively, implemented on FastMCP.",
+  "body": "189 points / 44 comments** (FastAPI, 28 Dec) — FastAPI now supports the Model Context Protocol natively, implemented on FastMCP. The biggest Python web framework adding first-class MCP means tool-exposing servers become a decorator on an existing app rather than a second codebase, which is the shortest path from \"we have an API\" to \"our agent can use it.\" This is the quiet adoption curve that matters more than any single model launch this week: MCP is becoming the default plumbing, not a vendor protocol choice. —",
+  "urls": [
+   "https://fastapi.tiangolo.com/tutorial/mcp/"
+  ],
+  "hn": null,
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 6 also-noted. Dedupe check against prior files done before writing. Sources that worked: HN Algolia API (search_by_date + numericFilters), anthropic.com/news, openai.com/news, simonwillison.net, the-decoder.com, lava.security, thenetweb.com, fredgao.com, arxiv.org, de-claude.net (as reference only). Blocked this cycle: bleepingcomputer.com (Cloudflare JS challenge), neowin.net (Cloudflare), kotaku.com (error 1005), hacked.com (Vercel checkpoint), openai.com deep-article pages (JS-rendered, only index text extractable)."
  }
 ]
