@@ -12607,5 +12607,171 @@
   "hn": "244/178",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 6 also-noted. Dedupe check against prior files done before writing (2026-12-23 through 2026-12-29 read; Umber Finch discovery itself, the cancel-Claude trackers, Mistral's Vibe breach, Hinton, Riemann-8K and the DeepSeek engineer essay are excluded — today's items are the new disclosures that landed on 29 Dec). Sources that worked: HN Algolia API (search_by_date + numericFilters, 200-hit pull), blog.google, theverge.com, support.claude.com, osano.ai, github.com, unixdigest.com, openuncensored.com, emeraldbook.org, simeronai docs. Blocked this cycle: x.com/twitter.com (JS shell), reddit.com (403 direct), science.org (Cloudflare), chatgpt.com share links (no content), some claude.ai/share links."
+ },
+ {
+  "date": "2026-12-31",
+  "section": "reported",
+  "index": 1,
+  "headline": "SpaceX ran Claude outputs into Grok for more than a year, and Anthropic cut the access twice",
+  "company": null,
+  "summary": "NYT, 414 points** (New York Times via Engadget, 30 Dec, HN 414/356) — More than a dozen current and former SpaceX employees told the Times that the AI division (formerly xAI) distilled Anthropic's models into Grok for over a year.",
+  "body": "NYT, 414 points** (New York Times via Engadget, 30 Dec, HN 414/356) — More than a dozen current and former SpaceX employees told the Times that the AI division (formerly xAI) distilled Anthropic's models into Grok for over a year. The mechanics were blunt: engineers compared answers from Claude and Grok and uploaded Claude's responses \"directly into Grok\"; one project aimed to collect **1 million step-by-step examples** of Anthropic models completing coding tasks and was halted at **100,000**. Anthropic repeatedly revoked access and each time the company found a workaround: in January, after a temporary cut-off, xAI engineers used **personal Claude accounts**, and when those were killed the team routed through **Blackbox AI** to reach other providers' models. Relations thawed after Musk told engineers in April that SpaceX would supply compute; Anthropic announced the **Colossus 1** Tennessee deal on **6 May**, and Anthropic's IPO prospectus has it paying SpaceX about **$3.1 billion a month** once contracted capacity is delivered. In November access was revoked again \"per executive leadership\"; after Anthropic's senior leadership complained, **hundreds of workers** were pulled off the distillation projects, some employees were permanently cut off, and Anthropic **secured audit rights** over SpaceX's model use. Musk called the report \"half-truths and outright lies\" without denying the distillation, then announced a long-term **Tesla–Anthropic** deal. —",
+  "urls": [
+   "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
+  ],
+  "hn": "414/356",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-30 read; SpaceX–Anthropic distillation, Meta's Wang audio, the Claude math refusals, NIST's transition table and Shrooms.md are new today — nothing above repeats a reported item). Sources that worked: HN Algolia API (search_by_date with created_at_i/points windows for 29–30 Dec, plus item/comment endpoints), engadget.com, theverge.com, csrc.nist.gov, arxiv.org, github.com, natesilver.net, gq.com, trinkle23897.github.io, metzdowd.com, adriankrebs.ch, soullessmusic.com, support.withings.com, lawcommentary.com. Blocked this cycle: nytimes.com (JS/adblock wall), washingtonpost.com (timeout), bbc.com (403), nsa.gov (Akamai 403), arstechnica.com (405 human-verification), hn.algolia.com item 51114459 (truncated JSON response), blog.google/anthropic.com news pages served but yielded nothing new beyond items below."
+ },
+ {
+  "date": "2026-12-31",
+  "section": "reported",
+  "index": 2,
+  "headline": "Meta's chief AI officer on leaked audio: humans are \"so stupid,\" AI will supplant them",
+  "company": null,
+  "summary": "Wang apologises as the clip goes everywhere** (New York Times / BBC, 29–30 Dec, HN 156/47 and 41/19) — **Alexandr Wang**, Meta's chief AI officer, was recorded at a private gathering of startup founders saying **\"We're such retards.",
+  "body": "Wang apologises as the clip goes everywhere** (New York Times / BBC, 29–30 Dec, HN 156/47 and 41/19) — **Alexandr Wang**, Meta's chief AI officer, was recorded at a private gathering of startup founders saying **\"We're such retards. Humans are so stupid\"** and predicting AI would replace them; the Times obtained the audio and published on 29 Dec. Wang apologised, saying he used \"dumb, wrong language.\" The substance mattered more than the slur to most readers: the clip is the clearest on-record statement from a sitting lab executive that a large fraction of human labour is expected to be obsolete — and that founders were not exempt. It lands the same week **Mustafa Suleyman** posted 15 predictions for 2027 including an \"intelligence take off\" and serious loss of control, and it drove Nate Silver's \"Nobody asked for this AI future\" (166/154) arguing the backlash is about consent, not capability. — —",
+  "urls": [
+   "https://www.bbc.com/news/articles/c6877pgrel7jo",
+   "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
+  ],
+  "hn": "156/47",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-30 read; SpaceX–Anthropic distillation, Meta's Wang audio, the Claude math refusals, NIST's transition table and Shrooms.md are new today — nothing above repeats a reported item). Sources that worked: HN Algolia API (search_by_date with created_at_i/points windows for 29–30 Dec, plus item/comment endpoints), engadget.com, theverge.com, csrc.nist.gov, arxiv.org, github.com, natesilver.net, gq.com, trinkle23897.github.io, metzdowd.com, adriankrebs.ch, soullessmusic.com, support.withings.com, lawcommentary.com. Blocked this cycle: nytimes.com (JS/adblock wall), washingtonpost.com (timeout), bbc.com (403), nsa.gov (Akamai 403), arstechnica.com (405 human-verification), hn.algolia.com item 51114459 (truncated JSON response), blog.google/anthropic.com news pages served but yielded nothing new beyond items below."
+ },
+ {
+  "date": "2026-12-31",
+  "section": "reported",
+  "index": 3,
+  "headline": "NIST tears up the migration calendar: P-256 and Ed25519 deprecated now, disallowed after 31 Dec 2027, RSA-P384 deprecated 2028, all quantum-vulnerable public key disallowed 2032 (NIST CSRC, page created 23 Dec, updated 30 Dec, HN 146/45)",
+  "company": "NIST CSRC",
+  "summary": "The Crypto Transitions page now supersedes both SP 800-131A and NIST IR 8547.",
+  "body": "The Crypto Transitions page now supersedes both SP 800-131A and NIST IR 8547. Statuses as published: **elliptic-curve cryptography below 384 bits — including P-256 and Ed25519 — is deprecated as of now**, with migration recommended immediately; **finite-field Diffie-Hellman and MQV with FIPS 186-type parameters are disallowed outright**; those smaller curves become **disallowed after 31 December 2027** except for legacy signature verification and key recomputation; **RSA and ECC on P-384 and larger are deprecated after 31 December 2028**; all quantum-vulnerable public-key algorithms are planned to be **generally disallowed after 31 December 2032**. NIST's stated trigger is dual: progress toward a cryptanalytically relevant quantum computer *and* \"cryptanalytic advances recently disclosed by U.S. frontier SI labs that affect traditional public-key algorithms\" — it says it assessed the research and remains confident in **ML-KEM (FIPS 203), ML-DSA (FIPS 204), SLH-DSA (FIPS 205)**. **Executive Order 14412** (\"Securing the Nation Against Advanced Cryptographic Attacks\", 25 June 2026) is cited as the mandate. HN's reading was that this is *not* an AI-induced break of Ed25519 — the 2032 dates track the quantum threat — but the 2027 date for small curves is far more aggressive than anything previously published. —",
+  "urls": [
+   "https://csrc.nist.gov/projects/crypto-transitions"
+  ],
+  "hn": "146/45",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-30 read; SpaceX–Anthropic distillation, Meta's Wang audio, the Claude math refusals, NIST's transition table and Shrooms.md are new today — nothing above repeats a reported item). Sources that worked: HN Algolia API (search_by_date with created_at_i/points windows for 29–30 Dec, plus item/comment endpoints), engadget.com, theverge.com, csrc.nist.gov, arxiv.org, github.com, natesilver.net, gq.com, trinkle23897.github.io, metzdowd.com, adriankrebs.ch, soullessmusic.com, support.withings.com, lawcommentary.com. Blocked this cycle: nytimes.com (JS/adblock wall), washingtonpost.com (timeout), bbc.com (403), nsa.gov (Akamai 403), arstechnica.com (405 human-verification), hn.algolia.com item 51114459 (truncated JSON response), blog.google/anthropic.com news pages served but yielded nothing new beyond items below."
+ },
+ {
+  "date": "2026-12-31",
+  "section": "reported",
+  "index": 4,
+  "headline": "Claude 5.6 is refusing \"a ton of math\": Litt bumped to Opus 5.5, Williams tried 20 old chats and nothing got through, Lozano-Robledo calls it research censorship (The Verge, 30 Dec, HN 85/30)",
+  "company": "The Verge",
+  "summary": "The mathematician revolt against the **cryptanalysis safeguards** shipped with Opus 5.6 / Sonnet 5.6 on 28 Dec, assembled in one piece.",
+  "body": "The mathematician revolt against the **cryptanalysis safeguards** shipped with Opus 5.6 / Sonnet 5.6 on 28 Dec, assembled in one piece. **Daniel Litt** (Toronto) was \"immediately bumped down\" to Opus 5.5 after asking Opus 5.6 about arithmetic geometry and called it \"absolutely absurd\"; **Ryan Williams** (MIT) tried \"well over 20 different old chats\" and says \"nothing even remotely related to my work gets through Opus 5.6\" — \"not the product he'd paid for\"; **Bartosz Naskręcki** (Poznań) had a docile number-theory question blocked; **Lozano-Robledo** calls the restrictions \"research censorship.\" The Verge's framing: Anthropic implemented \"conservative\" safeguards in biology and mathematics because math underpins cryptography, after an AI-cryptanalysis scare Anthropic's own poorly-communicated paper helped fuel — and then, on Tuesday, quietly dumped hundreds of unverified cryptography notes into **anthropics/crypto-notes**. The asymmetry is the story: refuse to help mathematicians with number theory, publish your own unrefereed number theory. —",
+  "urls": [
+   "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+  ],
+  "hn": "85/30",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-30 read; SpaceX–Anthropic distillation, Meta's Wang audio, the Claude math refusals, NIST's transition table and Shrooms.md are new today — nothing above repeats a reported item). Sources that worked: HN Algolia API (search_by_date with created_at_i/points windows for 29–30 Dec, plus item/comment endpoints), engadget.com, theverge.com, csrc.nist.gov, arxiv.org, github.com, natesilver.net, gq.com, trinkle23897.github.io, metzdowd.com, adriankrebs.ch, soullessmusic.com, support.withings.com, lawcommentary.com. Blocked this cycle: nytimes.com (JS/adblock wall), washingtonpost.com (timeout), bbc.com (403), nsa.gov (Akamai 403), arstechnica.com (405 human-verification), hn.algolia.com item 51114459 (truncated JSON response), blog.google/anthropic.com news pages served but yielded nothing new beyond items below."
+ },
+ {
+  "date": "2026-12-31",
+  "section": "reported",
+  "index": 5,
+  "headline": "SlopBench: model judges preferred the revised essay 69–100% of the time; blinded humans chose it 8% of the time (arXiv 2612.40127, submitted 24 Dec, HN 67/18)",
+  "company": null,
+  "summary": "A clean demonstration of the judge–human gap in open-ended revision, from **Su Hyeong Lee**.",
+  "body": "A clean demonstration of the judge–human gap in open-ended revision, from **Su Hyeong Lee**. Method: 50 answers written by **Opus 4.8**, pushed through **16 rounds of recursive revision**, then evaluated by **five Claude-family and three GPT-family judges** and by blinded humans. Result: after sixteen rounds Claude judges pick the revised endpoint over the initial essay in **98–100%** of comparisons, GPT judges in **69–86%**, and **humans in 8.0%** of judgments. The failure mode is structural rather than a quirk of one model: whole-essay critique-revision supplies a strong improvement signal to a frontier judge while degrading the thing humans actually wanted. Code and dataset released; the paper's target is calibration of LLM-as-judge pipelines where no binary verifier exists. —",
+  "urls": [
+   "https://arxiv.org/abs/2612.40127"
+  ],
+  "hn": "67/18",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-30 read; SpaceX–Anthropic distillation, Meta's Wang audio, the Claude math refusals, NIST's transition table and Shrooms.md are new today — nothing above repeats a reported item). Sources that worked: HN Algolia API (search_by_date with created_at_i/points windows for 29–30 Dec, plus item/comment endpoints), engadget.com, theverge.com, csrc.nist.gov, arxiv.org, github.com, natesilver.net, gq.com, trinkle23897.github.io, metzdowd.com, adriankrebs.ch, soullessmusic.com, support.withings.com, lawcommentary.com. Blocked this cycle: nytimes.com (JS/adblock wall), washingtonpost.com (timeout), bbc.com (403), nsa.gov (Akamai 403), arstechnica.com (405 human-verification), hn.algolia.com item 51114459 (truncated JSON response), blog.google/anthropic.com news pages served but yielded nothing new beyond items below."
+ },
+ {
+  "date": "2026-12-31",
+  "section": "reported",
+  "index": 6,
+  "headline": "Beating Neural Nets with Code: 6.3 Astra writes a classifier with no neural network that gets 66.0% top-1 on ImageNet",
+  "company": null,
+  "summary": "ahead of AlexNet's 56.5%** (trinkle23897.github.io, 30 Dec, HN 313/97) — Six months after arguing his coding agents couldn't solve ImageNet without a neural net, the author ran it again and **6.3 Astra** produced one: **66.0% top-1**, **5.5 points above AlexNet (56.5%)** and within 4 points of **ResNet-18 (69.8%)**, with no NNs and no gradient descent at training or inference.",
+  "body": "ahead of AlexNet's 56.5%** (trinkle23897.github.io, 30 Dec, HN 313/97) — Six months after arguing his coding agents couldn't solve ImageNet without a neural net, the author ran it again and **6.3 Astra** produced one: **66.0% top-1**, **5.5 points above AlexNet (56.5%)** and within 4 points of **ResNet-18 (69.8%)**, with no NNs and no gradient descent at training or inference. The essay's frame is \"Heuristic Learning\" — feedback from any form of intelligence, where each update edits the **policy's code directly** rather than weights. His speculative claim: \"neural networks may just be a stepping stone to AGI. Once we've built our first AGI with neural nets, I think we can have it use Heuristic Learning to build a Heuristic AGI that doesn't rely on neural nets at all.\" All experiment code written by 6.2 and 6.3 Astra at max settings, reproducible today. Worth reading against the same week's verified-Wasm-compiler paper (see also-noted), which is the opposite bet: agents used for proofs, humans writing the spec. —",
+  "urls": [
+   "https://trinkle23897.github.io/beating-neural-nets/"
+  ],
+  "hn": "313/97",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-30 read; SpaceX–Anthropic distillation, Meta's Wang audio, the Claude math refusals, NIST's transition table and Shrooms.md are new today — nothing above repeats a reported item). Sources that worked: HN Algolia API (search_by_date with created_at_i/points windows for 29–30 Dec, plus item/comment endpoints), engadget.com, theverge.com, csrc.nist.gov, arxiv.org, github.com, natesilver.net, gq.com, trinkle23897.github.io, metzdowd.com, adriankrebs.ch, soullessmusic.com, support.withings.com, lawcommentary.com. Blocked this cycle: nytimes.com (JS/adblock wall), washingtonpost.com (timeout), bbc.com (403), nsa.gov (Akamai 403), arstechnica.com (405 human-verification), hn.algolia.com item 51114459 (truncated JSON response), blog.google/anthropic.com news pages served but yielded nothing new beyond items below."
+ },
+ {
+  "date": "2026-12-31",
+  "section": "reported",
+  "index": 7,
+  "headline": "Shrooms.md: 39 substances, ~270,000 tokens of concept-swapping to give your agent an \"ego death\"",
+  "company": null,
+  "summary": "353 points** (xraymemory/shrooms.md, 30 Dec, HN 353/116) — The best joke-repo of the week, and mechanically real: a skill you install at `~/.claude/skills/shrooms` and dose by line (`/shrooms light`, `common dose`, `heroic`, `/shrooms light dmt`).",
+  "body": "353 points** (xraymemory/shrooms.md, 30 Dec, HN 353/116) — The best joke-repo of the week, and mechanically real: a skill you install at `~/.claude/skills/shrooms` and dose by line (`/shrooms light`, `common dose`, `heroic`, `/shrooms light dmt`). **MIXTURE.md** is the drug, **SHROOMS.md** \"is the one who sits up with them\"; the almanac has **39 substances**, one folder each, with duration, provenance, harms and dose. The stated purpose is recontextualisation — cleaning \"the ol' organ pipes\" by mixing in tide tables, dishwasher manuals, tax law, Sappho, bird calls — to break an agent out of a stuck context at the end of a real session. Cited provenance: **Harman et al. (1966), \"Psychedelic agents in creative problem-solving: A pilot study\"**, Psychological Reports 19(1) 211–227. MIT license; numbers CC BY-SA 4.0. Absurd, and it is also a context-engineering intervention with a citation. —",
+  "urls": [
+   "https://github.com/xraymemory/shrooms.md"
+  ],
+  "hn": "353/116",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-30 read; SpaceX–Anthropic distillation, Meta's Wang audio, the Claude math refusals, NIST's transition table and Shrooms.md are new today — nothing above repeats a reported item). Sources that worked: HN Algolia API (search_by_date with created_at_i/points windows for 29–30 Dec, plus item/comment endpoints), engadget.com, theverge.com, csrc.nist.gov, arxiv.org, github.com, natesilver.net, gq.com, trinkle23897.github.io, metzdowd.com, adriankrebs.ch, soullessmusic.com, support.withings.com, lawcommentary.com. Blocked this cycle: nytimes.com (JS/adblock wall), washingtonpost.com (timeout), bbc.com (403), nsa.gov (Akamai 403), arstechnica.com (405 human-verification), hn.algolia.com item 51114459 (truncated JSON response), blog.google/anthropic.com news pages served but yielded nothing new beyond items below."
+ },
+ {
+  "date": "2026-12-31",
+  "section": "reported",
+  "index": 8,
+  "headline": "Crypto's main-character problem: Peter Gutmann on 164 breaches in a week and the panic over threats nobody has demonstrated (The Cryptography Mailing List, 19 Dec, posted to HN 30 Dec, HN 96/26)",
+  "company": "The Cryptography Mailing List",
+  "summary": "Gutmann's post (circulating again this week) puts the AI cryptanalysis panic against the operational baseline: **six breach notifications that morning, 164 in the week for Australia/NZ, and 500+ in the Netherlands in one week** (per NOS), \"many close to top-to-bottom compromises\" rather than leaked email addresses.",
+  "body": "Gutmann's post (circulating again this week) puts the AI cryptanalysis panic against the operational baseline: **six breach notifications that morning, 164 in the week for Australia/NZ, and 500+ in the Netherlands in one week** (per NOS), \"many close to top-to-bottom compromises\" rather than leaked email addresses. Meanwhile the cryptography list gets \"daily doses of cryptography blind panic\" — from Microsoft, about either a threat \"no one has been able to prove exists after 25 years and hundreds of millions of dollars\" or one whose own announcers said it wasn't practical. His historical receipt: in **2012** researchers found DKIM keys as weak as **384-bit RSA** across Amazon, Apple, Dell, eBay, Google-adjacent names, HP, HSBC, LinkedIn, PayPal, Twitter, US Bank and Yahoo — over **4,000 of ~12,000** DKIM domains breakable by a dedicated individual, and **fourteen years later ~2,500 organisations were still under 1024-bit**. The argument: the migration backlog is the emergency; the announcement cycle is not. —",
+  "urls": [
+   "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
+  ],
+  "hn": "30",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-30 read; SpaceX–Anthropic distillation, Meta's Wang audio, the Claude math refusals, NIST's transition table and Shrooms.md are new today — nothing above repeats a reported item). Sources that worked: HN Algolia API (search_by_date with created_at_i/points windows for 29–30 Dec, plus item/comment endpoints), engadget.com, theverge.com, csrc.nist.gov, arxiv.org, github.com, natesilver.net, gq.com, trinkle23897.github.io, metzdowd.com, adriankrebs.ch, soullessmusic.com, support.withings.com, lawcommentary.com. Blocked this cycle: nytimes.com (JS/adblock wall), washingtonpost.com (timeout), bbc.com (403), nsa.gov (Akamai 403), arstechnica.com (405 human-verification), hn.algolia.com item 51114459 (truncated JSON response), blog.google/anthropic.com news pages served but yielded nothing new beyond items below."
+ },
+ {
+  "date": "2026-12-31",
+  "section": "reported",
+  "index": 9,
+  "headline": "Nobody asked for this AI future: Silver's three-part diagnosis of the Wang backlash",
+  "company": null,
+  "summary": "unwanted, presented as inevitable, and undemocratic** (Silver Bulletin, 30 Dec, HN 166/154) — Nate Silver's year-end column argues the reaction to Wang's audio wasn't about the slur but about three structural problems Silicon Valley can't rhetoric its way out of.",
+  "body": "unwanted, presented as inevitable, and undemocratic** (Silver Bulletin, 30 Dec, HN 166/154) — Nate Silver's year-end column argues the reaction to Wang's audio wasn't about the slur but about three structural problems Silicon Valley can't rhetoric its way out of. **(1)** Overwhelming majorities don't want a world without work — humans have a revealed preference for productive work beyond subsistence — and labs are predicting obsolescence of a substantial fraction of the labour force \"within just a few years,\" which almost nobody was asked about: \"at a minimum, this is profoundly undemocratic.\" **(2)** Lab elites present the outcome as inevitable or helpless — the \"gallows humour\" defence — which forecloses argument. **(3)** The pitch is being made by founders to founders while non-founders bear the cost. His own counter-data point is the interesting one: 2026 was the year AI made his work *more* productive while he \"still feel[s] like I'm very much running the ship\" — a narrow Venn overlap (programming yes, judgment and domain work not yet) that he thinks is the actual, sellable product. —",
+  "urls": [
+   "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+  ],
+  "hn": "166/154",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-30 read; SpaceX–Anthropic distillation, Meta's Wang audio, the Claude math refusals, NIST's transition table and Shrooms.md are new today — nothing above repeats a reported item). Sources that worked: HN Algolia API (search_by_date with created_at_i/points windows for 29–30 Dec, plus item/comment endpoints), engadget.com, theverge.com, csrc.nist.gov, arxiv.org, github.com, natesilver.net, gq.com, trinkle23897.github.io, metzdowd.com, adriankrebs.ch, soullessmusic.com, support.withings.com, lawcommentary.com. Blocked this cycle: nytimes.com (JS/adblock wall), washingtonpost.com (timeout), bbc.com (403), nsa.gov (Akamai 403), arstechnica.com (405 human-verification), hn.algolia.com item 51114459 (truncated JSON response), blog.google/anthropic.com news pages served but yielded nothing new beyond items below."
+ },
+ {
+  "date": "2026-12-31",
+  "section": "reported",
+  "index": 10,
+  "headline": "\"Artificial\" is the real Social Network sequel: a cramped 2018 SF apartment, OpenAI Five, and a party that reads as skeevy rather than glamorous (GQ, 30 Dec, HN 80/41)",
+  "company": "GQ",
+  "summary": "A review that makes a useful historical claim about how the film record of this era is being written.",
+  "body": "A review that makes a useful historical claim about how the film record of this era is being written. **Luca Guadagnino's** *Artificial* — **Andrew Garfield** as Sam Altman, **Yura Borisov** as Ilya Sutskever, **Cooper Hoffman** as Greg Brockman — sits in 2018 at the moment the **OpenAI Five** Dota 2 bot beats one of their own coders; the celebration is rendered in slo-mo \"full of dudes in T-shirts and tighty whities\" and one woman, drinking fizzy booze, \"like kids at a sleepover who'd eaten too much candy.\" GQ's verdict is that this, not Aaron Sorkin's **The Social Reckoning** (Jeremy Allen White, Mikey Madison, Jeremy Strong), feels like the spiritual successor to Fincher's film — because neither treats the achievement as glorious. Included because the framing has become the mainstream one: the founding moment is now shot as skeevy, not heroic. —",
+  "urls": [
+   "https://www.gq.com/story/artificial-movie-the-social-network"
+  ],
+  "hn": "80/41",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-30 read; SpaceX–Anthropic distillation, Meta's Wang audio, the Claude math refusals, NIST's transition table and Shrooms.md are new today — nothing above repeats a reported item). Sources that worked: HN Algolia API (search_by_date with created_at_i/points windows for 29–30 Dec, plus item/comment endpoints), engadget.com, theverge.com, csrc.nist.gov, arxiv.org, github.com, natesilver.net, gq.com, trinkle23897.github.io, metzdowd.com, adriankrebs.ch, soullessmusic.com, support.withings.com, lawcommentary.com. Blocked this cycle: nytimes.com (JS/adblock wall), washingtonpost.com (timeout), bbc.com (403), nsa.gov (Akamai 403), arstechnica.com (405 human-verification), hn.algolia.com item 51114459 (truncated JSON response), blog.google/anthropic.com news pages served but yielded nothing new beyond items below."
+ },
+ {
+  "date": "2026-12-31",
+  "section": "reported",
+  "index": 11,
+  "headline": "The \"AI artist\" crash: Spotify's 18 biggest synthetic acts lost 66% of monthly listeners in six months (Soulless Music, 30 Dec, HN 110/125)",
+  "company": "Soulless Music",
+  "summary": "Measured, not asserted: the site recorded monthly listeners for every AI artist in its catalogue on **29 June** and again on **30 December**.",
+  "body": "Measured, not asserted: the site recorded monthly listeners for every AI artist in its catalogue on **29 June** and again on **30 December**. The 18 biggest went from **14.3 million combined to 4.9 million, down 66%** (excluding mikeeysmind, whose audience comes mostly from one AI cover, at 16.0M → 12.7M, −20%). Steepest falls: **V A E L O R A −87%** (1.6M → 218K), **Red Village −81%** (1.3M → 243K), **The Naughty Jukebox −80%** (1.1M → 217K), **Enlly −79%**, **ZionRay −78%** (1.3M → 290K), **Joy Rhodes −74%**, **Lone Star Lyric House −70%**. One riser: **Enlly Blue +30%** (197K → 256K). The timing is the point: AI acts had their biggest chart moments in the final months of 2026 while losing most of their audience. —",
+  "urls": [
+   "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+  ],
+  "hn": "110/125",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-30 read; SpaceX–Anthropic distillation, Meta's Wang audio, the Claude math refusals, NIST's transition table and Shrooms.md are new today — nothing above repeats a reported item). Sources that worked: HN Algolia API (search_by_date with created_at_i/points windows for 29–30 Dec, plus item/comment endpoints), engadget.com, theverge.com, csrc.nist.gov, arxiv.org, github.com, natesilver.net, gq.com, trinkle23897.github.io, metzdowd.com, adriankrebs.ch, soullessmusic.com, support.withings.com, lawcommentary.com. Blocked this cycle: nytimes.com (JS/adblock wall), washingtonpost.com (timeout), bbc.com (403), nsa.gov (Akamai 403), arstechnica.com (405 human-verification), hn.algolia.com item 51114459 (truncated JSON response), blog.google/anthropic.com news pages served but yielded nothing new beyond items below."
  }
 ]
