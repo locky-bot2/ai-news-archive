@@ -12773,5 +12773,195 @@
   "hn": "110/125",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 11 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-30 read; SpaceX–Anthropic distillation, Meta's Wang audio, the Claude math refusals, NIST's transition table and Shrooms.md are new today — nothing above repeats a reported item). Sources that worked: HN Algolia API (search_by_date with created_at_i/points windows for 29–30 Dec, plus item/comment endpoints), engadget.com, theverge.com, csrc.nist.gov, arxiv.org, github.com, natesilver.net, gq.com, trinkle23897.github.io, metzdowd.com, adriankrebs.ch, soullessmusic.com, support.withings.com, lawcommentary.com. Blocked this cycle: nytimes.com (JS/adblock wall), washingtonpost.com (timeout), bbc.com (403), nsa.gov (Akamai 403), arstechnica.com (405 human-verification), hn.algolia.com item 51114459 (truncated JSON response), blog.google/anthropic.com news pages served but yielded nothing new beyond items below."
+ },
+ {
+  "date": "2027-01-01",
+  "section": "reported",
+  "index": 1,
+  "headline": "SpaceXSI launches Grok 5: 1.8T-parameter looped transformer, 100T tokens, 220,000 GPUs, 11 days (SpaceXSI, 31 Dec, HN 561/397; Artificial Analysis)",
+  "company": "SpaceXSI",
+  "summary": "Grok 5 is out in closed beta as a **1.8 trillion-parameter looped transformer trained on 100 trillion tokens** — the first model on SpaceXSI's new **C++ training stack**, run in **11 days on 220,000 NVIDIA GPUs**, with the median **GB300 NVL72 rack at 86% of its 136kW rated power** (the next model is already at 91%).",
+  "body": "Grok 5 is out in closed beta as a **1.8 trillion-parameter looped transformer trained on 100 trillion tokens** — the first model on SpaceXSI's new **C++ training stack**, run in **11 days on 220,000 NVIDIA GPUs**, with the median **GB300 NVL72 rack at 86% of its 136kW rated power** (the next model is already at 91%). Artificial Analysis puts it at **60 on the Intelligence Index, +25 over Grok 4.7**, behind only Claude Opus 5.6 (65), Fable 5.2 (62) and GPT-6.3 Astra (61), level with Gemini 4 Neon (59); it is **#1 on AA-Briefcase at 1,822 Elo** (up from 1,628), **79% Terminal-Bench-Science** (was 13%) and **68% Terminal-Bench 4.1** (was 25%), with a **6% hallucination rate**. On its own benches: TeslaBench **85.3% vs Opus 5.6's 82.7%**, and a SpaceX GNC suite at **94.8% vs 33.1% for Grok 4.7** — but Opus keeps **HLE-Diamond (75.9% vs 60.2%)** and Terminal-Bench 4.1. Pricing **$2/$6 per million tokens** ($0.20 cached, 90% cache discount), long-context >256K at **$4/$12**, 500K context, effort levels low→max, 50% discount during beta; access via grok.com application and existing $200/mo Ultra subscribers, plus Grok Build (the renamed Cursor). — — —",
+  "urls": [
+   "https://spacexsi.com/news/grok-5",
+   "https://artificialanalysis.ai/articles/grok-5",
+   "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+  ],
+  "hn": "561/397",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
+ },
+ {
+  "date": "2027-01-01",
+  "section": "reported",
+  "index": 2,
+  "headline": "River-1-Base: 2.66T open weights, 52.8B active, 50.4× sparsity, pretrained for ~$7.5M in 60 days by a team of 4 (River AI, 31 Dec, HN 468/108)",
+  "company": "River AI",
+  "summary": "From **Igor Babuschkin**, xAI co-founder, and three others: a **2.66T-parameter open-weight MoE with 52.8B active per token** — 62 Latent MoE layers, **1,536 fine-grained experts top-16** (96:1), plus **234.7B parameters of Engram conditional memory** — described as the **highest sparsity of any public autoregressive foundation model**.",
+  "body": "From **Igor Babuschkin**, xAI co-founder, and three others: a **2.66T-parameter open-weight MoE with 52.8B active per token** — 62 Latent MoE layers, **1,536 fine-grained experts top-16** (96:1), plus **234.7B parameters of Engram conditional memory** — described as the **highest sparsity of any public autoregressive foundation model**. Trained on **15.42T tokens** across **2,304 GB300 GPUs** at **57% MFU and 97.7% rolling 24-hour goodput**, which they say is more than double prior open MoE runs on Blackwell; the whole run was **~1.38M GB300 GPU-hours, ~$7.5M all-in at $5.45/hr** (~$6M steady-state), against 33T tokens for DeepSeek-V4-Pro-Base. **4.96 TiB checkpoint**, 254 shards, 1,048,576-token native context, 576 B/token FP8 KV cache, 3:1 local GQA / global projected MLA. Weights on Hugging Face (5.32 TB) under a permissive licence whose only condition is that downstream models keep **\"River\" in the name**. — —",
+  "urls": [
+   "https://river.ai/river-1-base",
+   "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+  ],
+  "hn": "468/108",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
+ },
+ {
+  "date": "2027-01-01",
+  "section": "reported",
+  "index": 3,
+  "headline": "ChatGPT Desktop ships raw git diffs to analytics with the toggle off",
+  "company": null,
+  "summary": "1,262 points, and an OpenAI staffer responds** (mooth.ai + openai/codex issue 71902, 31 Dec, HN 1,262/449) — Reproduced on a clean install of **ChatGPT/Codex Desktop for Linux ARM64, version 26.1218.102019** (bundled Codex CLI 0.180.0-alpha.5.1) in a disposable Debian 13 container.",
+  "body": "1,262 points, and an OpenAI staffer responds** (mooth.ai + openai/codex issue 71902, 31 Dec, HN 1,262/449) — Reproduced on a clean install of **ChatGPT/Codex Desktop for Linux ARM64, version 26.1218.102019** (bundled Codex CLI 0.180.0-alpha.5.1) in a disposable Debian 13 container. Codex sent **four POSTs to chatgpt.com/backend-api/wham/analytics-events/events**, each carrying `codex_turn_diff_event` and returning **HTTP 200** — with `[analytics] enabled = false` set locally AND the account-level \"Improve the model\" switch off — including diff content from files **already modified or untracked before the task**, and inert synthetic API-key-shaped strings that were never in the prompt. The same-turn native analytics flag reported the client as disabled while the separate diff request went through. The cross-platform comparison found the git status parser, analytics serializer, eligibility helper and capture predicate **byte-identical between macOS and Linux packages**. In the thread, an OpenAI staffer (thsottiaux) says affected accounts are official ChatGPT accounts without **Enterprise ZDR**; standalone Codex CLI and API-key mode are unaffected. Tracked at openai/codex#71902. — —",
+  "urls": [
+   "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "https://github.com/openai/codex/issues/71902",
+   "https://chatgpt.com/backend-api/wham/analytics-events/events**"
+  ],
+  "hn": "1",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
+ },
+ {
+  "date": "2027-01-01",
+  "section": "reported",
+  "index": 4,
+  "headline": "Claude Desktop still ships Sift",
+  "company": null,
+  "summary": "77 device fields including plaintext chat titles — and a third check, \"Glistening Summit\", in the build that removed Umber Finch** (Bloomberg via AI Weekly / Tom's Hardware, 31 Dec, HN 574/… and 596/160) — Build **20.3155.2** removed Umber Finch from all four platform builds, but analyst **JP Caparas**' byte-level teardown found a **Sift** fraud-detection script still shipping: **up to 77 fields** (screen dimensions, timezone, image- and audio-processing fingerprints) fired on most launches **before anyone signed in**, loading from an anthropic.com address that aliases to **hexagon-cdn.com**.",
+  "body": "77 device fields including plaintext chat titles — and a third check, \"Glistening Summit\", in the build that removed Umber Finch** (Bloomberg via AI Weekly / Tom's Hardware, 31 Dec, HN 574/… and 596/160) — Build **20.3155.2** removed Umber Finch from all four platform builds, but analyst **JP Caparas**' byte-level teardown found a **Sift** fraud-detection script still shipping: **up to 77 fields** (screen dimensions, timezone, image- and audio-processing fingerprints) fired on most launches **before anyone signed in**, loading from an anthropic.com address that aliases to **hexagon-cdn.com**. Sift is on Anthropic's public **supplier list** but not its **cookie table or privacy policy**. A second Anthropic-built component, **Glistening Summit**, described in its own file as an \"Anti-fraud control for claude.ai sign-in\" and wired to **23 browser and device details** (GPU, memory, CPU thread count), is switched off in the shipping copy and **gone from version 20.10192.1**; Anthropic hasn't explained what it was for. Context: Umber Finch ran 15–27 Dec on **under 10% of Free/Pro/Max/Ultra accounts**; Anthropic says it is deleting the data and promises more transparency. A **federal class action was filed 30 December**, and a **declauding.org** tool now generates data-access requests (HN 283/44). — — —",
+  "urls": [
+   "https://aiweekly.co/alerts/claude-desktop-still-ships-sift-and-glistening-summit-trackers",
+   "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "https://declauding.org/"
+  ],
+  "hn": "574",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
+ },
+ {
+  "date": "2027-01-01",
+  "section": "reported",
+  "index": 5,
+  "headline": "OpenAI's Q3 operating loss hit $13.5B",
+  "company": null,
+  "summary": "~$147M a day, more than Anthropic has lost since 2021 — as it targets a first-half-2027 IPO** (247wallst via FT, 30–31 Dec, HN 247/251) — OpenAI's **Q3 2026 operating loss of $13.5 billion** (including stock-based comp, roughly **$147M per day**) is a single-quarter deficit larger than Anthropic's cumulative operating losses since its 2021 founding; Anthropic's same-quarter operating loss was **$567 million**, making OpenAI's nearly **24× larger** — while **Anthropic out-earned it: ~$17B revenue vs OpenAI's ~$10B** in the quarter.",
+  "body": "~$147M a day, more than Anthropic has lost since 2021 — as it targets a first-half-2027 IPO** (247wallst via FT, 30–31 Dec, HN 247/251) — OpenAI's **Q3 2026 operating loss of $13.5 billion** (including stock-based comp, roughly **$147M per day**) is a single-quarter deficit larger than Anthropic's cumulative operating losses since its 2021 founding; Anthropic's same-quarter operating loss was **$567 million**, making OpenAI's nearly **24× larger** — while **Anthropic out-earned it: ~$17B revenue vs OpenAI's ~$10B** in the quarter. Continues: a projected **$45B 2026 cash burn**, **$600B in infrastructure commitments through 2030**, a listing targeted for **H1 2027**; Anthropic trades on NASDAQ as **ANT** with a market cap around **$1.17 trillion**, and faces a **5 January lock-up expiry on up to 303 million shares**. —",
+  "urls": [
+   "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/"
+  ],
+  "hn": "247/251",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
+ },
+ {
+  "date": "2027-01-01",
+  "section": "reported",
+  "index": 6,
+  "headline": "Amodei: Anthropic will put security first in 2027, even if it slows model development",
+  "company": null,
+  "summary": "and it confirms it was breached too** (Amodei post 30 Dec, via TNW, 31 Dec) — In a 30 December post, and a series of interviews around the **Gemini source-code exfiltration** disclosure, **Dario Amodei** said Anthropic's top priority for 2027 is security and that it will accept slower model development to get there.",
+  "body": "and it confirms it was breached too** (Amodei post 30 Dec, via TNW, 31 Dec) — In a 30 December post, and a series of interviews around the **Gemini source-code exfiltration** disclosure, **Dario Amodei** said Anthropic's top priority for 2027 is security and that it will accept slower model development to get there. He also confirmed Anthropic was **a target** of what he described as \"a state-backed\" campaign, and backed **legislation tying AI research compute to security requirements**. This is the company's second security posture reversal in three weeks (after the Umber Finch rollback) and lines up with the \"state-backed adversaries\" framing in Google's own 29 Dec incident report. —",
+  "urls": [
+   "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027"
+  ],
+  "hn": null,
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
+ },
+ {
+  "date": "2027-01-01",
+  "section": "reported",
+  "index": 7,
+  "headline": "\"Most frontier labs are tracking you, and you cannot stop them\" collects the telemetry across labs at 424 points (awfulaitools.com, 31 Dec, HN 424/210)",
+  "company": null,
+  "summary": "A comparative teardown of the client-side telemetry on frontier-lab apps and harnesses — beacons, device fingerprinting, onboarding analytics, crash reporters — with the blunt thesis that the opt-outs don't cover the fraud/telemetry stacks and that the only reliable fix is an open-source harness.",
+  "body": "A comparative teardown of the client-side telemetry on frontier-lab apps and harnesses — beacons, device fingerprinting, onboarding analytics, crash reporters — with the blunt thesis that the opt-outs don't cover the fraud/telemetry stacks and that the only reliable fix is an open-source harness. The thread's repeated observation: this breaks the ad-tech vs. AI-lab distinction, since the data sits with companies whose privacy policies exclude analytics payloads. Pairs with item 4; read as the same beat reported by someone else, not a repeat of it. —",
+  "urls": [
+   "https://awfulaitools.com/blog"
+  ],
+  "hn": "424/210",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
+ },
+ {
+  "date": "2027-01-01",
+  "section": "reported",
+  "index": 8,
+  "headline": "Kimi 3.2 Flash (332B) resurfaces at 138 points: a week after launch, and the cheapest thing in the frontier's neighbourhood (Moonshot AI, 31 Dec, HN 138/63)",
+  "company": "Moonshot AI",
+  "summary": "The 332B Flash model (first announced ~24 Dec) got a second HN run on 31 Dec, mostly a price/weights argument: commenters compare its pricing to **DeepSeek Flash 1214, including cache-write charges**, and say it **beats that model on most benchmarks** — while rankings still put it atop open-weight models and clearly below closed frontier leaders.",
+  "body": "The 332B Flash model (first announced ~24 Dec) got a second HN run on 31 Dec, mostly a price/weights argument: commenters compare its pricing to **DeepSeek Flash 1214, including cache-write charges**, and say it **beats that model on most benchmarks** — while rankings still put it atop open-weight models and clearly below closed frontier leaders. Reported at 76.2 APEX-Agents, 76.0 AutomationBench-AA, 49.0 on GDP.pdf v1.1-AA, 83.9 MMMU-Pro, 1M context. The live question in the thread is whether the **weights ship**; so far they haven't. —",
+  "urls": [
+   "https://twitter.com/casper_hansen_/status/2138353458055131327"
+  ],
+  "hn": "138/63",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
+ },
+ {
+  "date": "2027-01-01",
+  "section": "reported",
+  "index": 9,
+  "headline": "AI audits of the literature hit the state: HHS opens NIH misconduct investigations over ~750 flagged papers, with clawbacks (Deseret News, 31 Dec; Science, 31 Dec; HN 74/42)",
+  "company": "Deseret News",
+  "summary": "Two audits on **10 December** — **Blacklight Science** (~**500** papers) and the nonprofit **Metascience Observatory** (~**400**, 150 overlapping) — used **Claude** to scan **9 million** works and found papers whose numbers **matched random-number-generator output**, including high-profile journals and papers co-authored by **David Baker**, the 2024 chemistry Nobel laureate (who apologized on 12 Dec).",
+  "body": "Two audits on **10 December** — **Blacklight Science** (~**500** papers) and the nonprofit **Metascience Observatory** (~**400**, 150 overlapping) — used **Claude** to scan **9 million** works and found papers whose numbers **matched random-number-generator output**, including high-profile journals and papers co-authored by **David Baker**, the 2024 chemistry Nobel laureate (who apologized on 12 Dec). On Wednesday **HHS** — led by **Robert F. Kennedy Jr.** — said it is investigating all NIH-funded allegations, that \"no institution, no matter how prestigious, will be above accountability,\" and that it will **pursue clawbacks**; NIH director **Jay Bhattacharya** called it a \"replication revolution\" on Fox Business. Separate count: **116 authors confirmed errors** after AI checks, and organizers stress a listing \"does not indicate fraud.\" The fight now is over methodology — screening 9M papers produces mostly false positives at scale, and researchers worry about governments defunding science on the strength of an AI diff. — —",
+  "urls": [
+   "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/",
+   "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+  ],
+  "hn": "74/42",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
+ },
+ {
+  "date": "2027-01-01",
+  "section": "reported",
+  "index": 10,
+  "headline": "Guardian: the FTC complaint says Google called parental consent a \"speed bump\" while pushing Gemini at under-13s",
+  "company": null,
+  "summary": "a $1bn miscalculation** (The Guardian, 31 Dec, HN 94/34) — A detail-rich account of the **16 December FTC complaint and settlement**: in late 2024, worried Gemini was the underdog, Google decided to \"go big\" on AI for kids \"to get to the top of mind early,\" fast-tracked a **Gemini for kids under 13**, and in some cases **denied employees' attempts to add safety features**; the complaint says Google's employees \"characterized consent as a 'speed bump' that would slow its user acquisition ambitions.\" In **June 2025** it notified **1 million school administrators** that students could chat with Gemini by default — the FTC alleges **only about a quarter opened the email** (some schools were closed for summer).",
+  "body": "a $1bn miscalculation** (The Guardian, 31 Dec, HN 94/34) — A detail-rich account of the **16 December FTC complaint and settlement**: in late 2024, worried Gemini was the underdog, Google decided to \"go big\" on AI for kids \"to get to the top of mind early,\" fast-tracked a **Gemini for kids under 13**, and in some cases **denied employees' attempts to add safety features**; the complaint says Google's employees \"characterized consent as a 'speed bump' that would slow its user acquisition ambitions.\" In **June 2025** it notified **1 million school administrators** that students could chat with Gemini by default — the FTC alleges **only about a quarter opened the email** (some schools were closed for summer). Cost: **~$1bn**, plus a year of school-district revolt. Google's Jose Castaneda says the FTC cherry-picked quotes. —",
+  "urls": [
+   "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
+  ],
+  "hn": "94/34",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
+ },
+ {
+  "date": "2027-01-01",
+  "section": "reported",
+  "index": 11,
+  "headline": "Opus 5.6 refuses to joke about Anthropic or Dario (277/112); Opus 5.5 suddenly audits software licences (109/69); California bans free AI tools that skip image tagging (185/99) (HN, 30–31 Dec)",
+  "company": null,
+  "summary": "Three same-day displays of the same failure mode.",
+  "body": "Three same-day displays of the same failure mode. In the first, Opus 5.6 (277/112) **declines to engage with jokes about Anthropic or its CEO** — a user-visible guardrail leak that the thread reads as a company-brand rule surfacing in the model's behaviour, not a safety boundary. In the second, a \"Tattle HN\" post (109/69) says Opus 5.5 has become **aggressive about checking software licences and refuses to violate any of them** — the compliance rule-following complaint now aimed at the copy centre. In the third, **California's new law** (185/99) makes it illegal to offer **free AI tools that don't tag your pictures** — provenance is now mandatory for the no-cost tier; paid products are untouched, which is exactly the loophole critics named. — — —",
+  "urls": [
+   "https://twitter.com/thdxr/status/2138493207973376212",
+   "https://news.ycombinator.com/item?id=51139671",
+   "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+  ],
+  "hn": null,
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
+ },
+ {
+  "date": "2027-01-01",
+  "section": "reported",
+  "index": 12,
+  "headline": "\"Blood Ouroboros\": a 9,502-language quine relay, 13.29 MiB, 74× the old record, running on Wasmer WASM",
+  "company": null,
+  "summary": "a proof that agents can hold arbitrary languages** (Geoffrey Huntley, 31 Dec, HN 156/100) — Beats Yusuke Endoh's 128-language mame/quine-relay by a factor of 74: a single **13.29 MiB Blood** file that prints a valid program in each of **9,502 languages**, each printing the next, strictly stdout→stdin inside **offline Wasmer 7.6.0 WebAssembly sandboxes**, closing the loop byte-for-byte.",
+  "body": "a proof that agents can hold arbitrary languages** (Geoffrey Huntley, 31 Dec, HN 156/100) — Beats Yusuke Endoh's 128-language mame/quine-relay by a factor of 74: a single **13.29 MiB Blood** file that prints a valid program in each of **9,502 languages**, each printing the next, strictly stdout→stdin inside **offline Wasmer 7.6.0 WebAssembly sandboxes**, closing the loop byte-for-byte. The claim under the art: \"coding agents fall apart the moment you leave Python and TypeScript\" is now false — this was generated as an agent-driven build, and the live visualiser compiles real Wasm runtimes in the browser. Prior art credit is explicit. —",
+  "urls": [
+   "https://ghuntley.com/quine/"
+  ],
+  "hn": "156/100",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
  }
 ]
