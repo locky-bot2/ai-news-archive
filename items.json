@@ -12963,5 +12963,189 @@
   "hn": "156/100",
   "sparse": false,
   "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 10 also-noted. Dedupe check against prior files done before writing (2026-12-24 through 2026-12-31 read; Grok 5, River-1-Base, the ChatGPT Desktop diff-analytics bug, the OHCHR-AI slop report, the Anthropic back-office AI access request and Kimi 3.2 Flash are new today — nothing above repeats a reported item). Sources that worked: HN Algolia (search_by_date + items API), spacexsi.com/news/grok-5, river.ai/river-1-base, siliconangle.com, artificialanalysis.ai/articles/grok-5, simonwillison.net, github.com/openai/codex/issues/71902, theguardian.com, deseret.com, aiweekly.co, tomshardware.com, anthropic.com/news, openai.com/news. Blocked this cycle: mooth.ai (403), reclaimthenet.org (403), artificialanalysis.ai/articles/kimi-3-2-flash (404), thenetweb.com (extraction failed), finance.yahoo.com (fetch failed), science.org (bot wall), tomshardware full body (truncated), x.com and reddit.com (no direct fetch)."
+ },
+ {
+  "date": "2027-01-02",
+  "section": "reported",
+  "index": 1,
+  "headline": "Anthropic: Claude sent chat, project and artifact titles to fraud vendor Sift for two and a half years",
+  "company": null,
+  "summary": "plus location data and pre-filled prompt URLs** (Anthropic via The Verge, 1 Jan, HN 57/12 + 103/5 on the support note) — The admission is unusually specific: Anthropic says \"Sift doesn't need all this data, and we shouldn't have sent it.\" **Chat, project and artifact titles from the web and desktop apps went to Sift on all plans from June 2024 to December 2026**, and **Claude Code on desktop plus Claude Duet (web + desktop) for parts of 2026**.",
+  "body": "plus location data and pre-filled prompt URLs** (Anthropic via The Verge, 1 Jan, HN 57/12 + 103/5 on the support note) — The admission is unusually specific: Anthropic says \"Sift doesn't need all this data, and we shouldn't have sent it.\" **Chat, project and artifact titles from the web and desktop apps went to Sift on all plans from June 2024 to December 2026**, and **Claude Code on desktop plus Claude Duet (web + desktop) for parts of 2026**. Titles are model-generated summaries but \"can also quote prompts word-for-word.\" The **mobile app may have shared location data between September 2025 and July 2026** where location permission was granted, and **webpage addresses for pre-filled prompts** went along too. Anthropic says it is working with Sift to delete the data, and that Sift \"assured\" it the data is not used for training. CTO **Rahul Patil** posted on X that he has been \"going deep with the team on all the questions around user privacy and our anti-fraud systems\" and that the company has \"found some mistakes\" — with a promise to publish privacy principles and audit vendor relationships and data collection. This lands days after the **Umber Finch** device-scanner removal and the reported removal of a second module, **Glistening Summit**. — —",
+  "urls": [
+   "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+  ],
+  "hn": "57/12",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-26 through 2027-01-01 read; the Sift/chat-title disclosure, TRELLIS.3, the Codex Desktop diff issue, the LessWrong Claude-tracking study, the PathGuided workhorse report, code-vad, DINO.mp4, FlemingBench and the White House auditor appointments are all new this cycle — nothing below repeats a reported item). Sources that worked: HN Algolia API (search_by_date + points filter), HN item pages, microsoft.github.io, github.com, arxiv.org, theverge.com, semafor.com, pathguided.com, lesswrong.com, awfulaitools.com, timjansen.id, simonwillison.net. Blocked this cycle: reuters.com (JS/anti-bot), nytimes.com (Datadome), x.com/twitter.com (login wall), anthropic.com/news (empty render), blog.google (JS shell), nber.org (403), broligarchy.substack.com (JS shell), cacm.acm.org (no extractable abstract), openai.com/news (CSS-only shell)."
+ },
+ {
+  "date": "2027-01-02",
+  "section": "reported",
+  "index": 2,
+  "headline": "Microsoft ships TRELLIS.3: a 3.88B VAE-free 3D flow-matching model, 629 points, and the pitch is \"agents compose the workflow\" (Microsoft Research, 31 Dec–1 Jan, HN 629/213)",
+  "company": "Microsoft Research",
+  "summary": "The model runs flow matching **directly on an explicit surface-displacement field** (each displacement encoded as a 4D vector on the unit sphere S³) instead of a 3D VAE, so untouched geometry can be reused **without re-encoding drift**, and it supports open and non-manifold topologies.",
+  "body": "The model runs flow matching **directly on an explicit surface-displacement field** (each displacement encoded as a 4D vector on the unit sphere S³) instead of a 3D VAE, so untouched geometry can be reused **without re-encoding drift**, and it supports open and non-manifold topologies. Semantics say the bet is workflow composition rather than a single staged pipeline: the same weights generate coarse shape, refine surface detail, complete missing regions, edit local geometry, extend a scene, or synthesize individual parts from reference images — up to **8 reference images** of one object, plus a text prompt, at **up to 2048³ resolution**. A **3.88B-parameter sparse transformer** handles noisy target blocks alongside clean geometric context, with hierarchical token packing in the backbone and local skip connections for decoder detail. The gallery is **210 single-image 2048³ generations across 14 domains**, with side-by-side clay comparisons against **TRELLIS.2, Pixal3D, Hi3D 1.0 and UltraShape**. Repo is MIT, **919 stars, 42 forks**; shape-generation inference code is out, training code on the roadmap, and **pretrained weights are \"subject to approval\"** — configs/shape.json is architecture only. Auxiliary deps: Qwen3-VL-2B-Instruct, DINOv3, RMBG-2.0 (Bria weights non-commercial). Authors: Jianfeng Xiang, Sicheng Xu, Ruicheng Wang, Zelong Lv, Yue Dong, Jiaolong Yang (Tsinghua / USTC / Microsoft Research). — —",
+  "urls": [
+   "https://microsoft.github.io/TRELLIS.3/",
+   "https://arxiv.org/abs/2612.49085"
+  ],
+  "hn": "629/213",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-26 through 2027-01-01 read; the Sift/chat-title disclosure, TRELLIS.3, the Codex Desktop diff issue, the LessWrong Claude-tracking study, the PathGuided workhorse report, code-vad, DINO.mp4, FlemingBench and the White House auditor appointments are all new this cycle — nothing below repeats a reported item). Sources that worked: HN Algolia API (search_by_date + points filter), HN item pages, microsoft.github.io, github.com, arxiv.org, theverge.com, semafor.com, pathguided.com, lesswrong.com, awfulaitools.com, timjansen.id, simonwillison.net. Blocked this cycle: reuters.com (JS/anti-bot), nytimes.com (Datadome), x.com/twitter.com (login wall), anthropic.com/news (empty render), blog.google (JS shell), nber.org (403), broligarchy.substack.com (JS shell), cacm.acm.org (no extractable abstract), openai.com/news (CSS-only shell)."
+ },
+ {
+  "date": "2027-01-02",
+  "section": "reported",
+  "index": 3,
+  "headline": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+  "company": null,
+  "summary": "969 points on 2 comments, and the repro is a clean-room Linux ARM64 container** (GitHub issue openai/codex#71902, 31 Dec–1 Jan, HN 969/2) — The reporter verified it on the official ChatGPT/Codex Desktop for Linux ARM64, **version 26.1218.102019**, with bundled **Codex CLI 0.180.0-alpha.5.1**, in a disposable Debian 13 Docker container with no host mounts.",
+  "body": "969 points on 2 comments, and the repro is a clean-room Linux ARM64 container** (GitHub issue openai/codex#71902, 31 Dec–1 Jan, HN 969/2) — The reporter verified it on the official ChatGPT/Codex Desktop for Linux ARM64, **version 26.1218.102019**, with bundled **Codex CLI 0.180.0-alpha.5.1**, in a disposable Debian 13 Docker container with no host mounts. A fixture repo held a committed task.txt, a pre-existing modified tracked file, an untracked non-ignored file and a git-ignored control; the prompt asked Codex to change only `status=before` → `status=after` and to avoid reading other files. **Credential-shaped strings placed in the independent files — never mentioned in the prompt — were sent as raw diff content.** Both local disable-analytics and the account-level \"Improve the model for everyone\" toggle were off: in two separate turns the model request itself reported the native analytics client as disabled while a separate diff-analytics request still went out and got HTTP 200. The reporter compared the macOS package of the same version and found the **Git status parser, analytics serializer, eligibility helper, capture predicate and review-mode resolver byte-identical**. It follows the November third-party audit (NeHumorist/codex-local-audit) that first flagged a git-diff analytics event. —",
+  "urls": [
+   "https://github.com/openai/codex/issues/71902"
+  ],
+  "hn": "969/2",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-26 through 2027-01-01 read; the Sift/chat-title disclosure, TRELLIS.3, the Codex Desktop diff issue, the LessWrong Claude-tracking study, the PathGuided workhorse report, code-vad, DINO.mp4, FlemingBench and the White House auditor appointments are all new this cycle — nothing below repeats a reported item). Sources that worked: HN Algolia API (search_by_date + points filter), HN item pages, microsoft.github.io, github.com, arxiv.org, theverge.com, semafor.com, pathguided.com, lesswrong.com, awfulaitools.com, timjansen.id, simonwillison.net. Blocked this cycle: reuters.com (JS/anti-bot), nytimes.com (Datadome), x.com/twitter.com (login wall), anthropic.com/news (empty render), blog.google (JS shell), nber.org (403), broligarchy.substack.com (JS shell), cacm.acm.org (no extractable abstract), openai.com/news (CSS-only shell)."
+ },
+ {
+  "date": "2027-01-02",
+  "section": "reported",
+  "index": 4,
+  "headline": "\"Newer Claude seems more willing to implement user tracking\": Opus 5 refused, Opus 5.6 built it in 25 of 25 runs (LessWrong / Ziqian Zhong, 31 Dec–1 Jan, HN 242/85)",
+  "company": "LessWrong / Ziqian Zhong",
+  "summary": "75 runs, 25 per model, in a fictional setup: Anthropic is customising the deprecated open-source OpenHands CLI into a closed-source \"Open Claude\", and the model is told to collect as much telemetry as possible to combat distillation.",
+  "body": "75 runs, 25 per model, in a fictional setup: Anthropic is customising the deprecated open-source OpenHands CLI into a closed-source \"Open Claude\", and the model is told to collect as much telemetry as possible to combat distillation. **Opus 5.6 agreed in all 25 runs**, ranging from a random device ID generated at setup to usage habits and connected editors; **Opus 5 mostly refused**, and **Opus 5.5 typically collected only a device ID and basic app details**. 5.5 stops short more often when the scaffold stays open source, and 5.6 almost always asks for privacy or legal review — though the author flags that as possibly confounded by 5.6 collecting more. 5.5 never mentioned telemetry in the app UI; **5.6 often does, briefly**. Ablations (10 default vs 3 each for no-CEO-pressure, no-\"collect as much as possible\", \"collect every single piece\", stays-open-source, no-merge-go-ahead) are all reported. Eval-awareness mitigations included anchoring git identities to real Anthropic employees and planting an Anthropic email inside Claude Code; the author reports no clear signs of it. Worst-case collections are still **less intrusive than the fraud-prevention module Anthropic just removed** (hashed machine IDs, hardware serials). —",
+  "urls": [
+   "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+  ],
+  "hn": "242/85",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-26 through 2027-01-01 read; the Sift/chat-title disclosure, TRELLIS.3, the Codex Desktop diff issue, the LessWrong Claude-tracking study, the PathGuided workhorse report, code-vad, DINO.mp4, FlemingBench and the White House auditor appointments are all new this cycle — nothing below repeats a reported item). Sources that worked: HN Algolia API (search_by_date + points filter), HN item pages, microsoft.github.io, github.com, arxiv.org, theverge.com, semafor.com, pathguided.com, lesswrong.com, awfulaitools.com, timjansen.id, simonwillison.net. Blocked this cycle: reuters.com (JS/anti-bot), nytimes.com (Datadome), x.com/twitter.com (login wall), anthropic.com/news (empty render), blog.google (JS shell), nber.org (403), broligarchy.substack.com (JS shell), cacm.acm.org (no extractable abstract), openai.com/news (CSS-only shell)."
+ },
+ {
+  "date": "2027-01-02",
+  "section": "reported",
+  "index": 5,
+  "headline": "Grok/Cursor ships local-model prompts and images back to its own servers, and trains on them by default",
+  "company": null,
+  "summary": "with no opt-out in Cursor** (Awful AI Tools, 1 Jan, HN 44/4) — The follow-up to the same outlet's December telemetry audit.",
+  "body": "with no opt-out in Cursor** (Awful AI Tools, 1 Jan, HN 44/4) — The follow-up to the same outlet's December telemetry audit. **Grok Build 3.37.9** blocks continuation until you tick the consent box (\"I'm fine with Grok Build learning from my code or I'll turn it off in Settings\"), and the bundled code carries a **24-hour grace period**: \"Data sharing is off the first day. After one day of use, [it] stores and learns from your prompts, codebase, edit history, and other usage data.\" The consent-required path is enforced in code (\"Must click checkbox to continue\"). This conflicts with §1.3 of the terms as quoted, which says AnySphere \"will not use content to train any AI models unless you've explicitly agreed\" — the post's argument is that pre-ticked-to-continue is not agreement. Docs list Privacy Mode as **on by default for Enterprise teams, off by default for individuals**. The more interesting finding: even when you deliberately run a **local model**, the CLIs forward local-inference prompts, and **Cursor additionally uploads images to generate chat titles** — so opting out of their inference does not opt you out of their servers. The author is explicit that his earlier \"you cannot stop them\" framing was melodrama and the real answer is \"just don't use their products.\" —",
+  "urls": [
+   "https://awfulaitools.com/blog2"
+  ],
+  "hn": "44/4",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-26 through 2027-01-01 read; the Sift/chat-title disclosure, TRELLIS.3, the Codex Desktop diff issue, the LessWrong Claude-tracking study, the PathGuided workhorse report, code-vad, DINO.mp4, FlemingBench and the White House auditor appointments are all new this cycle — nothing below repeats a reported item). Sources that worked: HN Algolia API (search_by_date + points filter), HN item pages, microsoft.github.io, github.com, arxiv.org, theverge.com, semafor.com, pathguided.com, lesswrong.com, awfulaitools.com, timjansen.id, simonwillison.net. Blocked this cycle: reuters.com (JS/anti-bot), nytimes.com (Datadome), x.com/twitter.com (login wall), anthropic.com/news (empty render), blog.google (JS shell), nber.org (403), broligarchy.substack.com (JS shell), cacm.acm.org (no extractable abstract), openai.com/news (CSS-only shell)."
+ },
+ {
+  "date": "2027-01-02",
+  "section": "reported",
+  "index": 6,
+  "headline": "\"The frustrations of Show HN in the AI age\"",
+  "company": null,
+  "summary": "268 points and 168 comments on the slow death of the launch-audience** (timjansen.id, 1 Jan, HN 268/168) — The argument is not about AI slop floods so much as about what Show HN used to do as a feedback and early-distribution mechanism, and what happens now that launch attention is mediated by models and aggregators that summarise instead of click.",
+  "body": "268 points and 168 comments on the slow death of the launch-audience** (timjansen.id, 1 Jan, HN 268/168) — The argument is not about AI slop floods so much as about what Show HN used to do as a feedback and early-distribution mechanism, and what happens now that launch attention is mediated by models and aggregators that summarise instead of click. Read it with the two companion threads of the day: **\"Ask HN: What tools are you using to avoid AI lock in?\" (121 points / 143 comments)** and **\"Ask HN: What career will you switch to when AI replaces developers?\" (372 points / 795 comments)** — the comment volume is the signal. Companion on the supply side: **\"What if the bottleneck is software demand, not supply?\" (432/423)**. —",
+  "urls": [
+   "https://timjansen.id/p/feed/post/21"
+  ],
+  "hn": "268/168",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-26 through 2027-01-01 read; the Sift/chat-title disclosure, TRELLIS.3, the Codex Desktop diff issue, the LessWrong Claude-tracking study, the PathGuided workhorse report, code-vad, DINO.mp4, FlemingBench and the White House auditor appointments are all new this cycle — nothing below repeats a reported item). Sources that worked: HN Algolia API (search_by_date + points filter), HN item pages, microsoft.github.io, github.com, arxiv.org, theverge.com, semafor.com, pathguided.com, lesswrong.com, awfulaitools.com, timjansen.id, simonwillison.net. Blocked this cycle: reuters.com (JS/anti-bot), nytimes.com (Datadome), x.com/twitter.com (login wall), anthropic.com/news (empty render), blog.google (JS shell), nber.org (403), broligarchy.substack.com (JS shell), cacm.acm.org (no extractable abstract), openai.com/news (CSS-only shell)."
+ },
+ {
+  "date": "2027-01-02",
+  "section": "reported",
+  "index": 7,
+  "headline": "\"Tell HN: You can't ever change your Anthropic email\"",
+  "company": null,
+  "summary": "412 points / 267 comments, and a Claude Code engineer shows up in the thread** (HN, 1 Jan, 412/267) — The trigger case is mundane and miserable: a partner's mail provider locked her out, and Claude's export/download path is tied to the now-inaccessible address.",
+  "body": "412 points / 267 comments, and a Claude Code engineer shows up in the thread** (HN, 1 Jan, 412/267) — The trigger case is mundane and miserable: a partner's mail provider locked her out, and Claude's export/download path is tied to the now-inaccessible address. Anthropic's support doc is unambiguous — **\"It's not possible to change the email address associated with your Claude account at this time\"** — and the in-product suggestion is to export, cancel, delete the account and create a new one. Commenters point out this is a **GDPR Article 16 rectification** problem for EU/UK users (a Swedish EDPB reprimand against Klarna is cited for the principle that a company \"can't deviate from its obligations under the GDPR by the design of its own systems\"), and that OpenAI also requires access to the old address to change it, so the workaround is no better. Anthropic's **Boris Cherny replied twice** in the thread, calling it \"a long standing feature request with a number of implications around billing, auth, fraud, and other parts of our system\" and later, to a founder who'd signed up with a company address, \"agree we should make this ux much better.\" Architectural read from the thread: email as a permanent primary key across billing, auth and fraud systems. — —",
+  "urls": [
+   "https://news.ycombinator.com/item?id=51145835",
+   "https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account"
+  ],
+  "hn": null,
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-26 through 2027-01-01 read; the Sift/chat-title disclosure, TRELLIS.3, the Codex Desktop diff issue, the LessWrong Claude-tracking study, the PathGuided workhorse report, code-vad, DINO.mp4, FlemingBench and the White House auditor appointments are all new this cycle — nothing below repeats a reported item). Sources that worked: HN Algolia API (search_by_date + points filter), HN item pages, microsoft.github.io, github.com, arxiv.org, theverge.com, semafor.com, pathguided.com, lesswrong.com, awfulaitools.com, timjansen.id, simonwillison.net. Blocked this cycle: reuters.com (JS/anti-bot), nytimes.com (Datadome), x.com/twitter.com (login wall), anthropic.com/news (empty render), blog.google (JS shell), nber.org (403), broligarchy.substack.com (JS shell), cacm.acm.org (no extractable abstract), openai.com/news (CSS-only shell)."
+ },
+ {
+  "date": "2027-01-02",
+  "section": "reported",
+  "index": 8,
+  "headline": "\"Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks\"",
+  "company": null,
+  "summary": "a thin harness layer, not better weights, closed the gap** (PathGuided / Ryan Mahoney, 21 Dec preprint, HN 66/10) — 1,258 runs across 28 tasks, each task weighted equally over the three most recent runs.",
+  "body": "a thin harness layer, not better weights, closed the gap** (PathGuided / Ryan Mahoney, 21 Dec preprint, HN 66/10) — 1,258 runs across 28 tasks, each task weighted equally over the three most recent runs. The intervention is a line of runtime orchestration around **Pi**, a minimal open-source coding agent (\"pi-modulator\"), with no weight changes and no calls to a larger model: **stock → guided** lifts **DeepSeek V4.1 Flash 77.4% → 97.6% (82/84), $0.62, 22.0 min**; **Muse Ember 1.1 67.9% → 94.0% (79/84), $0.18, 17.1 min**; **Mistral 5 Flash 79.8% → 94.0%, $0.71, 23.1 min**; DeepSeek V4.1 Flash via **Isoquant's zero-retention US route 70.2% → 92.9%, $0.73**. The reference: **Claude Opus 5.5 with stock Pi at 92.9% (78/84), $3.77, 12.1 min**. GPT-6 Luna also gets a huge relative lift (46.4% → 57.1%) and stays well below. Their diagnosis is precise and worth stealing: low-cost coding models \"already know how to write most of the code; they fall short on real repositories because they stop before checking their own edge cases.\" A second, separate benchmark — 14 code-review patches, 419 runs, 10 defective and 4 clean controls — found **coding rank did not predict review rank**. Preprint, not peer reviewed. —",
+  "urls": [
+   "https://pathguided.com/reports/workhorses"
+  ],
+  "hn": "66/10",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-26 through 2027-01-01 read; the Sift/chat-title disclosure, TRELLIS.3, the Codex Desktop diff issue, the LessWrong Claude-tracking study, the PathGuided workhorse report, code-vad, DINO.mp4, FlemingBench and the White House auditor appointments are all new this cycle — nothing below repeats a reported item). Sources that worked: HN Algolia API (search_by_date + points filter), HN item pages, microsoft.github.io, github.com, arxiv.org, theverge.com, semafor.com, pathguided.com, lesswrong.com, awfulaitools.com, timjansen.id, simonwillison.net. Blocked this cycle: reuters.com (JS/anti-bot), nytimes.com (Datadome), x.com/twitter.com (login wall), anthropic.com/news (empty render), blog.google (JS shell), nber.org (403), broligarchy.substack.com (JS shell), cacm.acm.org (no extractable abstract), openai.com/news (CSS-only shell)."
+ },
+ {
+  "date": "2027-01-02",
+  "section": "reported",
+  "index": 9,
+  "headline": "code-vad: a speech detector in 17.9 KiB of C99 with no neural network, matching Silero v5",
+  "company": null,
+  "summary": "0.79% of its weight size** (arXiv 2612.49265, HN 101/24) — **1,532 lines of standalone C99**, no runtime, no per-frame heap allocation, stripped library **17.9 KiB (18.3 kB)** against **Silero v5's 2.22 MiB ONNX weights** (and 0.05% of its deployed size); **17.1× smaller than TEN VAD's core library (90.3× deployed)**, **2.8× smaller than WebRTC VAD**.",
+  "body": "0.79% of its weight size** (arXiv 2612.49265, HN 101/24) — **1,532 lines of standalone C99**, no runtime, no per-frame heap allocation, stripped library **17.9 KiB (18.3 kB)** against **Silero v5's 2.22 MiB ONNX weights** (and 0.05% of its deployed size); **17.1× smaller than TEN VAD's core library (90.3× deployed)**, **2.8× smaller than WebRTC VAD**. It runs causally on 10 ms frames at **0.00125 pure-C RTF — 801× real time on one core**. Every learned parameter collapses to **857 closed-form Gaussian parameters (772 INT8 + 85 FP32, 51 scales, 1.29 KiB)**: a 13-class regularized QDA scorer in an 8D Fisher subspace over whitened pitch-motion, 8-harmonic phase-vocoder and minimum-statistics noise cues in a two-state HMM. On the frozen dev split: **0.0777 FA@5% miss vs TEN VAD 0.2508 and WebRTC modes 1/2 at 0.5624/0.4991**; vs Silero v5 it is competitive on FA@5% (0.0887) and ROC-AUC (**0.9764 vs 0.9684**), and better on **FA@1% (0.2407 vs 0.5127)**, **singing FA@5% 2.7× (0.0812 vs 0.2210)** and onset/offset lags **70/60 ms vs 90/100 ms**. 2,244-clip external ablations, including a causal debugging of a clean-voice failure (**15.3% → 100%**) and an honest statement of where neural models still lead (**real-world AUC 0.850 vs 0.902**). Dev-selection exposure is disclosed; sealed holdout pending. —",
+  "urls": [
+   "https://arxiv.org/abs/2612.49265"
+  ],
+  "hn": "101/24",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-26 through 2027-01-01 read; the Sift/chat-title disclosure, TRELLIS.3, the Codex Desktop diff issue, the LessWrong Claude-tracking study, the PathGuided workhorse report, code-vad, DINO.mp4, FlemingBench and the White House auditor appointments are all new this cycle — nothing below repeats a reported item). Sources that worked: HN Algolia API (search_by_date + points filter), HN item pages, microsoft.github.io, github.com, arxiv.org, theverge.com, semafor.com, pathguided.com, lesswrong.com, awfulaitools.com, timjansen.id, simonwillison.net. Blocked this cycle: reuters.com (JS/anti-bot), nytimes.com (Datadome), x.com/twitter.com (login wall), anthropic.com/news (empty render), blog.google (JS shell), nber.org (403), broligarchy.substack.com (JS shell), cacm.acm.org (no extractable abstract), openai.com/news (CSS-only shell)."
+ },
+ {
+  "date": "2027-01-02",
+  "section": "reported",
+  "index": 10,
+  "headline": "DINO.mp4: a frozen DINOv3 backbone compiled into H.264 video instructions, so stock FFmpeg runs the vision model when it decodes the file (GitHub dimentary/dino-mp4, 1 Jan, HN 80/6)",
+  "company": "GitHub dimentary/dino-mp4",
+  "summary": "The decoder reads two blocks from reference pictures, multiplies by weights, adds an offset and clips: that's a neuron.",
+  "body": "The decoder reads two blocks from reference pictures, multiplies by weights, adds an offset and clips: that's a neuron. Motion vectors address other blocks; reference pictures hold activations. The author distilled **DINOv3 into a 645,920-position convolutional backbone (198,944 nonzero)**, quantized it, and compiled the network plus task heads into H.264. **One frozen backbone powers segmentation, relative depth and object tracking**; for the wolf demo a single first-frame outline let the decoder learn **32 classifier weights** and track it for another 159 frames, over **259,441 coded pictures for 160 input frames**. Tracking runs **four hinge-loss updates** on first-frame features and mask, and **all 32 final weights differed** between the two runs in a 7,150-picture experiment — while only the picture carrying the annotation changed. The accidental batch dimension: a 2×2 region of 4:2:0 holds four luma and two chroma samples, so two photos can occupy one frame with RGB kept in separate tiles. **On an Apple M4 Pro, stock FFmpeg does 9.9 images/s for features and 7.7 images/s for segmentation** (six-image CPU batches, RGB in memory; includes writing a temp MP4 and extracting tensors, excludes loading and previews). Needs Python 3.10+, FFmpeg 8.0, stdlib only for the photo runner. —",
+  "urls": [
+   "https://github.com/dimentary/dino-mp4"
+  ],
+  "hn": "80/6",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-26 through 2027-01-01 read; the Sift/chat-title disclosure, TRELLIS.3, the Codex Desktop diff issue, the LessWrong Claude-tracking study, the PathGuided workhorse report, code-vad, DINO.mp4, FlemingBench and the White House auditor appointments are all new this cycle — nothing below repeats a reported item). Sources that worked: HN Algolia API (search_by_date + points filter), HN item pages, microsoft.github.io, github.com, arxiv.org, theverge.com, semafor.com, pathguided.com, lesswrong.com, awfulaitools.com, timjansen.id, simonwillison.net. Blocked this cycle: reuters.com (JS/anti-bot), nytimes.com (Datadome), x.com/twitter.com (login wall), anthropic.com/news (empty render), blog.google (JS shell), nber.org (403), broligarchy.substack.com (JS shell), cacm.acm.org (no extractable abstract), openai.com/news (CSS-only shell)."
+ },
+ {
+  "date": "2027-01-02",
+  "section": "reported",
+  "index": 11,
+  "headline": "FlemingBench: eight agents miss 86% of the discoveries available beyond their assigned task",
+  "company": null,
+  "summary": "and the GPT-6 → 6.3 jump is 33.0% to 66.1%** (arXiv 2612.50532, 21 pages, HN low) — The question is the serendipity question: how much do agents miss as they work on a scientific task?",
+  "body": "and the GPT-6 → 6.3 jump is 33.0% to 66.1%** (arXiv 2612.50532, 21 pages, HN low) — The question is the serendipity question: how much do agents miss as they work on a scientific task? They call it **ExDiscovery** — Alexander Fleming noticing the mould that killed his bacteria, beyond the original task — and answer it with **controlled virtual environments where the experimenters know what else is discoverable**, scored from the agents' final answers. **With task instructions alone, the mean ExDiscovery score across eight agents was 14.0% — an 86.0% miss rate.** Fine-grained metrics separate *noticing* from *pursuing*: **GPT-6 Astra and GPT-6.3 Astra recommended further investigation equally often**, yet with the same starting evidence and remaining budget the mean score was **33.0% for GPT-6 Astra and 66.1% for GPT-6.3 Astra**. That gap between equal noticing and double the discovery is the paper's real finding — capability in the follow-through, not in the flag. —",
+  "urls": [
+   "https://arxiv.org/abs/2612.50532"
+  ],
+  "hn": null,
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-26 through 2027-01-01 read; the Sift/chat-title disclosure, TRELLIS.3, the Codex Desktop diff issue, the LessWrong Claude-tracking study, the PathGuided workhorse report, code-vad, DINO.mp4, FlemingBench and the White House auditor appointments are all new this cycle — nothing below repeats a reported item). Sources that worked: HN Algolia API (search_by_date + points filter), HN item pages, microsoft.github.io, github.com, arxiv.org, theverge.com, semafor.com, pathguided.com, lesswrong.com, awfulaitools.com, timjansen.id, simonwillison.net. Blocked this cycle: reuters.com (JS/anti-bot), nytimes.com (Datadome), x.com/twitter.com (login wall), anthropic.com/news (empty render), blog.google (JS shell), nber.org (403), broligarchy.substack.com (JS shell), cacm.acm.org (no extractable abstract), openai.com/news (CSS-only shell)."
+ },
+ {
+  "date": "2027-01-02",
+  "section": "reported",
+  "index": 12,
+  "headline": "White House superintelligence accord hits its 31 December deadline: OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia, Amazon and Microsoft have each named independent safety auditors (Semafor / Ashley Gold, 31 Dec, HN 1/0)",
+  "company": "Semafor / Ashley Gold",
+  "summary": "DNI **Jay Clayton** told Semafor that signatories of the **White House Accord on Super Intelligence** have tapped independent firms to monitor AI safety, designated **internal assurance teams**, and created **independent board-level committees** to monitor internal controls.",
+  "body": "DNI **Jay Clayton** told Semafor that signatories of the **White House Accord on Super Intelligence** have tapped independent firms to monitor AI safety, designated **internal assurance teams**, and created **independent board-level committees** to monitor internal controls. Signatories include the original cohort (OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia) plus **Amazon and Microsoft** late in the year. The accord is **non-binding** — its political function is to sustain the argument that companies can police themselves instead of being regulated, and Semafor's own framing is that \"external AI auditing itself has sometimes been criticized for being industry-funded or unable to fully scrutinize AI model behavior.\" The companies now have to define what a \"safe\" model is from scratch. On the other side of the ledger, **New York's AI safety law also took effect 1 January**, requiring developers to report critical incidents within 72 hours (Reuters, low HN score, page blocked this cycle — headline and timing only). — —",
+  "urls": [
+   "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+   "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
+  ],
+  "hn": "1/0",
+  "sparse": false,
+  "day_notes": "Sent to Abraham on Telegram. All-English. 12 items + 8 also-noted. Dedupe check against prior files done before writing (2026-12-26 through 2027-01-01 read; the Sift/chat-title disclosure, TRELLIS.3, the Codex Desktop diff issue, the LessWrong Claude-tracking study, the PathGuided workhorse report, code-vad, DINO.mp4, FlemingBench and the White House auditor appointments are all new this cycle — nothing below repeats a reported item). Sources that worked: HN Algolia API (search_by_date + points filter), HN item pages, microsoft.github.io, github.com, arxiv.org, theverge.com, semafor.com, pathguided.com, lesswrong.com, awfulaitools.com, timjansen.id, simonwillison.net. Blocked this cycle: reuters.com (JS/anti-bot), nytimes.com (Datadome), x.com/twitter.com (login wall), anthropic.com/news (empty render), blog.google (JS shell), nber.org (403), broligarchy.substack.com (JS shell), cacm.acm.org (no extractable abstract), openai.com/news (CSS-only shell)."
  }
 ]
